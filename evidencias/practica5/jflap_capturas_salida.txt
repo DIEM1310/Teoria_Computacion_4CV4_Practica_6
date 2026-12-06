@@ -1,0 +1,20 @@
+=== ej341
+TIPO	ej341_1_gramatica	This is a Context-Free Grammar
+ETAPA	ej341_2_lambda	(no hay producciones lambda: no hay nada que hacer)
+ETAPA	ej341_3_unitarias	(no hay producciones unitarias: no hay nada que hacer)
+ETAPA	ej341_4_inutiles	(no hay simbolos inutiles: no hay nada que hacer)
+ETAPA	ej341_5_chomsky	S->CE ; E->AF ; F->DB ; A->CA ; C->a ; A->a ; B->DB ; D->b ; B->b
+=== ej343
+TIPO	ej343_1_gramatica	This is a Context-Free Grammar
+ETAPA	ej343_2_lambda	(no hay producciones lambda: no hay nada que hacer)
+ETAPA	ej343_3_unitarias	(no hay producciones unitarias: no hay nada que hacer)
+ETAPA	ej343_4_inutiles	(no hay simbolos inutiles: no hay nada que hacer)
+ETAPA	ej343_5_chomsky	S->BF ; F->CG ; G->SC ; S->a ; S->BE ; E->AC ; A->CS ; A->BD ; D->AE ; B->a ; C->b
+=== propia
+TIPO	propia_1_gramatica	This is a Context-Free Grammar
+ETAPA	propia_2_lambda	S->aSb ; S->AB ; S->C ; A->cA ; B->A ; B->Bb ; B->b ; C->dC ; D->eD ; D->e ; S->ab ; S->A ; S->B ; A->c
+ETAPA	propia_3_unitarias	S->aSb ; S->AB ; S->ab ; S->dC ; S->cA ; S->c ; S->b ; S->Bb ; B->cA ; B->c ; A->c ; D->e ; D->eD ; C->dC ; B->b ; B->Bb ; A->cA
+ETAPA	propia_4_inutiles	S->aSb ; S->AB ; S->ab ; S->cA ; S->c ; S->b ; S->Bb ; A->cA ; B->Bb ; B->b ; A->c ; B->c ; B->cA
+ETAPA	propia_5_chomsky	S->CF ; F->SD ; S->AB ; S->CD ; C->a ; S->EA ; S->c ; S->b ; S->BD ; A->EA ; B->BD ; D->b ; B->b ; A->c ; B->c ; B->EA ; E->c
+TIPO	ej344_gnf	This is a GNF Grammar (also Context-Free Grammar)
+TIPO	propia_gnf	This is a GNF Grammar (also Context-Free Grammar)

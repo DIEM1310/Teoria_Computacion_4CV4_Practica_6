@@ -1,0 +1,157 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_350_w1_distinto_de_w2_inverso",
+  "alfabeto": [
+    "0",
+    "1"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "0",
+    "1"
+  ],
+  "fondo": "Z",
+  "criterio": "estado_final",
+  "estados": [
+    "q0",
+    "q1",
+    "q2",
+    "qf"
+  ],
+  "inicial": "q0",
+  "finales": [
+    "qf"
+  ],
+  "transiciones": [
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "q0",
+      "apila": "00"
+    },
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "q0",
+      "apila": "01"
+    },
+    {
+      "desde": "q0",
+      "lee": "1",
+      "retira": "0",
+      "hacia": "q0",
+      "apila": "10"
+    },
+    {
+      "desde": "q0",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "q0",
+      "apila": "11"
+    },
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "Z",
+      "hacia": "q0",
+      "apila": "0Z"
+    },
+    {
+      "desde": "q0",
+      "lee": "1",
+      "retira": "Z",
+      "hacia": "q0",
+      "apila": "1Z"
+    },
+    {
+      "desde": "q0",
+      "lee": "",
+      "retira": "",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "1",
+      "retira": "0",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q2",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q2",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q2",
+      "lee": "1",
+      "retira": "0",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q2",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "q2",
+      "apila": ""
+    },
+    {
+      "desde": "q2",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "qf",
+      "apila": "Z"
+    }
+  ],
+  "posiciones": {
+    "q0": [
+      90.0,
+      100.0
+    ],
+    "q1": [
+      320.0,
+      100.0
+    ],
+    "q2": [
+      550.0,
+      100.0
+    ],
+    "qf": [
+      780.0,
+      100.0
+    ]
+  }
+}

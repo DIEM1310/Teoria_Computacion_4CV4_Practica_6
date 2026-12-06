@@ -1,0 +1,10 @@
+ab	dentro
+abb	dentro
+cb	dentro
+aacbb	dentro
+ccbbb	dentro
+ba	fuera
+aab	fuera
+bc	fuera
+acab	fuera
+abc	fuera

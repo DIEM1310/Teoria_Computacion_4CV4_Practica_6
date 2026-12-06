@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--tc-pila criterio=estado_final fondo=Z-->
+<structure>
+  <type>pda</type>
+  <automaton>
+    <state id="0" name="q0">
+      <x>90.0</x><y>100.0</y>
+      <initial/>
+      <final/>
+    </state>
+    <transition><from>0</from><to>0</to><read>0</read><pop>Z</pop><push>XZ</push></transition>
+    <transition><from>0</from><to>0</to><read>0</read><pop>X</pop><push>XX</push></transition>
+    <transition><from>0</from><to>0</to><read>1</read><pop>X</pop><push/></transition>
+  </automaton>
+</structure>

@@ -1,0 +1,188 @@
+=== ej341
+TIPO	ej341	context-free=true	right-linear=false	left-linear=false
+ETAPA 0 original	S -> aAbB ; A -> aA ; A -> a ; B -> bB ; B -> b
+  conjunto anulable: []
+ETAPA 1 sin producciones lambda	S -> aAbB ; A -> aA ; A -> a ; B -> bB ; B -> b
+ETAPA 2 sin producciones unitarias	S -> aAbB ; A -> aA ; A -> a ; B -> bB ; B -> b
+  variables inutiles segun JFLAP: []
+ETAPA 3 sin simbolos inutiles	S -> aAbB ; A -> aA ; A -> a ; B -> bB ; B -> b
+ETAPA 4 Forma Normal de Chomsky	S -> B(a)D(1) ; A -> a ; B -> b ; B(a) -> a ; B(b) -> b ; A -> B(a)A ; B -> B(b)B ; D(1) -> AD(2) ; D(2) -> B(b)B
+TIPO	ej341_cnf_jflap	context-free=false	chomsky=true
+  BRUTE	original	aabb	acepta	ok
+  BRUTE	original	aaabb	acepta	ok
+  BRUTE	original	aabbb	acepta	ok
+  BRUTE	original	aaabbb	acepta	ok
+  BRUTE	original	aaaabbbb	acepta	ok
+  BRUTE	original	ab	rechaza	ok
+  BRUTE	original	aab	rechaza	ok
+  BRUTE	original	abb	rechaza	ok
+  BRUTE	original	bbaa	rechaza	ok
+  BRUTE	original	aabba	rechaza	ok
+  BRUTE	original	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada	aabb	acepta	ok
+  BRUTE	transformada	aaabb	acepta	ok
+  BRUTE	transformada	aabbb	acepta	ok
+  BRUTE	transformada	aaabbb	acepta	ok
+  BRUTE	transformada	aaaabbbb	acepta	ok
+  BRUTE	transformada	ab	rechaza	ok
+  BRUTE	transformada	aab	rechaza	ok
+  BRUTE	transformada	abb	rechaza	ok
+  BRUTE	transformada	bbaa	rechaza	ok
+  BRUTE	transformada	aabba	rechaza	ok
+  BRUTE	transformada	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada con variables de una letra	aabb	acepta	ok
+  BRUTE	transformada con variables de una letra	aaabb	acepta	ok
+  BRUTE	transformada con variables de una letra	aabbb	acepta	ok
+  BRUTE	transformada con variables de una letra	aaabbb	acepta	ok
+  BRUTE	transformada con variables de una letra	aaaabbbb	acepta	ok
+  BRUTE	transformada con variables de una letra	ab	rechaza	ok
+  BRUTE	transformada con variables de una letra	aab	rechaza	ok
+  BRUTE	transformada con variables de una letra	abb	rechaza	ok
+  BRUTE	transformada con variables de una letra	bbaa	rechaza	ok
+  BRUTE	transformada con variables de una letra	aabba	rechaza	ok
+  BRUTE	transformada con variables de una letra	resultado: 10 de 10 cadenas como se esperaba
+  CYK	aabb	dentro	ok
+  CYK	aaabb	dentro	ok
+  CYK	aabbb	dentro	ok
+  CYK	aaabbb	dentro	ok
+  CYK	aaaabbbb	dentro	ok
+  CYK	ab	fuera	ok
+  CYK	aab	fuera	ok
+  CYK	abb	fuera	ok
+  CYK	bbaa	fuera	ok
+  CYK	aabba	fuera	ok
+=== ej343
+TIPO	ej343	context-free=true	right-linear=false	left-linear=false
+ETAPA 0 original	S -> abSb ; S -> a ; S -> aAb ; A -> bS ; A -> aAAb
+  conjunto anulable: []
+ETAPA 1 sin producciones lambda	S -> abSb ; S -> a ; S -> aAb ; A -> bS ; A -> aAAb
+ETAPA 2 sin producciones unitarias	S -> abSb ; S -> a ; S -> aAb ; A -> bS ; A -> aAAb
+  variables inutiles segun JFLAP: []
+ETAPA 3 sin simbolos inutiles	S -> abSb ; S -> a ; S -> aAb ; A -> bS ; A -> aAAb
+ETAPA 4 Forma Normal de Chomsky	S -> a ; S -> B(a)D(1) ; S -> B(a)D(2) ; B(a) -> a ; B(b) -> b ; A -> B(b)S ; D(2) -> AB(b) ; A -> B(a)D(3) ; D(1) -> B(b)D(4) ; D(4) -> SB(b) ; D(3) -> AD(2)
+TIPO	ej343_cnf_jflap	context-free=false	chomsky=true
+  BRUTE	original	a	acepta	ok
+  BRUTE	original	abab	acepta	ok
+  BRUTE	original	abababb	acepta	ok
+  BRUTE	original	aabababb	acepta	ok
+  BRUTE	original	ababababbb	acepta	ok
+  BRUTE	original	b	rechaza	ok
+  BRUTE	original	ab	rechaza	ok
+  BRUTE	original	aab	rechaza	ok
+  BRUTE	original	abb	rechaza	ok
+  BRUTE	original	baba	rechaza	ok
+  BRUTE	original	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada	a	acepta	ok
+  BRUTE	transformada	abab	acepta	ok
+  BRUTE	transformada	abababb	acepta	ok
+  BRUTE	transformada	aabababb	acepta	ok
+  BRUTE	transformada	ababababbb	acepta	ok
+  BRUTE	transformada	b	rechaza	ok
+  BRUTE	transformada	ab	rechaza	ok
+  BRUTE	transformada	aab	rechaza	ok
+  BRUTE	transformada	abb	rechaza	ok
+  BRUTE	transformada	baba	rechaza	ok
+  BRUTE	transformada	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada con variables de una letra	a	acepta	ok
+  BRUTE	transformada con variables de una letra	abab	acepta	ok
+  BRUTE	transformada con variables de una letra	abababb	acepta	ok
+  BRUTE	transformada con variables de una letra	aabababb	acepta	ok
+  BRUTE	transformada con variables de una letra	ababababbb	acepta	ok
+  BRUTE	transformada con variables de una letra	b	rechaza	ok
+  BRUTE	transformada con variables de una letra	ab	rechaza	ok
+  BRUTE	transformada con variables de una letra	aab	rechaza	ok
+  BRUTE	transformada con variables de una letra	abb	rechaza	ok
+  BRUTE	transformada con variables de una letra	baba	rechaza	ok
+  BRUTE	transformada con variables de una letra	resultado: 10 de 10 cadenas como se esperaba
+  CYK	a	dentro	ok
+  CYK	abab	dentro	ok
+  CYK	abababb	dentro	ok
+  CYK	aabababb	dentro	ok
+  CYK	ababababbb	dentro	ok
+  CYK	b	fuera	ok
+  CYK	ab	fuera	ok
+  CYK	aab	fuera	ok
+  CYK	abb	fuera	ok
+  CYK	baba	fuera	ok
+=== propia
+TIPO	propia	context-free=true	right-linear=false	left-linear=false
+ETAPA 0 original	S -> aSb ; S -> AB ; S -> C ; A -> cA ; A -> λ ; B -> A ; B -> Bb ; B -> b ; C -> dC ; D -> eD ; D -> e
+  conjunto anulable: [A, B, S]
+ETAPA 1 sin producciones lambda	S -> aSb ; S -> ab ; S -> A ; S -> AB ; S -> B ; S -> C ; A -> c ; A -> cA ; B -> A ; B -> Bb ; B -> b ; C -> dC ; D -> eD ; D -> e
+ETAPA 2 sin producciones unitarias	S -> aSb ; S -> ab ; S -> AB ; A -> c ; A -> cA ; B -> Bb ; B -> b ; C -> dC ; D -> eD ; D -> e ; B -> c ; B -> cA ; S -> c ; S -> cA ; S -> Bb ; S -> b ; S -> dC
+  variables inutiles segun JFLAP: [D]
+ETAPA 3 sin simbolos inutiles	S -> aSb ; S -> ab ; S -> AB ; A -> c ; A -> cA ; B -> Bb ; B -> b ; B -> c ; B -> cA ; S -> c ; S -> cA ; S -> Bb ; S -> b
+ETAPA 4 Forma Normal de Chomsky	S -> AB ; S -> c ; S -> b ; S -> B(a)B(b) ; S -> B(c)A ; S -> BB(b) ; S -> B(a)D(1) ; A -> c ; B -> b ; B -> c ; B(a) -> a ; B(b) -> b ; A -> B(c)A ; B(c) -> c ; B -> BB(b) ; B -> B(c)A ; D(1) -> SB(b)
+TIPO	propia_cnf_jflap	context-free=false	chomsky=true
+  BRUTE	original	ab	acepta	ok
+  BRUTE	original	abb	acepta	ok
+  BRUTE	original	cb	acepta	ok
+  BRUTE	original	aacbb	acepta	ok
+  BRUTE	original	ccbbb	acepta	ok
+  BRUTE	original	ba	rechaza	ok
+  BRUTE	original	aab	rechaza	ok
+  BRUTE	original	bc	rechaza	ok
+  BRUTE	original	acab	rechaza	ok
+  BRUTE	original	abc	rechaza	ok
+  BRUTE	original	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada	ab	acepta	ok
+  BRUTE	transformada	abb	acepta	ok
+  BRUTE	transformada	cb	acepta	ok
+  BRUTE	transformada	aacbb	acepta	ok
+  BRUTE	transformada	ccbbb	acepta	ok
+  BRUTE	transformada	ba	rechaza	ok
+  BRUTE	transformada	aab	rechaza	ok
+  BRUTE	transformada	bc	rechaza	ok
+  BRUTE	transformada	acab	rechaza	ok
+  BRUTE	transformada	abc	rechaza	ok
+  BRUTE	transformada	resultado: 10 de 10 cadenas como se esperaba
+  BRUTE	transformada con variables de una letra	ab	acepta	ok
+  BRUTE	transformada con variables de una letra	abb	acepta	ok
+  BRUTE	transformada con variables de una letra	cb	acepta	ok
+  BRUTE	transformada con variables de una letra	aacbb	acepta	ok
+  BRUTE	transformada con variables de una letra	ccbbb	acepta	ok
+  BRUTE	transformada con variables de una letra	ba	rechaza	ok
+  BRUTE	transformada con variables de una letra	aab	rechaza	ok
+  BRUTE	transformada con variables de una letra	bc	rechaza	ok
+  BRUTE	transformada con variables de una letra	acab	rechaza	ok
+  BRUTE	transformada con variables de una letra	abc	rechaza	ok
+  BRUTE	transformada con variables de una letra	resultado: 10 de 10 cadenas como se esperaba
+  CYK	ab	dentro	ok
+  CYK	abb	dentro	ok
+  CYK	cb	dentro	ok
+  CYK	aacbb	dentro	ok
+  CYK	ccbbb	dentro	ok
+  CYK	ba	fuera	ok
+  CYK	aab	fuera	ok
+  CYK	bc	fuera	ok
+  CYK	acab	fuera	ok
+  CYK	abc	fuera	ok
+=== GNF ej344
+ETAPA GNF	S -> aAB ; S -> aA ; S -> aB ; S -> a ; S -> bBA ; S -> bB ; S -> bA ; S -> b ; A -> aA ; A -> a ; B -> bB ; B -> b
+TIPO	ej344_gnf	context-free=true
+  BRUTE	greibach	a	acepta	ok
+  BRUTE	greibach	b	acepta	ok
+  BRUTE	greibach	ab	acepta	ok
+  BRUTE	greibach	aabb	acepta	ok
+  BRUTE	greibach	bbaa	acepta	ok
+  BRUTE	greibach	aba	rechaza	ok
+  BRUTE	greibach	bab	rechaza	ok
+  BRUTE	greibach	abab	rechaza	ok
+  BRUTE	greibach	baab	rechaza	ok
+  BRUTE	greibach	bbaba	rechaza	ok
+  BRUTE	greibach	resultado: 10 de 10 cadenas como se esperaba
+=== GNF propia
+ETAPA GNF	G -> aSF ; G -> aF ; G -> cAB ; G -> cB ; G -> cA ; G -> c ; G -> bF ; G -> cAF ; G -> cF ; G -> bEF ; G -> cAEF ; G -> cEF ; G -> b ; G -> λ ; S -> aSF ; S -> aF ; S -> cAB ; S -> cB ; S -> cA ; S -> c ; S -> bF ; S -> cAF ; S -> cF ; S -> bEF ; S -> cAEF ; S -> cEF ; S -> b ; A -> cA ; A -> c ; B -> b ; B -> cA ; B -> c ; B -> bE ; B -> cAE ; B -> cE ; E -> b ; E -> bE ; F -> b
+TIPO	propia_gnf	context-free=true
+  BRUTE	greibach	ab	acepta	ok
+  BRUTE	greibach	abb	acepta	ok
+  BRUTE	greibach	cb	acepta	ok
+  BRUTE	greibach	aacbb	acepta	ok
+  BRUTE	greibach	ccbbb	acepta	ok
+  BRUTE	greibach	ba	rechaza	ok
+  BRUTE	greibach	aab	rechaza	ok
+  BRUTE	greibach	bc	rechaza	ok
+  BRUTE	greibach	acab	rechaza	ok
+  BRUTE	greibach	abc	rechaza	ok
+  BRUTE	greibach	resultado: 10 de 10 cadenas como se esperaba
+exit 0

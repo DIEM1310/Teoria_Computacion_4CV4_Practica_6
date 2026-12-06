@@ -1,0 +1,50 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_348_prefijos_con_mas_ceros",
+  "alfabeto": [
+    "0",
+    "1"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "X"
+  ],
+  "fondo": "Z",
+  "criterio": "estado_final",
+  "estados": [
+    "q0"
+  ],
+  "inicial": "q0",
+  "finales": [
+    "q0"
+  ],
+  "transiciones": [
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "Z",
+      "hacia": "q0",
+      "apila": "XZ"
+    },
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "X",
+      "hacia": "q0",
+      "apila": "XX"
+    },
+    {
+      "desde": "q0",
+      "lee": "1",
+      "retira": "X",
+      "hacia": "q0",
+      "apila": ""
+    }
+  ],
+  "posiciones": {
+    "q0": [
+      90.0,
+      100.0
+    ]
+  }
+}

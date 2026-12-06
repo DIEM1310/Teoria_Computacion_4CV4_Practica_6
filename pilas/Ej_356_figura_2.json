@@ -1,0 +1,110 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_356_figura_2",
+  "alfabeto": [
+    "0",
+    "1"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "0",
+    "1"
+  ],
+  "fondo": "Z",
+  "criterio": "pila_vacia",
+  "estados": [
+    "A",
+    "B"
+  ],
+  "inicial": "A",
+  "finales": [],
+  "transiciones": [
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "Z",
+      "hacia": "A",
+      "apila": "0"
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "Z",
+      "hacia": "A",
+      "apila": "1"
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "A",
+      "apila": ""
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "A",
+      "apila": "11"
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "A",
+      "apila": ""
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "B",
+      "apila": "00"
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "B",
+      "apila": ""
+    },
+    {
+      "desde": "B",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "B",
+      "apila": "11"
+    },
+    {
+      "desde": "B",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "B",
+      "apila": "1"
+    },
+    {
+      "desde": "B",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "A",
+      "apila": "00"
+    },
+    {
+      "desde": "B",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "A",
+      "apila": ""
+    }
+  ],
+  "posiciones": {
+    "A": [
+      90.0,
+      100.0
+    ],
+    "B": [
+      320.0,
+      100.0
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_355_R_estado_final",
+  "alfabeto": [
+    "0",
+    "1"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "0",
+    "1",
+    "W"
+  ],
+  "fondo": "Z",
+  "criterio": "estado_final",
+  "estados": [
+    "s",
+    "A",
+    "f"
+  ],
+  "inicial": "s",
+  "finales": [
+    "f"
+  ],
+  "transiciones": [
+    {
+      "desde": "s",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "A",
+      "apila": "WZ"
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "W",
+      "hacia": "A",
+      "apila": "00"
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "W",
+      "hacia": "A",
+      "apila": "11"
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "0",
+      "hacia": "A",
+      "apila": ""
+    },
+    {
+      "desde": "A",
+      "lee": "0",
+      "retira": "1",
+      "hacia": "A",
+      "apila": "0"
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "0",
+      "hacia": "A",
+      "apila": "1"
+    },
+    {
+      "desde": "A",
+      "lee": "1",
+      "retira": "1",
+      "hacia": "A",
+      "apila": ""
+    },
+    {
+      "desde": "A",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "f",
+      "apila": "Z"
+    }
+  ],
+  "posiciones": {
+    "s": [
+      90.0,
+      100.0
+    ],
+    "A": [
+      320.0,
+      100.0
+    ],
+    "f": [
+      550.0,
+      100.0
+    ]
+  }
+}

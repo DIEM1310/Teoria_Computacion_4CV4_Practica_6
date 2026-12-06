@@ -1,0 +1,92 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_359_am_bm_cn_pila_vacia",
+  "alfabeto": [
+    "a",
+    "b",
+    "c"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "X"
+  ],
+  "fondo": "Z",
+  "criterio": "pila_vacia",
+  "estados": [
+    "q0",
+    "q1",
+    "q2",
+    "q3"
+  ],
+  "inicial": "q0",
+  "finales": [],
+  "transiciones": [
+    {
+      "desde": "q0",
+      "lee": "a",
+      "retira": "Z",
+      "hacia": "q0",
+      "apila": "XZ"
+    },
+    {
+      "desde": "q0",
+      "lee": "a",
+      "retira": "X",
+      "hacia": "q0",
+      "apila": "XX"
+    },
+    {
+      "desde": "q0",
+      "lee": "b",
+      "retira": "X",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "b",
+      "retira": "X",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "c",
+      "retira": "Z",
+      "hacia": "q2",
+      "apila": "Z"
+    },
+    {
+      "desde": "q2",
+      "lee": "c",
+      "retira": "Z",
+      "hacia": "q2",
+      "apila": "Z"
+    },
+    {
+      "desde": "q2",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "q3",
+      "apila": ""
+    }
+  ],
+  "posiciones": {
+    "q0": [
+      90.0,
+      100.0
+    ],
+    "q1": [
+      320.0,
+      100.0
+    ],
+    "q2": [
+      550.0,
+      100.0
+    ],
+    "q3": [
+      780.0,
+      100.0
+    ]
+  }
+}
