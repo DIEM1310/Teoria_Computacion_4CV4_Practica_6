@@ -1,0 +1,74 @@
+{
+  "tipo": "pda",
+  "nombre": "Anexo_1_an_bn",
+  "alfabeto": [
+    "a",
+    "b"
+  ],
+  "alfabeto_pila": [
+    "X",
+    "Y"
+  ],
+  "fondo": "X",
+  "criterio": "estado_final",
+  "estados": [
+    "q0",
+    "q1",
+    "q2"
+  ],
+  "inicial": "q0",
+  "finales": [
+    "q2"
+  ],
+  "transiciones": [
+    {
+      "desde": "q0",
+      "lee": "a",
+      "retira": "X",
+      "hacia": "q0",
+      "apila": "YX"
+    },
+    {
+      "desde": "q0",
+      "lee": "a",
+      "retira": "Y",
+      "hacia": "q0",
+      "apila": "YY"
+    },
+    {
+      "desde": "q0",
+      "lee": "b",
+      "retira": "Y",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "b",
+      "retira": "Y",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "",
+      "retira": "X",
+      "hacia": "q2",
+      "apila": "X"
+    }
+  ],
+  "posiciones": {
+    "q0": [
+      90.0,
+      100.0
+    ],
+    "q1": [
+      320.0,
+      100.0
+    ],
+    "q2": [
+      550.0,
+      100.0
+    ]
+  }
+}

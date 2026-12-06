@@ -1,0 +1,18 @@
+# Configuración para empaquetar el simulador con Flet (Práctica 6, puntaje adicional: aplicación Android).
+# Desde la raíz del repositorio:   flet build apk
+# Ver docs/practica6/04-android.md (requisitos: Flutter y el SDK de Android; no se probó en un dispositivo).
+[project]
+name = "simulador-automatas"
+version = "0.6.0"
+description = "Simulador de autómatas finitos y de pila (Teoría de la Computación, ESCOM-IPN)"
+requires-python = ">=3.11"
+dependencies = ["flet==0.86.5"]
+
+[tool.flet]
+org = "mx.ipn.escom"
+product = "Simulador de autómatas"
+company = "ESCOM-IPN"
+copyright = "Teoría de la Computación 4CV4"
+
+[tool.flet.app]
+path = "src"

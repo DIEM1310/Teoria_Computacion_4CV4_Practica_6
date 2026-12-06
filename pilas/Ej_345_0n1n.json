@@ -1,0 +1,81 @@
+{
+  "tipo": "pda",
+  "nombre": "Ej_345_0n1n",
+  "alfabeto": [
+    "0",
+    "1"
+  ],
+  "alfabeto_pila": [
+    "Z",
+    "X"
+  ],
+  "fondo": "Z",
+  "criterio": "estado_final",
+  "estados": [
+    "q0",
+    "q1",
+    "qf"
+  ],
+  "inicial": "q0",
+  "finales": [
+    "qf"
+  ],
+  "transiciones": [
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "Z",
+      "hacia": "q0",
+      "apila": "XZ"
+    },
+    {
+      "desde": "q0",
+      "lee": "0",
+      "retira": "X",
+      "hacia": "q0",
+      "apila": "XX"
+    },
+    {
+      "desde": "q0",
+      "lee": "1",
+      "retira": "X",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q1",
+      "lee": "1",
+      "retira": "X",
+      "hacia": "q1",
+      "apila": ""
+    },
+    {
+      "desde": "q0",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "qf",
+      "apila": "Z"
+    },
+    {
+      "desde": "q1",
+      "lee": "",
+      "retira": "Z",
+      "hacia": "qf",
+      "apila": "Z"
+    }
+  ],
+  "posiciones": {
+    "q0": [
+      90.0,
+      175.0
+    ],
+    "q1": [
+      320.0,
+      100.0
+    ],
+    "qf": [
+      320.0,
+      250.0
+    ]
+  }
+}

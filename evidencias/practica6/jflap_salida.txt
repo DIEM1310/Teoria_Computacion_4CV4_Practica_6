@@ -1,0 +1,3226 @@
+AUTOMATA	ej345	Ej_345_0n1n.jff	estado_final	estados=3	transiciones=6
+SIM	ej345	λ	acepta	ok
+SIM	ej345	01	acepta	ok
+SIM	ej345	0011	acepta	ok
+SIM	ej345	000111	acepta	ok
+SIM	ej345	00001111	acepta	ok
+SIM	ej345	0	rechaza	ok
+SIM	ej345	1	rechaza	ok
+SIM	ej345	10	rechaza	ok
+SIM	ej345	001	rechaza	ok
+SIM	ej345	011	rechaza	ok
+SIM	ej345	0101	rechaza	ok
+SIM	ej345	00111	rechaza	ok
+SIM	ej345	0110	rechaza	ok
+SIM	ej345	00	rechaza	ok
+SIM	ej345	11	rechaza	ok
+SIM	ej345	000	rechaza	ok
+SIM	ej345	010	rechaza	ok
+SIM	ej345	100	rechaza	ok
+SIM	ej345	101	rechaza	ok
+SIM	ej345	110	rechaza	ok
+SIM	ej345	111	rechaza	ok
+SIM	ej345	0000	rechaza	ok
+SIM	ej345	0001	rechaza	ok
+SIM	ej345	0010	rechaza	ok
+SIM	ej345	0100	rechaza	ok
+SIM	ej345	0111	rechaza	ok
+SIM	ej345	1000	rechaza	ok
+SIM	ej345	1001	rechaza	ok
+SIM	ej345	1010	rechaza	ok
+SIM	ej345	1011	rechaza	ok
+SIM	ej345	1100	rechaza	ok
+SIM	ej345	1101	rechaza	ok
+SIM	ej345	1110	rechaza	ok
+SIM	ej345	1111	rechaza	ok
+SIM	ej345	00000	rechaza	ok
+SIM	ej345	00001	rechaza	ok
+SIM	ej345	00010	rechaza	ok
+SIM	ej345	00011	rechaza	ok
+SIM	ej345	00100	rechaza	ok
+SIM	ej345	00101	rechaza	ok
+SIM	ej345	00110	rechaza	ok
+SIM	ej345	01000	rechaza	ok
+SIM	ej345	01001	rechaza	ok
+SIM	ej345	01010	rechaza	ok
+SIM	ej345	01011	rechaza	ok
+SIM	ej345	01100	rechaza	ok
+SIM	ej345	01101	rechaza	ok
+SIM	ej345	01110	rechaza	ok
+SIM	ej345	01111	rechaza	ok
+SIM	ej345	10000	rechaza	ok
+SIM	ej345	10001	rechaza	ok
+SIM	ej345	10010	rechaza	ok
+SIM	ej345	10011	rechaza	ok
+SIM	ej345	10100	rechaza	ok
+SIM	ej345	10101	rechaza	ok
+SIM	ej345	10110	rechaza	ok
+SIM	ej345	10111	rechaza	ok
+SIM	ej345	11000	rechaza	ok
+SIM	ej345	11001	rechaza	ok
+SIM	ej345	11010	rechaza	ok
+SIM	ej345	11011	rechaza	ok
+SIM	ej345	11100	rechaza	ok
+SIM	ej345	11101	rechaza	ok
+SIM	ej345	11110	rechaza	ok
+SIM	ej345	11111	rechaza	ok
+RESUMEN	ej345	65 de 65 cadenas como se esperaba
+GEN	ej345	λ	0	(q0,λ,Z)
+GEN	ej345	λ	1	(qf,λ,Z)
+GEN	ej345	01	0	(q0,01,Z)
+GEN	ej345	01	1	(q0,1,ZX) (qf,01,Z)
+GEN	ej345	01	2	(q1,λ,Z)
+GEN	ej345	01	3	(qf,λ,Z)
+GEN	ej345	0011	0	(q0,0011,Z)
+GEN	ej345	0011	1	(q0,011,ZX) (qf,0011,Z)
+GEN	ej345	0011	2	(q0,11,ZXX)
+GEN	ej345	0011	3	(q1,1,ZX)
+GEN	ej345	0011	4	(q1,λ,Z)
+GEN	ej345	0011	5	(qf,λ,Z)
+GEN	ej345	000111	0	(q0,000111,Z)
+GEN	ej345	000111	1	(q0,00111,ZX) (qf,000111,Z)
+GEN	ej345	000111	2	(q0,0111,ZXX)
+GEN	ej345	000111	3	(q0,111,ZXXX)
+GEN	ej345	000111	4	(q1,11,ZXX)
+GEN	ej345	000111	5	(q1,1,ZX)
+GEN	ej345	000111	6	(q1,λ,Z)
+GEN	ej345	000111	7	(qf,λ,Z)
+GEN	ej345	00001111	0	(q0,00001111,Z)
+GEN	ej345	00001111	1	(q0,0001111,ZX) (qf,00001111,Z)
+GEN	ej345	00001111	2	(q0,001111,ZXX)
+GEN	ej345	00001111	3	(q0,01111,ZXXX)
+GEN	ej345	00001111	4	(q0,1111,ZXXXX)
+GEN	ej345	00001111	5	(q1,111,ZXXX)
+GEN	ej345	00001111	6	(q1,11,ZXX)
+GEN	ej345	00001111	7	(q1,1,ZX)
+GEN	ej345	00001111	8	(q1,λ,Z)
+GEN	ej345	00001111	9	(qf,λ,Z)
+GEN	ej345	0	0	(q0,0,Z)
+GEN	ej345	0	1	(q0,λ,ZX) (qf,0,Z)
+GEN	ej345	1	0	(q0,1,Z)
+GEN	ej345	1	1	(qf,1,Z)
+GEN	ej345	10	0	(q0,10,Z)
+GEN	ej345	10	1	(qf,10,Z)
+GEN	ej345	001	0	(q0,001,Z)
+GEN	ej345	001	1	(q0,01,ZX) (qf,001,Z)
+GEN	ej345	001	2	(q0,1,ZXX)
+GEN	ej345	001	3	(q1,λ,ZX)
+GEN	ej345	011	0	(q0,011,Z)
+GEN	ej345	011	1	(q0,11,ZX) (qf,011,Z)
+GEN	ej345	011	2	(q1,1,Z)
+GEN	ej345	011	3	(qf,1,Z)
+GEN	ej345	0101	0	(q0,0101,Z)
+GEN	ej345	0101	1	(q0,101,ZX) (qf,0101,Z)
+GEN	ej345	0101	2	(q1,01,Z)
+GEN	ej345	0101	3	(qf,01,Z)
+GEN	ej345	00111	0	(q0,00111,Z)
+GEN	ej345	00111	1	(q0,0111,ZX) (qf,00111,Z)
+GEN	ej345	00111	2	(q0,111,ZXX)
+GEN	ej345	00111	3	(q1,11,ZX)
+GEN	ej345	00111	4	(q1,1,Z)
+GEN	ej345	00111	5	(qf,1,Z)
+GEN	ej345	0110	0	(q0,0110,Z)
+GEN	ej345	0110	1	(q0,110,ZX) (qf,0110,Z)
+GEN	ej345	0110	2	(q1,10,Z)
+GEN	ej345	0110	3	(qf,10,Z)
+AUTOMATA	ej346	Ej_346_i_igual_j_o_j_igual_k.jff	estado_final	estados=8	transiciones=15
+SIM	ej346	λ	acepta	ok
+SIM	ej346	a	acepta	ok
+SIM	ej346	abc	acepta	ok
+SIM	ej346	aabbcc	acepta	ok
+SIM	ej346	aabb	acepta	ok
+SIM	ej346	bbcc	acepta	ok
+SIM	ej346	abcc	acepta	ok
+SIM	ej346	aabbc	acepta	ok
+SIM	ej346	c	acepta	ok
+SIM	ej346	bc	acepta	ok
+SIM	ej346	abb	rechaza	ok
+SIM	ej346	aaabbc	rechaza	ok
+SIM	ej346	aabcc	rechaza	ok
+SIM	ej346	ba	rechaza	ok
+SIM	ej346	cb	rechaza	ok
+SIM	ej346	aabbbc	rechaza	ok
+SIM	ej346	abcab	rechaza	ok
+SIM	ej346	aaabcc	rechaza	ok
+SIM	ej346	b	rechaza	ok
+SIM	ej346	aa	acepta	ok
+SIM	ej346	ab	acepta	ok
+SIM	ej346	ac	rechaza	ok
+SIM	ej346	bb	rechaza	ok
+SIM	ej346	ca	rechaza	ok
+SIM	ej346	cc	acepta	ok
+SIM	ej346	aaa	acepta	ok
+SIM	ej346	aab	rechaza	ok
+SIM	ej346	aac	rechaza	ok
+SIM	ej346	aba	rechaza	ok
+SIM	ej346	aca	rechaza	ok
+SIM	ej346	acb	rechaza	ok
+SIM	ej346	acc	rechaza	ok
+SIM	ej346	baa	rechaza	ok
+SIM	ej346	bab	rechaza	ok
+SIM	ej346	bac	rechaza	ok
+SIM	ej346	bba	rechaza	ok
+SIM	ej346	bbb	rechaza	ok
+SIM	ej346	bbc	rechaza	ok
+SIM	ej346	bca	rechaza	ok
+SIM	ej346	bcb	rechaza	ok
+SIM	ej346	bcc	rechaza	ok
+SIM	ej346	caa	rechaza	ok
+SIM	ej346	cab	rechaza	ok
+SIM	ej346	cac	rechaza	ok
+SIM	ej346	cba	rechaza	ok
+SIM	ej346	cbb	rechaza	ok
+SIM	ej346	cbc	rechaza	ok
+SIM	ej346	cca	rechaza	ok
+SIM	ej346	ccb	rechaza	ok
+SIM	ej346	ccc	acepta	ok
+SIM	ej346	aaaa	acepta	ok
+SIM	ej346	aaab	rechaza	ok
+SIM	ej346	aaac	rechaza	ok
+SIM	ej346	aaba	rechaza	ok
+SIM	ej346	aabc	acepta	ok
+SIM	ej346	aaca	rechaza	ok
+SIM	ej346	aacb	rechaza	ok
+SIM	ej346	aacc	rechaza	ok
+SIM	ej346	abaa	rechaza	ok
+SIM	ej346	abab	rechaza	ok
+SIM	ej346	abac	rechaza	ok
+SIM	ej346	abba	rechaza	ok
+SIM	ej346	abbb	rechaza	ok
+SIM	ej346	abbc	rechaza	ok
+SIM	ej346	abca	rechaza	ok
+SIM	ej346	abcb	rechaza	ok
+SIM	ej346	acaa	rechaza	ok
+SIM	ej346	acab	rechaza	ok
+SIM	ej346	acac	rechaza	ok
+SIM	ej346	acba	rechaza	ok
+SIM	ej346	acbb	rechaza	ok
+SIM	ej346	acbc	rechaza	ok
+SIM	ej346	acca	rechaza	ok
+SIM	ej346	accb	rechaza	ok
+SIM	ej346	accc	rechaza	ok
+SIM	ej346	baaa	rechaza	ok
+SIM	ej346	baab	rechaza	ok
+SIM	ej346	baac	rechaza	ok
+SIM	ej346	baba	rechaza	ok
+SIM	ej346	babb	rechaza	ok
+SIM	ej346	babc	rechaza	ok
+SIM	ej346	baca	rechaza	ok
+SIM	ej346	bacb	rechaza	ok
+SIM	ej346	bacc	rechaza	ok
+SIM	ej346	bbaa	rechaza	ok
+SIM	ej346	bbab	rechaza	ok
+SIM	ej346	bbac	rechaza	ok
+SIM	ej346	bbba	rechaza	ok
+SIM	ej346	bbbb	rechaza	ok
+SIM	ej346	bbbc	rechaza	ok
+SIM	ej346	bbca	rechaza	ok
+SIM	ej346	bbcb	rechaza	ok
+SIM	ej346	bcaa	rechaza	ok
+SIM	ej346	bcab	rechaza	ok
+SIM	ej346	bcac	rechaza	ok
+SIM	ej346	bcba	rechaza	ok
+SIM	ej346	bcbb	rechaza	ok
+SIM	ej346	bcbc	rechaza	ok
+SIM	ej346	bcca	rechaza	ok
+SIM	ej346	bccb	rechaza	ok
+SIM	ej346	bccc	rechaza	ok
+SIM	ej346	caaa	rechaza	ok
+SIM	ej346	caab	rechaza	ok
+SIM	ej346	caac	rechaza	ok
+SIM	ej346	caba	rechaza	ok
+SIM	ej346	cabb	rechaza	ok
+SIM	ej346	cabc	rechaza	ok
+SIM	ej346	caca	rechaza	ok
+SIM	ej346	cacb	rechaza	ok
+SIM	ej346	cacc	rechaza	ok
+SIM	ej346	cbaa	rechaza	ok
+SIM	ej346	cbab	rechaza	ok
+SIM	ej346	cbac	rechaza	ok
+SIM	ej346	cbba	rechaza	ok
+SIM	ej346	cbbb	rechaza	ok
+SIM	ej346	cbbc	rechaza	ok
+SIM	ej346	cbca	rechaza	ok
+SIM	ej346	cbcb	rechaza	ok
+SIM	ej346	cbcc	rechaza	ok
+SIM	ej346	ccaa	rechaza	ok
+SIM	ej346	ccab	rechaza	ok
+SIM	ej346	ccac	rechaza	ok
+SIM	ej346	ccba	rechaza	ok
+SIM	ej346	ccbb	rechaza	ok
+SIM	ej346	ccbc	rechaza	ok
+SIM	ej346	ccca	rechaza	ok
+SIM	ej346	cccb	rechaza	ok
+SIM	ej346	cccc	acepta	ok
+SIM	ej346	aaaaa	acepta	ok
+SIM	ej346	aaaab	rechaza	ok
+SIM	ej346	aaaac	rechaza	ok
+SIM	ej346	aaaba	rechaza	ok
+SIM	ej346	aaabb	rechaza	ok
+SIM	ej346	aaabc	acepta	ok
+SIM	ej346	aaaca	rechaza	ok
+SIM	ej346	aaacb	rechaza	ok
+SIM	ej346	aaacc	rechaza	ok
+SIM	ej346	aabaa	rechaza	ok
+SIM	ej346	aabab	rechaza	ok
+SIM	ej346	aabac	rechaza	ok
+SIM	ej346	aabba	rechaza	ok
+SIM	ej346	aabbb	rechaza	ok
+SIM	ej346	aabca	rechaza	ok
+SIM	ej346	aabcb	rechaza	ok
+SIM	ej346	aacaa	rechaza	ok
+SIM	ej346	aacab	rechaza	ok
+SIM	ej346	aacac	rechaza	ok
+SIM	ej346	aacba	rechaza	ok
+SIM	ej346	aacbb	rechaza	ok
+SIM	ej346	aacbc	rechaza	ok
+SIM	ej346	aacca	rechaza	ok
+SIM	ej346	aaccb	rechaza	ok
+SIM	ej346	aaccc	rechaza	ok
+SIM	ej346	abaaa	rechaza	ok
+SIM	ej346	abaab	rechaza	ok
+SIM	ej346	abaac	rechaza	ok
+SIM	ej346	ababa	rechaza	ok
+SIM	ej346	ababb	rechaza	ok
+SIM	ej346	ababc	rechaza	ok
+SIM	ej346	abaca	rechaza	ok
+SIM	ej346	abacb	rechaza	ok
+SIM	ej346	abacc	rechaza	ok
+SIM	ej346	abbaa	rechaza	ok
+SIM	ej346	abbab	rechaza	ok
+SIM	ej346	abbac	rechaza	ok
+SIM	ej346	abbba	rechaza	ok
+SIM	ej346	abbbb	rechaza	ok
+SIM	ej346	abbbc	rechaza	ok
+SIM	ej346	abbca	rechaza	ok
+SIM	ej346	abbcb	rechaza	ok
+SIM	ej346	abbcc	acepta	ok
+SIM	ej346	abcaa	rechaza	ok
+SIM	ej346	abcac	rechaza	ok
+SIM	ej346	abcba	rechaza	ok
+SIM	ej346	abcbb	rechaza	ok
+SIM	ej346	abcbc	rechaza	ok
+SIM	ej346	abcca	rechaza	ok
+SIM	ej346	abccb	rechaza	ok
+SIM	ej346	abccc	acepta	ok
+SIM	ej346	acaaa	rechaza	ok
+SIM	ej346	acaab	rechaza	ok
+SIM	ej346	acaac	rechaza	ok
+SIM	ej346	acaba	rechaza	ok
+SIM	ej346	acabb	rechaza	ok
+SIM	ej346	acabc	rechaza	ok
+SIM	ej346	acaca	rechaza	ok
+SIM	ej346	acacb	rechaza	ok
+SIM	ej346	acacc	rechaza	ok
+SIM	ej346	acbaa	rechaza	ok
+SIM	ej346	acbab	rechaza	ok
+SIM	ej346	acbac	rechaza	ok
+SIM	ej346	acbba	rechaza	ok
+SIM	ej346	acbbb	rechaza	ok
+SIM	ej346	acbbc	rechaza	ok
+SIM	ej346	acbca	rechaza	ok
+SIM	ej346	acbcb	rechaza	ok
+SIM	ej346	acbcc	rechaza	ok
+SIM	ej346	accaa	rechaza	ok
+SIM	ej346	accab	rechaza	ok
+SIM	ej346	accac	rechaza	ok
+SIM	ej346	accba	rechaza	ok
+SIM	ej346	accbb	rechaza	ok
+SIM	ej346	accbc	rechaza	ok
+SIM	ej346	accca	rechaza	ok
+SIM	ej346	acccb	rechaza	ok
+SIM	ej346	acccc	rechaza	ok
+SIM	ej346	baaaa	rechaza	ok
+SIM	ej346	baaab	rechaza	ok
+SIM	ej346	baaac	rechaza	ok
+SIM	ej346	baaba	rechaza	ok
+SIM	ej346	baabb	rechaza	ok
+SIM	ej346	baabc	rechaza	ok
+SIM	ej346	baaca	rechaza	ok
+SIM	ej346	baacb	rechaza	ok
+SIM	ej346	baacc	rechaza	ok
+SIM	ej346	babaa	rechaza	ok
+SIM	ej346	babab	rechaza	ok
+SIM	ej346	babac	rechaza	ok
+SIM	ej346	babba	rechaza	ok
+SIM	ej346	babbb	rechaza	ok
+SIM	ej346	babbc	rechaza	ok
+SIM	ej346	babca	rechaza	ok
+SIM	ej346	babcb	rechaza	ok
+SIM	ej346	babcc	rechaza	ok
+SIM	ej346	bacaa	rechaza	ok
+SIM	ej346	bacab	rechaza	ok
+SIM	ej346	bacac	rechaza	ok
+SIM	ej346	bacba	rechaza	ok
+SIM	ej346	bacbb	rechaza	ok
+SIM	ej346	bacbc	rechaza	ok
+SIM	ej346	bacca	rechaza	ok
+SIM	ej346	baccb	rechaza	ok
+SIM	ej346	baccc	rechaza	ok
+SIM	ej346	bbaaa	rechaza	ok
+SIM	ej346	bbaab	rechaza	ok
+SIM	ej346	bbaac	rechaza	ok
+SIM	ej346	bbaba	rechaza	ok
+SIM	ej346	bbabb	rechaza	ok
+SIM	ej346	bbabc	rechaza	ok
+SIM	ej346	bbaca	rechaza	ok
+SIM	ej346	bbacb	rechaza	ok
+SIM	ej346	bbacc	rechaza	ok
+SIM	ej346	bbbaa	rechaza	ok
+SIM	ej346	bbbab	rechaza	ok
+SIM	ej346	bbbac	rechaza	ok
+SIM	ej346	bbbba	rechaza	ok
+SIM	ej346	bbbbb	rechaza	ok
+SIM	ej346	bbbbc	rechaza	ok
+SIM	ej346	bbbca	rechaza	ok
+SIM	ej346	bbbcb	rechaza	ok
+SIM	ej346	bbbcc	rechaza	ok
+SIM	ej346	bbcaa	rechaza	ok
+SIM	ej346	bbcab	rechaza	ok
+SIM	ej346	bbcac	rechaza	ok
+SIM	ej346	bbcba	rechaza	ok
+SIM	ej346	bbcbb	rechaza	ok
+SIM	ej346	bbcbc	rechaza	ok
+SIM	ej346	bbcca	rechaza	ok
+SIM	ej346	bbccb	rechaza	ok
+SIM	ej346	bbccc	rechaza	ok
+SIM	ej346	bcaaa	rechaza	ok
+SIM	ej346	bcaab	rechaza	ok
+SIM	ej346	bcaac	rechaza	ok
+SIM	ej346	bcaba	rechaza	ok
+SIM	ej346	bcabb	rechaza	ok
+SIM	ej346	bcabc	rechaza	ok
+SIM	ej346	bcaca	rechaza	ok
+SIM	ej346	bcacb	rechaza	ok
+SIM	ej346	bcacc	rechaza	ok
+SIM	ej346	bcbaa	rechaza	ok
+SIM	ej346	bcbab	rechaza	ok
+SIM	ej346	bcbac	rechaza	ok
+SIM	ej346	bcbba	rechaza	ok
+SIM	ej346	bcbbb	rechaza	ok
+SIM	ej346	bcbbc	rechaza	ok
+SIM	ej346	bcbca	rechaza	ok
+SIM	ej346	bcbcb	rechaza	ok
+SIM	ej346	bcbcc	rechaza	ok
+SIM	ej346	bccaa	rechaza	ok
+SIM	ej346	bccab	rechaza	ok
+SIM	ej346	bccac	rechaza	ok
+SIM	ej346	bccba	rechaza	ok
+SIM	ej346	bccbb	rechaza	ok
+SIM	ej346	bccbc	rechaza	ok
+SIM	ej346	bccca	rechaza	ok
+SIM	ej346	bcccb	rechaza	ok
+SIM	ej346	bcccc	rechaza	ok
+SIM	ej346	caaaa	rechaza	ok
+SIM	ej346	caaab	rechaza	ok
+SIM	ej346	caaac	rechaza	ok
+SIM	ej346	caaba	rechaza	ok
+SIM	ej346	caabb	rechaza	ok
+SIM	ej346	caabc	rechaza	ok
+SIM	ej346	caaca	rechaza	ok
+SIM	ej346	caacb	rechaza	ok
+SIM	ej346	caacc	rechaza	ok
+SIM	ej346	cabaa	rechaza	ok
+SIM	ej346	cabab	rechaza	ok
+SIM	ej346	cabac	rechaza	ok
+SIM	ej346	cabba	rechaza	ok
+SIM	ej346	cabbb	rechaza	ok
+SIM	ej346	cabbc	rechaza	ok
+SIM	ej346	cabca	rechaza	ok
+SIM	ej346	cabcb	rechaza	ok
+SIM	ej346	cabcc	rechaza	ok
+SIM	ej346	cacaa	rechaza	ok
+SIM	ej346	cacab	rechaza	ok
+SIM	ej346	cacac	rechaza	ok
+SIM	ej346	cacba	rechaza	ok
+SIM	ej346	cacbb	rechaza	ok
+SIM	ej346	cacbc	rechaza	ok
+SIM	ej346	cacca	rechaza	ok
+SIM	ej346	caccb	rechaza	ok
+SIM	ej346	caccc	rechaza	ok
+SIM	ej346	cbaaa	rechaza	ok
+SIM	ej346	cbaab	rechaza	ok
+SIM	ej346	cbaac	rechaza	ok
+SIM	ej346	cbaba	rechaza	ok
+SIM	ej346	cbabb	rechaza	ok
+SIM	ej346	cbabc	rechaza	ok
+SIM	ej346	cbaca	rechaza	ok
+SIM	ej346	cbacb	rechaza	ok
+SIM	ej346	cbacc	rechaza	ok
+SIM	ej346	cbbaa	rechaza	ok
+SIM	ej346	cbbab	rechaza	ok
+SIM	ej346	cbbac	rechaza	ok
+SIM	ej346	cbbba	rechaza	ok
+SIM	ej346	cbbbb	rechaza	ok
+SIM	ej346	cbbbc	rechaza	ok
+SIM	ej346	cbbca	rechaza	ok
+SIM	ej346	cbbcb	rechaza	ok
+SIM	ej346	cbbcc	rechaza	ok
+SIM	ej346	cbcaa	rechaza	ok
+SIM	ej346	cbcab	rechaza	ok
+SIM	ej346	cbcac	rechaza	ok
+SIM	ej346	cbcba	rechaza	ok
+SIM	ej346	cbcbb	rechaza	ok
+SIM	ej346	cbcbc	rechaza	ok
+SIM	ej346	cbcca	rechaza	ok
+SIM	ej346	cbccb	rechaza	ok
+SIM	ej346	cbccc	rechaza	ok
+SIM	ej346	ccaaa	rechaza	ok
+SIM	ej346	ccaab	rechaza	ok
+SIM	ej346	ccaac	rechaza	ok
+SIM	ej346	ccaba	rechaza	ok
+SIM	ej346	ccabb	rechaza	ok
+SIM	ej346	ccabc	rechaza	ok
+SIM	ej346	ccaca	rechaza	ok
+SIM	ej346	ccacb	rechaza	ok
+SIM	ej346	ccacc	rechaza	ok
+SIM	ej346	ccbaa	rechaza	ok
+SIM	ej346	ccbab	rechaza	ok
+SIM	ej346	ccbac	rechaza	ok
+SIM	ej346	ccbba	rechaza	ok
+SIM	ej346	ccbbb	rechaza	ok
+SIM	ej346	ccbbc	rechaza	ok
+SIM	ej346	ccbca	rechaza	ok
+SIM	ej346	ccbcb	rechaza	ok
+SIM	ej346	ccbcc	rechaza	ok
+SIM	ej346	cccaa	rechaza	ok
+SIM	ej346	cccab	rechaza	ok
+SIM	ej346	cccac	rechaza	ok
+SIM	ej346	cccba	rechaza	ok
+SIM	ej346	cccbb	rechaza	ok
+SIM	ej346	cccbc	rechaza	ok
+SIM	ej346	cccca	rechaza	ok
+SIM	ej346	ccccb	rechaza	ok
+SIM	ej346	ccccc	acepta	ok
+RESUMEN	ej346	368 de 368 cadenas como se esperaba
+GEN	ej346	λ	0	(q0,λ,Z)
+GEN	ej346	λ	1	(q1,λ,Z) (q4,λ,Z)
+GEN	ej346	λ	2	(q2,λ,Z) (q5,λ,Z)
+GEN	ej346	λ	3	(q3,λ,Z) (q6,λ,Z)
+GEN	ej346	λ	4	(q7,λ,Z)
+GEN	ej346	a	0	(q0,a,Z)
+GEN	ej346	a	1	(q1,a,Z) (q4,a,Z)
+GEN	ej346	a	2	(q1,λ,ZX) (q2,a,Z) (q4,λ,Z) (q5,a,Z)
+GEN	ej346	a	3	(q2,λ,ZX) (q3,a,Z) (q5,λ,Z) (q6,a,Z)
+GEN	ej346	a	4	(q6,λ,Z) (q7,a,Z)
+GEN	ej346	a	5	(q7,λ,Z)
+GEN	ej346	abc	0	(q0,abc,Z)
+GEN	ej346	abc	1	(q1,abc,Z) (q4,abc,Z)
+GEN	ej346	abc	2	(q1,bc,ZX) (q2,abc,Z) (q4,bc,Z) (q5,abc,Z)
+GEN	ej346	abc	3	(q2,bc,ZX) (q3,abc,Z) (q5,bc,Z) (q6,abc,Z)
+GEN	ej346	abc	4	(q2,c,Z) (q5,c,ZX) (q6,bc,Z) (q7,abc,Z)
+GEN	ej346	abc	5	(q3,c,Z) (q6,c,ZX) (q7,bc,Z)
+GEN	ej346	abc	6	(q3,λ,Z) (q6,λ,Z)
+GEN	ej346	abc	7	(q7,λ,Z)
+GEN	ej346	aabbcc	0	(q0,aabbcc,Z)
+GEN	ej346	aabbcc	1	(q1,aabbcc,Z) (q4,aabbcc,Z)
+GEN	ej346	aabbcc	2	(q1,abbcc,ZX) (q2,aabbcc,Z) (q4,abbcc,Z) (q5,aabbcc,Z)
+GEN	ej346	aabbcc	3	(q1,bbcc,ZXX) (q2,abbcc,ZX) (q3,aabbcc,Z) (q4,bbcc,Z) (q5,abbcc,Z) (q6,aabbcc,Z)
+GEN	ej346	aabbcc	4	(q2,bbcc,ZXX) (q5,bbcc,Z) (q6,abbcc,Z) (q7,aabbcc,Z)
+GEN	ej346	aabbcc	5	(q2,bcc,ZX) (q5,bcc,ZX) (q6,bbcc,Z) (q7,abbcc,Z)
+GEN	ej346	aabbcc	6	(q2,cc,Z) (q5,cc,ZXX) (q6,bcc,ZX) (q7,bbcc,Z)
+GEN	ej346	aabbcc	7	(q3,cc,Z) (q6,cc,ZXX)
+GEN	ej346	aabbcc	8	(q3,c,Z) (q6,c,ZX)
+GEN	ej346	aabbcc	9	(q3,λ,Z) (q6,λ,Z)
+GEN	ej346	aabbcc	10	(q7,λ,Z)
+GEN	ej346	aabb	0	(q0,aabb,Z)
+GEN	ej346	aabb	1	(q1,aabb,Z) (q4,aabb,Z)
+GEN	ej346	aabb	2	(q1,abb,ZX) (q2,aabb,Z) (q4,abb,Z) (q5,aabb,Z)
+GEN	ej346	aabb	3	(q1,bb,ZXX) (q2,abb,ZX) (q3,aabb,Z) (q4,bb,Z) (q5,abb,Z) (q6,aabb,Z)
+GEN	ej346	aabb	4	(q2,bb,ZXX) (q5,bb,Z) (q6,abb,Z) (q7,aabb,Z)
+GEN	ej346	aabb	5	(q2,b,ZX) (q5,b,ZX) (q6,bb,Z) (q7,abb,Z)
+GEN	ej346	aabb	6	(q2,λ,Z) (q5,λ,ZXX) (q6,b,ZX) (q7,bb,Z)
+GEN	ej346	aabb	7	(q3,λ,Z) (q6,λ,ZXX)
+GEN	ej346	bbcc	0	(q0,bbcc,Z)
+GEN	ej346	bbcc	1	(q1,bbcc,Z) (q4,bbcc,Z)
+GEN	ej346	bbcc	2	(q2,bbcc,Z) (q5,bbcc,Z)
+GEN	ej346	bbcc	3	(q3,bbcc,Z) (q5,bcc,ZX) (q6,bbcc,Z)
+GEN	ej346	bbcc	4	(q5,cc,ZXX) (q6,bcc,ZX) (q7,bbcc,Z)
+GEN	ej346	bbcc	5	(q6,cc,ZXX)
+GEN	ej346	bbcc	6	(q6,c,ZX)
+GEN	ej346	bbcc	7	(q6,λ,Z)
+GEN	ej346	bbcc	8	(q7,λ,Z)
+GEN	ej346	abcc	0	(q0,abcc,Z)
+GEN	ej346	abcc	1	(q1,abcc,Z) (q4,abcc,Z)
+GEN	ej346	abcc	2	(q1,bcc,ZX) (q2,abcc,Z) (q4,bcc,Z) (q5,abcc,Z)
+GEN	ej346	abcc	3	(q2,bcc,ZX) (q3,abcc,Z) (q5,bcc,Z) (q6,abcc,Z)
+GEN	ej346	abcc	4	(q2,cc,Z) (q5,cc,ZX) (q6,bcc,Z) (q7,abcc,Z)
+GEN	ej346	abcc	5	(q3,cc,Z) (q6,cc,ZX) (q7,bcc,Z)
+GEN	ej346	abcc	6	(q3,c,Z) (q6,c,Z)
+GEN	ej346	abcc	7	(q3,λ,Z) (q7,c,Z)
+GEN	ej346	aabbc	0	(q0,aabbc,Z)
+GEN	ej346	aabbc	1	(q1,aabbc,Z) (q4,aabbc,Z)
+GEN	ej346	aabbc	2	(q1,abbc,ZX) (q2,aabbc,Z) (q4,abbc,Z) (q5,aabbc,Z)
+GEN	ej346	aabbc	3	(q1,bbc,ZXX) (q2,abbc,ZX) (q3,aabbc,Z) (q4,bbc,Z) (q5,abbc,Z) (q6,aabbc,Z)
+GEN	ej346	aabbc	4	(q2,bbc,ZXX) (q5,bbc,Z) (q6,abbc,Z) (q7,aabbc,Z)
+GEN	ej346	aabbc	5	(q2,bc,ZX) (q5,bc,ZX) (q6,bbc,Z) (q7,abbc,Z)
+GEN	ej346	aabbc	6	(q2,c,Z) (q5,c,ZXX) (q6,bc,ZX) (q7,bbc,Z)
+GEN	ej346	aabbc	7	(q3,c,Z) (q6,c,ZXX)
+GEN	ej346	aabbc	8	(q3,λ,Z) (q6,λ,ZX)
+GEN	ej346	c	0	(q0,c,Z)
+GEN	ej346	c	1	(q1,c,Z) (q4,c,Z)
+GEN	ej346	c	2	(q2,c,Z) (q5,c,Z)
+GEN	ej346	c	3	(q3,c,Z) (q6,c,Z)
+GEN	ej346	c	4	(q3,λ,Z) (q7,c,Z)
+GEN	ej346	bc	0	(q0,bc,Z)
+GEN	ej346	bc	1	(q1,bc,Z) (q4,bc,Z)
+GEN	ej346	bc	2	(q2,bc,Z) (q5,bc,Z)
+GEN	ej346	bc	3	(q3,bc,Z) (q5,c,ZX) (q6,bc,Z)
+GEN	ej346	bc	4	(q6,c,ZX) (q7,bc,Z)
+GEN	ej346	bc	5	(q6,λ,Z)
+GEN	ej346	bc	6	(q7,λ,Z)
+GEN	ej346	abb	0	(q0,abb,Z)
+GEN	ej346	abb	1	(q1,abb,Z) (q4,abb,Z)
+GEN	ej346	abb	2	(q1,bb,ZX) (q2,abb,Z) (q4,bb,Z) (q5,abb,Z)
+GEN	ej346	abb	3	(q2,bb,ZX) (q3,abb,Z) (q5,bb,Z) (q6,abb,Z)
+GEN	ej346	abb	4	(q2,b,Z) (q5,b,ZX) (q6,bb,Z) (q7,abb,Z)
+GEN	ej346	abb	5	(q3,b,Z) (q5,λ,ZXX) (q6,b,ZX) (q7,bb,Z)
+GEN	ej346	abb	6	(q6,λ,ZXX)
+GEN	ej346	aaabbc	0	(q0,aaabbc,Z)
+GEN	ej346	aaabbc	1	(q1,aaabbc,Z) (q4,aaabbc,Z)
+GEN	ej346	aaabbc	2	(q1,aabbc,ZX) (q2,aaabbc,Z) (q4,aabbc,Z) (q5,aaabbc,Z)
+GEN	ej346	aaabbc	3	(q1,abbc,ZXX) (q2,aabbc,ZX) (q3,aaabbc,Z) (q4,abbc,Z) (q5,aabbc,Z) (q6,aaabbc,Z)
+GEN	ej346	aaabbc	4	(q1,bbc,ZXXX) (q2,abbc,ZXX) (q4,bbc,Z) (q5,abbc,Z) (q6,aabbc,Z) (q7,aaabbc,Z)
+GEN	ej346	aaabbc	5	(q2,bbc,ZXXX) (q5,bbc,Z) (q6,abbc,Z) (q7,aabbc,Z)
+GEN	ej346	aaabbc	6	(q2,bc,ZXX) (q5,bc,ZX) (q6,bbc,Z) (q7,abbc,Z)
+GEN	ej346	aaabbc	7	(q2,c,ZX) (q5,c,ZXX) (q6,bc,ZX) (q7,bbc,Z)
+GEN	ej346	aaabbc	8	(q6,c,ZXX)
+GEN	ej346	aaabbc	9	(q6,λ,ZX)
+GEN	ej346	aabcc	0	(q0,aabcc,Z)
+GEN	ej346	aabcc	1	(q1,aabcc,Z) (q4,aabcc,Z)
+GEN	ej346	aabcc	2	(q1,abcc,ZX) (q2,aabcc,Z) (q4,abcc,Z) (q5,aabcc,Z)
+GEN	ej346	aabcc	3	(q1,bcc,ZXX) (q2,abcc,ZX) (q3,aabcc,Z) (q4,bcc,Z) (q5,abcc,Z) (q6,aabcc,Z)
+GEN	ej346	aabcc	4	(q2,bcc,ZXX) (q5,bcc,Z) (q6,abcc,Z) (q7,aabcc,Z)
+GEN	ej346	aabcc	5	(q2,cc,ZX) (q5,cc,ZX) (q6,bcc,Z) (q7,abcc,Z)
+GEN	ej346	aabcc	6	(q6,cc,ZX) (q7,bcc,Z)
+GEN	ej346	aabcc	7	(q6,c,Z)
+GEN	ej346	aabcc	8	(q7,c,Z)
+GEN	ej346	ba	0	(q0,ba,Z)
+GEN	ej346	ba	1	(q1,ba,Z) (q4,ba,Z)
+GEN	ej346	ba	2	(q2,ba,Z) (q5,ba,Z)
+GEN	ej346	ba	3	(q3,ba,Z) (q5,a,ZX) (q6,ba,Z)
+GEN	ej346	ba	4	(q6,a,ZX) (q7,ba,Z)
+GEN	ej346	cb	0	(q0,cb,Z)
+GEN	ej346	cb	1	(q1,cb,Z) (q4,cb,Z)
+GEN	ej346	cb	2	(q2,cb,Z) (q5,cb,Z)
+GEN	ej346	cb	3	(q3,cb,Z) (q6,cb,Z)
+GEN	ej346	cb	4	(q3,b,Z) (q7,cb,Z)
+GEN	ej346	aabbbc	0	(q0,aabbbc,Z)
+GEN	ej346	aabbbc	1	(q1,aabbbc,Z) (q4,aabbbc,Z)
+GEN	ej346	aabbbc	2	(q1,abbbc,ZX) (q2,aabbbc,Z) (q4,abbbc,Z) (q5,aabbbc,Z)
+GEN	ej346	aabbbc	3	(q1,bbbc,ZXX) (q2,abbbc,ZX) (q3,aabbbc,Z) (q4,bbbc,Z) (q5,abbbc,Z) (q6,aabbbc,Z)
+GEN	ej346	aabbbc	4	(q2,bbbc,ZXX) (q5,bbbc,Z) (q6,abbbc,Z) (q7,aabbbc,Z)
+GEN	ej346	aabbbc	5	(q2,bbc,ZX) (q5,bbc,ZX) (q6,bbbc,Z) (q7,abbbc,Z)
+GEN	ej346	aabbbc	6	(q2,bc,Z) (q5,bc,ZXX) (q6,bbc,ZX) (q7,bbbc,Z)
+GEN	ej346	aabbbc	7	(q3,bc,Z) (q5,c,ZXXX) (q6,bc,ZXX)
+GEN	ej346	aabbbc	8	(q6,c,ZXXX)
+GEN	ej346	aabbbc	9	(q6,λ,ZXX)
+GEN	ej346	abcab	0	(q0,abcab,Z)
+GEN	ej346	abcab	1	(q1,abcab,Z) (q4,abcab,Z)
+GEN	ej346	abcab	2	(q1,bcab,ZX) (q2,abcab,Z) (q4,bcab,Z) (q5,abcab,Z)
+GEN	ej346	abcab	3	(q2,bcab,ZX) (q3,abcab,Z) (q5,bcab,Z) (q6,abcab,Z)
+GEN	ej346	abcab	4	(q2,cab,Z) (q5,cab,ZX) (q6,bcab,Z) (q7,abcab,Z)
+GEN	ej346	abcab	5	(q3,cab,Z) (q6,cab,ZX) (q7,bcab,Z)
+GEN	ej346	abcab	6	(q3,ab,Z) (q6,ab,Z)
+GEN	ej346	abcab	7	(q7,ab,Z)
+GEN	ej346	aaabcc	0	(q0,aaabcc,Z)
+GEN	ej346	aaabcc	1	(q1,aaabcc,Z) (q4,aaabcc,Z)
+GEN	ej346	aaabcc	2	(q1,aabcc,ZX) (q2,aaabcc,Z) (q4,aabcc,Z) (q5,aaabcc,Z)
+GEN	ej346	aaabcc	3	(q1,abcc,ZXX) (q2,aabcc,ZX) (q3,aaabcc,Z) (q4,abcc,Z) (q5,aabcc,Z) (q6,aaabcc,Z)
+GEN	ej346	aaabcc	4	(q1,bcc,ZXXX) (q2,abcc,ZXX) (q4,bcc,Z) (q5,abcc,Z) (q6,aabcc,Z) (q7,aaabcc,Z)
+GEN	ej346	aaabcc	5	(q2,bcc,ZXXX) (q5,bcc,Z) (q6,abcc,Z) (q7,aabcc,Z)
+GEN	ej346	aaabcc	6	(q2,cc,ZXX) (q5,cc,ZX) (q6,bcc,Z) (q7,abcc,Z)
+GEN	ej346	aaabcc	7	(q6,cc,ZX) (q7,bcc,Z)
+GEN	ej346	aaabcc	8	(q6,c,Z)
+GEN	ej346	aaabcc	9	(q7,c,Z)
+AUTOMATA	ej347	Ej_347_doble_de_ceros_que_de_unos.jff	estado_final	estados=3	transiciones=10
+SIM	ej347	λ	acepta	ok
+SIM	ej347	001	acepta	ok
+SIM	ej347	010	acepta	ok
+SIM	ej347	100	acepta	ok
+SIM	ej347	000011	acepta	ok
+SIM	ej347	011000	acepta	ok
+SIM	ej347	001001	acepta	ok
+SIM	ej347	100100	acepta	ok
+SIM	ej347	0	rechaza	ok
+SIM	ej347	1	rechaza	ok
+SIM	ej347	00	rechaza	ok
+SIM	ej347	01	rechaza	ok
+SIM	ej347	11	rechaza	ok
+SIM	ej347	0011	rechaza	ok
+SIM	ej347	0001	rechaza	ok
+SIM	ej347	000111	rechaza	ok
+SIM	ej347	1100	rechaza	ok
+SIM	ej347	10	rechaza	ok
+SIM	ej347	000	rechaza	ok
+SIM	ej347	011	rechaza	ok
+SIM	ej347	101	rechaza	ok
+SIM	ej347	110	rechaza	ok
+SIM	ej347	111	rechaza	ok
+SIM	ej347	0000	rechaza	ok
+SIM	ej347	0010	rechaza	ok
+SIM	ej347	0100	rechaza	ok
+SIM	ej347	0101	rechaza	ok
+SIM	ej347	0110	rechaza	ok
+SIM	ej347	0111	rechaza	ok
+SIM	ej347	1000	rechaza	ok
+SIM	ej347	1001	rechaza	ok
+SIM	ej347	1010	rechaza	ok
+SIM	ej347	1011	rechaza	ok
+SIM	ej347	1101	rechaza	ok
+SIM	ej347	1110	rechaza	ok
+SIM	ej347	1111	rechaza	ok
+SIM	ej347	00000	rechaza	ok
+SIM	ej347	00001	rechaza	ok
+SIM	ej347	00010	rechaza	ok
+SIM	ej347	00011	rechaza	ok
+SIM	ej347	00100	rechaza	ok
+SIM	ej347	00101	rechaza	ok
+SIM	ej347	00110	rechaza	ok
+SIM	ej347	00111	rechaza	ok
+SIM	ej347	01000	rechaza	ok
+SIM	ej347	01001	rechaza	ok
+SIM	ej347	01010	rechaza	ok
+SIM	ej347	01011	rechaza	ok
+SIM	ej347	01100	rechaza	ok
+SIM	ej347	01101	rechaza	ok
+SIM	ej347	01110	rechaza	ok
+SIM	ej347	01111	rechaza	ok
+SIM	ej347	10000	rechaza	ok
+SIM	ej347	10001	rechaza	ok
+SIM	ej347	10010	rechaza	ok
+SIM	ej347	10011	rechaza	ok
+SIM	ej347	10100	rechaza	ok
+SIM	ej347	10101	rechaza	ok
+SIM	ej347	10110	rechaza	ok
+SIM	ej347	10111	rechaza	ok
+SIM	ej347	11000	rechaza	ok
+SIM	ej347	11001	rechaza	ok
+SIM	ej347	11010	rechaza	ok
+SIM	ej347	11011	rechaza	ok
+SIM	ej347	11100	rechaza	ok
+SIM	ej347	11101	rechaza	ok
+SIM	ej347	11110	rechaza	ok
+SIM	ej347	11111	rechaza	ok
+RESUMEN	ej347	68 de 68 cadenas como se esperaba
+GEN	ej347	λ	0	(q0,λ,Z)
+GEN	ej347	λ	1	(qf,λ,Z)
+GEN	ej347	001	0	(q0,001,Z)
+GEN	ej347	001	1	(q0,01,ZA) (qf,001,Z)
+GEN	ej347	001	2	(q0,1,ZAA)
+GEN	ej347	001	3	(q1,λ,ZA)
+GEN	ej347	001	4	(q0,λ,Z)
+GEN	ej347	001	5	(qf,λ,Z)
+GEN	ej347	010	0	(q0,010,Z)
+GEN	ej347	010	1	(q0,10,ZA) (qf,010,Z)
+GEN	ej347	010	2	(q1,0,Z)
+GEN	ej347	010	3	(q0,0,ZB)
+GEN	ej347	010	4	(q0,λ,Z)
+GEN	ej347	010	5	(qf,λ,Z)
+GEN	ej347	100	0	(q0,100,Z)
+GEN	ej347	100	1	(q1,00,ZB) (qf,100,Z)
+GEN	ej347	100	2	(q0,00,ZBB)
+GEN	ej347	100	3	(q0,0,ZB)
+GEN	ej347	100	4	(q0,λ,Z)
+GEN	ej347	100	5	(qf,λ,Z)
+GEN	ej347	000011	0	(q0,000011,Z)
+GEN	ej347	000011	1	(q0,00011,ZA) (qf,000011,Z)
+GEN	ej347	000011	2	(q0,0011,ZAA)
+GEN	ej347	000011	3	(q0,011,ZAAA)
+GEN	ej347	000011	4	(q0,11,ZAAAA)
+GEN	ej347	000011	5	(q1,1,ZAAA)
+GEN	ej347	000011	6	(q0,1,ZAA)
+GEN	ej347	000011	7	(q1,λ,ZA)
+GEN	ej347	000011	8	(q0,λ,Z)
+GEN	ej347	000011	9	(qf,λ,Z)
+GEN	ej347	011000	0	(q0,011000,Z)
+GEN	ej347	011000	1	(q0,11000,ZA) (qf,011000,Z)
+GEN	ej347	011000	2	(q1,1000,Z)
+GEN	ej347	011000	3	(q0,1000,ZB)
+GEN	ej347	011000	4	(q1,000,ZBB)
+GEN	ej347	011000	5	(q0,000,ZBBB)
+GEN	ej347	011000	6	(q0,00,ZBB)
+GEN	ej347	011000	7	(q0,0,ZB)
+GEN	ej347	011000	8	(q0,λ,Z)
+GEN	ej347	011000	9	(qf,λ,Z)
+GEN	ej347	001001	0	(q0,001001,Z)
+GEN	ej347	001001	1	(q0,01001,ZA) (qf,001001,Z)
+GEN	ej347	001001	2	(q0,1001,ZAA)
+GEN	ej347	001001	3	(q1,001,ZA)
+GEN	ej347	001001	4	(q0,001,Z)
+GEN	ej347	001001	5	(q0,01,ZA) (qf,001,Z)
+GEN	ej347	001001	6	(q0,1,ZAA)
+GEN	ej347	001001	7	(q1,λ,ZA)
+GEN	ej347	001001	8	(q0,λ,Z)
+GEN	ej347	001001	9	(qf,λ,Z)
+GEN	ej347	100100	0	(q0,100100,Z)
+GEN	ej347	100100	1	(q1,00100,ZB) (qf,100100,Z)
+GEN	ej347	100100	2	(q0,00100,ZBB)
+GEN	ej347	100100	3	(q0,0100,ZB)
+GEN	ej347	100100	4	(q0,100,Z)
+GEN	ej347	100100	5	(q1,00,ZB) (qf,100,Z)
+GEN	ej347	100100	6	(q0,00,ZBB)
+GEN	ej347	100100	7	(q0,0,ZB)
+GEN	ej347	100100	8	(q0,λ,Z)
+GEN	ej347	100100	9	(qf,λ,Z)
+GEN	ej347	0	0	(q0,0,Z)
+GEN	ej347	0	1	(q0,λ,ZA) (qf,0,Z)
+GEN	ej347	1	0	(q0,1,Z)
+GEN	ej347	1	1	(q1,λ,ZB) (qf,1,Z)
+GEN	ej347	1	2	(q0,λ,ZBB)
+GEN	ej347	00	0	(q0,00,Z)
+GEN	ej347	00	1	(q0,0,ZA) (qf,00,Z)
+GEN	ej347	00	2	(q0,λ,ZAA)
+GEN	ej347	01	0	(q0,01,Z)
+GEN	ej347	01	1	(q0,1,ZA) (qf,01,Z)
+GEN	ej347	01	2	(q1,λ,Z)
+GEN	ej347	01	3	(q0,λ,ZB)
+GEN	ej347	11	0	(q0,11,Z)
+GEN	ej347	11	1	(q1,1,ZB) (qf,11,Z)
+GEN	ej347	11	2	(q0,1,ZBB)
+GEN	ej347	11	3	(q1,λ,ZBBB)
+GEN	ej347	11	4	(q0,λ,ZBBBB)
+GEN	ej347	0011	0	(q0,0011,Z)
+GEN	ej347	0011	1	(q0,011,ZA) (qf,0011,Z)
+GEN	ej347	0011	2	(q0,11,ZAA)
+GEN	ej347	0011	3	(q1,1,ZA)
+GEN	ej347	0011	4	(q0,1,Z)
+GEN	ej347	0011	5	(q1,λ,ZB) (qf,1,Z)
+GEN	ej347	0011	6	(q0,λ,ZBB)
+GEN	ej347	0001	0	(q0,0001,Z)
+GEN	ej347	0001	1	(q0,001,ZA) (qf,0001,Z)
+GEN	ej347	0001	2	(q0,01,ZAA)
+GEN	ej347	0001	3	(q0,1,ZAAA)
+GEN	ej347	0001	4	(q1,λ,ZAA)
+GEN	ej347	0001	5	(q0,λ,ZA)
+GEN	ej347	000111	0	(q0,000111,Z)
+GEN	ej347	000111	1	(q0,00111,ZA) (qf,000111,Z)
+GEN	ej347	000111	2	(q0,0111,ZAA)
+GEN	ej347	000111	3	(q0,111,ZAAA)
+GEN	ej347	000111	4	(q1,11,ZAA)
+GEN	ej347	000111	5	(q0,11,ZA)
+GEN	ej347	000111	6	(q1,1,Z)
+GEN	ej347	000111	7	(q0,1,ZB)
+GEN	ej347	000111	8	(q1,λ,ZBB)
+GEN	ej347	000111	9	(q0,λ,ZBBB)
+GEN	ej347	1100	0	(q0,1100,Z)
+GEN	ej347	1100	1	(q1,100,ZB) (qf,1100,Z)
+GEN	ej347	1100	2	(q0,100,ZBB)
+GEN	ej347	1100	3	(q1,00,ZBBB)
+GEN	ej347	1100	4	(q0,00,ZBBBB)
+GEN	ej347	1100	5	(q0,0,ZBBB)
+GEN	ej347	1100	6	(q0,λ,ZBB)
+AUTOMATA	ej348	Ej_348_prefijos_con_mas_ceros.jff	estado_final	estados=1	transiciones=3
+SIM	ej348	λ	acepta	ok
+SIM	ej348	0	acepta	ok
+SIM	ej348	01	acepta	ok
+SIM	ej348	0011	acepta	ok
+SIM	ej348	0101	acepta	ok
+SIM	ej348	00100	acepta	ok
+SIM	ej348	001011	acepta	ok
+SIM	ej348	0010110	acepta	ok
+SIM	ej348	1	rechaza	ok
+SIM	ej348	10	rechaza	ok
+SIM	ej348	011	rechaza	ok
+SIM	ej348	0110	rechaza	ok
+SIM	ej348	0110110	rechaza	ok
+SIM	ej348	1100	rechaza	ok
+SIM	ej348	00111	rechaza	ok
+SIM	ej348	01011	rechaza	ok
+SIM	ej348	00	acepta	ok
+SIM	ej348	11	rechaza	ok
+SIM	ej348	000	acepta	ok
+SIM	ej348	001	acepta	ok
+SIM	ej348	010	acepta	ok
+SIM	ej348	100	rechaza	ok
+SIM	ej348	101	rechaza	ok
+SIM	ej348	110	rechaza	ok
+SIM	ej348	111	rechaza	ok
+SIM	ej348	0000	acepta	ok
+SIM	ej348	0001	acepta	ok
+SIM	ej348	0010	acepta	ok
+SIM	ej348	0100	acepta	ok
+SIM	ej348	0111	rechaza	ok
+SIM	ej348	1000	rechaza	ok
+SIM	ej348	1001	rechaza	ok
+SIM	ej348	1010	rechaza	ok
+SIM	ej348	1011	rechaza	ok
+SIM	ej348	1101	rechaza	ok
+SIM	ej348	1110	rechaza	ok
+SIM	ej348	1111	rechaza	ok
+SIM	ej348	00000	acepta	ok
+SIM	ej348	00001	acepta	ok
+SIM	ej348	00010	acepta	ok
+SIM	ej348	00011	acepta	ok
+SIM	ej348	00101	acepta	ok
+SIM	ej348	00110	acepta	ok
+SIM	ej348	01000	acepta	ok
+SIM	ej348	01001	acepta	ok
+SIM	ej348	01010	acepta	ok
+SIM	ej348	01100	rechaza	ok
+SIM	ej348	01101	rechaza	ok
+SIM	ej348	01110	rechaza	ok
+SIM	ej348	01111	rechaza	ok
+SIM	ej348	10000	rechaza	ok
+SIM	ej348	10001	rechaza	ok
+SIM	ej348	10010	rechaza	ok
+SIM	ej348	10011	rechaza	ok
+SIM	ej348	10100	rechaza	ok
+SIM	ej348	10101	rechaza	ok
+SIM	ej348	10110	rechaza	ok
+SIM	ej348	10111	rechaza	ok
+SIM	ej348	11000	rechaza	ok
+SIM	ej348	11001	rechaza	ok
+SIM	ej348	11010	rechaza	ok
+SIM	ej348	11011	rechaza	ok
+SIM	ej348	11100	rechaza	ok
+SIM	ej348	11101	rechaza	ok
+SIM	ej348	11110	rechaza	ok
+SIM	ej348	11111	rechaza	ok
+RESUMEN	ej348	66 de 66 cadenas como se esperaba
+GEN	ej348	λ	0	(q0,λ,Z)
+GEN	ej348	0	0	(q0,0,Z)
+GEN	ej348	0	1	(q0,λ,ZX)
+GEN	ej348	01	0	(q0,01,Z)
+GEN	ej348	01	1	(q0,1,ZX)
+GEN	ej348	01	2	(q0,λ,Z)
+GEN	ej348	0011	0	(q0,0011,Z)
+GEN	ej348	0011	1	(q0,011,ZX)
+GEN	ej348	0011	2	(q0,11,ZXX)
+GEN	ej348	0011	3	(q0,1,ZX)
+GEN	ej348	0011	4	(q0,λ,Z)
+GEN	ej348	0101	0	(q0,0101,Z)
+GEN	ej348	0101	1	(q0,101,ZX)
+GEN	ej348	0101	2	(q0,01,Z)
+GEN	ej348	0101	3	(q0,1,ZX)
+GEN	ej348	0101	4	(q0,λ,Z)
+GEN	ej348	00100	0	(q0,00100,Z)
+GEN	ej348	00100	1	(q0,0100,ZX)
+GEN	ej348	00100	2	(q0,100,ZXX)
+GEN	ej348	00100	3	(q0,00,ZX)
+GEN	ej348	00100	4	(q0,0,ZXX)
+GEN	ej348	00100	5	(q0,λ,ZXXX)
+GEN	ej348	001011	0	(q0,001011,Z)
+GEN	ej348	001011	1	(q0,01011,ZX)
+GEN	ej348	001011	2	(q0,1011,ZXX)
+GEN	ej348	001011	3	(q0,011,ZX)
+GEN	ej348	001011	4	(q0,11,ZXX)
+GEN	ej348	001011	5	(q0,1,ZX)
+GEN	ej348	001011	6	(q0,λ,Z)
+GEN	ej348	0010110	0	(q0,0010110,Z)
+GEN	ej348	0010110	1	(q0,010110,ZX)
+GEN	ej348	0010110	2	(q0,10110,ZXX)
+GEN	ej348	0010110	3	(q0,0110,ZX)
+GEN	ej348	0010110	4	(q0,110,ZXX)
+GEN	ej348	0010110	5	(q0,10,ZX)
+GEN	ej348	0010110	6	(q0,0,Z)
+GEN	ej348	0010110	7	(q0,λ,ZX)
+GEN	ej348	1	0	(q0,1,Z)
+GEN	ej348	10	0	(q0,10,Z)
+GEN	ej348	011	0	(q0,011,Z)
+GEN	ej348	011	1	(q0,11,ZX)
+GEN	ej348	011	2	(q0,1,Z)
+GEN	ej348	0110	0	(q0,0110,Z)
+GEN	ej348	0110	1	(q0,110,ZX)
+GEN	ej348	0110	2	(q0,10,Z)
+GEN	ej348	0110110	0	(q0,0110110,Z)
+GEN	ej348	0110110	1	(q0,110110,ZX)
+GEN	ej348	0110110	2	(q0,10110,Z)
+GEN	ej348	1100	0	(q0,1100,Z)
+GEN	ej348	00111	0	(q0,00111,Z)
+GEN	ej348	00111	1	(q0,0111,ZX)
+GEN	ej348	00111	2	(q0,111,ZXX)
+GEN	ej348	00111	3	(q0,11,ZX)
+GEN	ej348	00111	4	(q0,1,Z)
+GEN	ej348	01011	0	(q0,01011,Z)
+GEN	ej348	01011	1	(q0,1011,ZX)
+GEN	ej348	01011	2	(q0,011,Z)
+GEN	ej348	01011	3	(q0,11,ZX)
+GEN	ej348	01011	4	(q0,1,Z)
+AUTOMATA	ej349	Ej_349_an_bm_cnm.jff	estado_final	estados=4	transiciones=10
+SIM	ej349	λ	acepta	ok
+SIM	ej349	ac	acepta	ok
+SIM	ej349	bc	acepta	ok
+SIM	ej349	aacc	acepta	ok
+SIM	ej349	abcc	acepta	ok
+SIM	ej349	aabccc	acepta	ok
+SIM	ej349	abbccc	acepta	ok
+SIM	ej349	aaaccc	acepta	ok
+SIM	ej349	bbbccc	acepta	ok
+SIM	ej349	a	rechaza	ok
+SIM	ej349	b	rechaza	ok
+SIM	ej349	c	rechaza	ok
+SIM	ej349	abc	rechaza	ok
+SIM	ej349	abccc	rechaza	ok
+SIM	ej349	ccab	rechaza	ok
+SIM	ej349	aaccc	rechaza	ok
+SIM	ej349	aabbc	rechaza	ok
+SIM	ej349	ba	rechaza	ok
+SIM	ej349	aaacccc	rechaza	ok
+SIM	ej349	aa	rechaza	ok
+SIM	ej349	ab	rechaza	ok
+SIM	ej349	bb	rechaza	ok
+SIM	ej349	ca	rechaza	ok
+SIM	ej349	cb	rechaza	ok
+SIM	ej349	cc	rechaza	ok
+SIM	ej349	aaa	rechaza	ok
+SIM	ej349	aab	rechaza	ok
+SIM	ej349	aac	rechaza	ok
+SIM	ej349	aba	rechaza	ok
+SIM	ej349	abb	rechaza	ok
+SIM	ej349	aca	rechaza	ok
+SIM	ej349	acb	rechaza	ok
+SIM	ej349	acc	rechaza	ok
+SIM	ej349	baa	rechaza	ok
+SIM	ej349	bab	rechaza	ok
+SIM	ej349	bac	rechaza	ok
+SIM	ej349	bba	rechaza	ok
+SIM	ej349	bbb	rechaza	ok
+SIM	ej349	bbc	rechaza	ok
+SIM	ej349	bca	rechaza	ok
+SIM	ej349	bcb	rechaza	ok
+SIM	ej349	bcc	rechaza	ok
+SIM	ej349	caa	rechaza	ok
+SIM	ej349	cab	rechaza	ok
+SIM	ej349	cac	rechaza	ok
+SIM	ej349	cba	rechaza	ok
+SIM	ej349	cbb	rechaza	ok
+SIM	ej349	cbc	rechaza	ok
+SIM	ej349	cca	rechaza	ok
+SIM	ej349	ccb	rechaza	ok
+SIM	ej349	ccc	rechaza	ok
+SIM	ej349	aaaa	rechaza	ok
+SIM	ej349	aaab	rechaza	ok
+SIM	ej349	aaac	rechaza	ok
+SIM	ej349	aaba	rechaza	ok
+SIM	ej349	aabb	rechaza	ok
+SIM	ej349	aabc	rechaza	ok
+SIM	ej349	aaca	rechaza	ok
+SIM	ej349	aacb	rechaza	ok
+SIM	ej349	abaa	rechaza	ok
+SIM	ej349	abab	rechaza	ok
+SIM	ej349	abac	rechaza	ok
+SIM	ej349	abba	rechaza	ok
+SIM	ej349	abbb	rechaza	ok
+SIM	ej349	abbc	rechaza	ok
+SIM	ej349	abca	rechaza	ok
+SIM	ej349	abcb	rechaza	ok
+SIM	ej349	acaa	rechaza	ok
+SIM	ej349	acab	rechaza	ok
+SIM	ej349	acac	rechaza	ok
+SIM	ej349	acba	rechaza	ok
+SIM	ej349	acbb	rechaza	ok
+SIM	ej349	acbc	rechaza	ok
+SIM	ej349	acca	rechaza	ok
+SIM	ej349	accb	rechaza	ok
+SIM	ej349	accc	rechaza	ok
+SIM	ej349	baaa	rechaza	ok
+SIM	ej349	baab	rechaza	ok
+SIM	ej349	baac	rechaza	ok
+SIM	ej349	baba	rechaza	ok
+SIM	ej349	babb	rechaza	ok
+SIM	ej349	babc	rechaza	ok
+SIM	ej349	baca	rechaza	ok
+SIM	ej349	bacb	rechaza	ok
+SIM	ej349	bacc	rechaza	ok
+SIM	ej349	bbaa	rechaza	ok
+SIM	ej349	bbab	rechaza	ok
+SIM	ej349	bbac	rechaza	ok
+SIM	ej349	bbba	rechaza	ok
+SIM	ej349	bbbb	rechaza	ok
+SIM	ej349	bbbc	rechaza	ok
+SIM	ej349	bbca	rechaza	ok
+SIM	ej349	bbcb	rechaza	ok
+SIM	ej349	bbcc	acepta	ok
+SIM	ej349	bcaa	rechaza	ok
+SIM	ej349	bcab	rechaza	ok
+SIM	ej349	bcac	rechaza	ok
+SIM	ej349	bcba	rechaza	ok
+SIM	ej349	bcbb	rechaza	ok
+SIM	ej349	bcbc	rechaza	ok
+SIM	ej349	bcca	rechaza	ok
+SIM	ej349	bccb	rechaza	ok
+SIM	ej349	bccc	rechaza	ok
+SIM	ej349	caaa	rechaza	ok
+SIM	ej349	caab	rechaza	ok
+SIM	ej349	caac	rechaza	ok
+SIM	ej349	caba	rechaza	ok
+SIM	ej349	cabb	rechaza	ok
+SIM	ej349	cabc	rechaza	ok
+SIM	ej349	caca	rechaza	ok
+SIM	ej349	cacb	rechaza	ok
+SIM	ej349	cacc	rechaza	ok
+SIM	ej349	cbaa	rechaza	ok
+SIM	ej349	cbab	rechaza	ok
+SIM	ej349	cbac	rechaza	ok
+SIM	ej349	cbba	rechaza	ok
+SIM	ej349	cbbb	rechaza	ok
+SIM	ej349	cbbc	rechaza	ok
+SIM	ej349	cbca	rechaza	ok
+SIM	ej349	cbcb	rechaza	ok
+SIM	ej349	cbcc	rechaza	ok
+SIM	ej349	ccaa	rechaza	ok
+SIM	ej349	ccac	rechaza	ok
+SIM	ej349	ccba	rechaza	ok
+SIM	ej349	ccbb	rechaza	ok
+SIM	ej349	ccbc	rechaza	ok
+SIM	ej349	ccca	rechaza	ok
+SIM	ej349	cccb	rechaza	ok
+SIM	ej349	cccc	rechaza	ok
+SIM	ej349	aaaaa	rechaza	ok
+SIM	ej349	aaaab	rechaza	ok
+SIM	ej349	aaaac	rechaza	ok
+SIM	ej349	aaaba	rechaza	ok
+SIM	ej349	aaabb	rechaza	ok
+SIM	ej349	aaabc	rechaza	ok
+SIM	ej349	aaaca	rechaza	ok
+SIM	ej349	aaacb	rechaza	ok
+SIM	ej349	aaacc	rechaza	ok
+SIM	ej349	aabaa	rechaza	ok
+SIM	ej349	aabab	rechaza	ok
+SIM	ej349	aabac	rechaza	ok
+SIM	ej349	aabba	rechaza	ok
+SIM	ej349	aabbb	rechaza	ok
+SIM	ej349	aabca	rechaza	ok
+SIM	ej349	aabcb	rechaza	ok
+SIM	ej349	aabcc	rechaza	ok
+SIM	ej349	aacaa	rechaza	ok
+SIM	ej349	aacab	rechaza	ok
+SIM	ej349	aacac	rechaza	ok
+SIM	ej349	aacba	rechaza	ok
+SIM	ej349	aacbb	rechaza	ok
+SIM	ej349	aacbc	rechaza	ok
+SIM	ej349	aacca	rechaza	ok
+SIM	ej349	aaccb	rechaza	ok
+SIM	ej349	abaaa	rechaza	ok
+SIM	ej349	abaab	rechaza	ok
+SIM	ej349	abaac	rechaza	ok
+SIM	ej349	ababa	rechaza	ok
+SIM	ej349	ababb	rechaza	ok
+SIM	ej349	ababc	rechaza	ok
+SIM	ej349	abaca	rechaza	ok
+SIM	ej349	abacb	rechaza	ok
+SIM	ej349	abacc	rechaza	ok
+SIM	ej349	abbaa	rechaza	ok
+SIM	ej349	abbab	rechaza	ok
+SIM	ej349	abbac	rechaza	ok
+SIM	ej349	abbba	rechaza	ok
+SIM	ej349	abbbb	rechaza	ok
+SIM	ej349	abbbc	rechaza	ok
+SIM	ej349	abbca	rechaza	ok
+SIM	ej349	abbcb	rechaza	ok
+SIM	ej349	abbcc	rechaza	ok
+SIM	ej349	abcaa	rechaza	ok
+SIM	ej349	abcab	rechaza	ok
+SIM	ej349	abcac	rechaza	ok
+SIM	ej349	abcba	rechaza	ok
+SIM	ej349	abcbb	rechaza	ok
+SIM	ej349	abcbc	rechaza	ok
+SIM	ej349	abcca	rechaza	ok
+SIM	ej349	abccb	rechaza	ok
+SIM	ej349	acaaa	rechaza	ok
+SIM	ej349	acaab	rechaza	ok
+SIM	ej349	acaac	rechaza	ok
+SIM	ej349	acaba	rechaza	ok
+SIM	ej349	acabb	rechaza	ok
+SIM	ej349	acabc	rechaza	ok
+SIM	ej349	acaca	rechaza	ok
+SIM	ej349	acacb	rechaza	ok
+SIM	ej349	acacc	rechaza	ok
+SIM	ej349	acbaa	rechaza	ok
+SIM	ej349	acbab	rechaza	ok
+SIM	ej349	acbac	rechaza	ok
+SIM	ej349	acbba	rechaza	ok
+SIM	ej349	acbbb	rechaza	ok
+SIM	ej349	acbbc	rechaza	ok
+SIM	ej349	acbca	rechaza	ok
+SIM	ej349	acbcb	rechaza	ok
+SIM	ej349	acbcc	rechaza	ok
+SIM	ej349	accaa	rechaza	ok
+SIM	ej349	accab	rechaza	ok
+SIM	ej349	accac	rechaza	ok
+SIM	ej349	accba	rechaza	ok
+SIM	ej349	accbb	rechaza	ok
+SIM	ej349	accbc	rechaza	ok
+SIM	ej349	accca	rechaza	ok
+SIM	ej349	acccb	rechaza	ok
+SIM	ej349	acccc	rechaza	ok
+SIM	ej349	baaaa	rechaza	ok
+SIM	ej349	baaab	rechaza	ok
+SIM	ej349	baaac	rechaza	ok
+SIM	ej349	baaba	rechaza	ok
+SIM	ej349	baabb	rechaza	ok
+SIM	ej349	baabc	rechaza	ok
+SIM	ej349	baaca	rechaza	ok
+SIM	ej349	baacb	rechaza	ok
+SIM	ej349	baacc	rechaza	ok
+SIM	ej349	babaa	rechaza	ok
+SIM	ej349	babab	rechaza	ok
+SIM	ej349	babac	rechaza	ok
+SIM	ej349	babba	rechaza	ok
+SIM	ej349	babbb	rechaza	ok
+SIM	ej349	babbc	rechaza	ok
+SIM	ej349	babca	rechaza	ok
+SIM	ej349	babcb	rechaza	ok
+SIM	ej349	babcc	rechaza	ok
+SIM	ej349	bacaa	rechaza	ok
+SIM	ej349	bacab	rechaza	ok
+SIM	ej349	bacac	rechaza	ok
+SIM	ej349	bacba	rechaza	ok
+SIM	ej349	bacbb	rechaza	ok
+SIM	ej349	bacbc	rechaza	ok
+SIM	ej349	bacca	rechaza	ok
+SIM	ej349	baccb	rechaza	ok
+SIM	ej349	baccc	rechaza	ok
+SIM	ej349	bbaaa	rechaza	ok
+SIM	ej349	bbaab	rechaza	ok
+SIM	ej349	bbaac	rechaza	ok
+SIM	ej349	bbaba	rechaza	ok
+SIM	ej349	bbabb	rechaza	ok
+SIM	ej349	bbabc	rechaza	ok
+SIM	ej349	bbaca	rechaza	ok
+SIM	ej349	bbacb	rechaza	ok
+SIM	ej349	bbacc	rechaza	ok
+SIM	ej349	bbbaa	rechaza	ok
+SIM	ej349	bbbab	rechaza	ok
+SIM	ej349	bbbac	rechaza	ok
+SIM	ej349	bbbba	rechaza	ok
+SIM	ej349	bbbbb	rechaza	ok
+SIM	ej349	bbbbc	rechaza	ok
+SIM	ej349	bbbca	rechaza	ok
+SIM	ej349	bbbcb	rechaza	ok
+SIM	ej349	bbbcc	rechaza	ok
+SIM	ej349	bbcaa	rechaza	ok
+SIM	ej349	bbcab	rechaza	ok
+SIM	ej349	bbcac	rechaza	ok
+SIM	ej349	bbcba	rechaza	ok
+SIM	ej349	bbcbb	rechaza	ok
+SIM	ej349	bbcbc	rechaza	ok
+SIM	ej349	bbcca	rechaza	ok
+SIM	ej349	bbccb	rechaza	ok
+SIM	ej349	bbccc	rechaza	ok
+SIM	ej349	bcaaa	rechaza	ok
+SIM	ej349	bcaab	rechaza	ok
+SIM	ej349	bcaac	rechaza	ok
+SIM	ej349	bcaba	rechaza	ok
+SIM	ej349	bcabb	rechaza	ok
+SIM	ej349	bcabc	rechaza	ok
+SIM	ej349	bcaca	rechaza	ok
+SIM	ej349	bcacb	rechaza	ok
+SIM	ej349	bcacc	rechaza	ok
+SIM	ej349	bcbaa	rechaza	ok
+SIM	ej349	bcbab	rechaza	ok
+SIM	ej349	bcbac	rechaza	ok
+SIM	ej349	bcbba	rechaza	ok
+SIM	ej349	bcbbb	rechaza	ok
+SIM	ej349	bcbbc	rechaza	ok
+SIM	ej349	bcbca	rechaza	ok
+SIM	ej349	bcbcb	rechaza	ok
+SIM	ej349	bcbcc	rechaza	ok
+SIM	ej349	bccaa	rechaza	ok
+SIM	ej349	bccab	rechaza	ok
+SIM	ej349	bccac	rechaza	ok
+SIM	ej349	bccba	rechaza	ok
+SIM	ej349	bccbb	rechaza	ok
+SIM	ej349	bccbc	rechaza	ok
+SIM	ej349	bccca	rechaza	ok
+SIM	ej349	bcccb	rechaza	ok
+SIM	ej349	bcccc	rechaza	ok
+SIM	ej349	caaaa	rechaza	ok
+SIM	ej349	caaab	rechaza	ok
+SIM	ej349	caaac	rechaza	ok
+SIM	ej349	caaba	rechaza	ok
+SIM	ej349	caabb	rechaza	ok
+SIM	ej349	caabc	rechaza	ok
+SIM	ej349	caaca	rechaza	ok
+SIM	ej349	caacb	rechaza	ok
+SIM	ej349	caacc	rechaza	ok
+SIM	ej349	cabaa	rechaza	ok
+SIM	ej349	cabab	rechaza	ok
+SIM	ej349	cabac	rechaza	ok
+SIM	ej349	cabba	rechaza	ok
+SIM	ej349	cabbb	rechaza	ok
+SIM	ej349	cabbc	rechaza	ok
+SIM	ej349	cabca	rechaza	ok
+SIM	ej349	cabcb	rechaza	ok
+SIM	ej349	cabcc	rechaza	ok
+SIM	ej349	cacaa	rechaza	ok
+SIM	ej349	cacab	rechaza	ok
+SIM	ej349	cacac	rechaza	ok
+SIM	ej349	cacba	rechaza	ok
+SIM	ej349	cacbb	rechaza	ok
+SIM	ej349	cacbc	rechaza	ok
+SIM	ej349	cacca	rechaza	ok
+SIM	ej349	caccb	rechaza	ok
+SIM	ej349	caccc	rechaza	ok
+SIM	ej349	cbaaa	rechaza	ok
+SIM	ej349	cbaab	rechaza	ok
+SIM	ej349	cbaac	rechaza	ok
+SIM	ej349	cbaba	rechaza	ok
+SIM	ej349	cbabb	rechaza	ok
+SIM	ej349	cbabc	rechaza	ok
+SIM	ej349	cbaca	rechaza	ok
+SIM	ej349	cbacb	rechaza	ok
+SIM	ej349	cbacc	rechaza	ok
+SIM	ej349	cbbaa	rechaza	ok
+SIM	ej349	cbbab	rechaza	ok
+SIM	ej349	cbbac	rechaza	ok
+SIM	ej349	cbbba	rechaza	ok
+SIM	ej349	cbbbb	rechaza	ok
+SIM	ej349	cbbbc	rechaza	ok
+SIM	ej349	cbbca	rechaza	ok
+SIM	ej349	cbbcb	rechaza	ok
+SIM	ej349	cbbcc	rechaza	ok
+SIM	ej349	cbcaa	rechaza	ok
+SIM	ej349	cbcab	rechaza	ok
+SIM	ej349	cbcac	rechaza	ok
+SIM	ej349	cbcba	rechaza	ok
+SIM	ej349	cbcbb	rechaza	ok
+SIM	ej349	cbcbc	rechaza	ok
+SIM	ej349	cbcca	rechaza	ok
+SIM	ej349	cbccb	rechaza	ok
+SIM	ej349	cbccc	rechaza	ok
+SIM	ej349	ccaaa	rechaza	ok
+SIM	ej349	ccaab	rechaza	ok
+SIM	ej349	ccaac	rechaza	ok
+SIM	ej349	ccaba	rechaza	ok
+SIM	ej349	ccabb	rechaza	ok
+SIM	ej349	ccabc	rechaza	ok
+SIM	ej349	ccaca	rechaza	ok
+SIM	ej349	ccacb	rechaza	ok
+SIM	ej349	ccacc	rechaza	ok
+SIM	ej349	ccbaa	rechaza	ok
+SIM	ej349	ccbab	rechaza	ok
+SIM	ej349	ccbac	rechaza	ok
+SIM	ej349	ccbba	rechaza	ok
+SIM	ej349	ccbbb	rechaza	ok
+SIM	ej349	ccbbc	rechaza	ok
+SIM	ej349	ccbca	rechaza	ok
+SIM	ej349	ccbcb	rechaza	ok
+SIM	ej349	ccbcc	rechaza	ok
+SIM	ej349	cccaa	rechaza	ok
+SIM	ej349	cccab	rechaza	ok
+SIM	ej349	cccac	rechaza	ok
+SIM	ej349	cccba	rechaza	ok
+SIM	ej349	cccbb	rechaza	ok
+SIM	ej349	cccbc	rechaza	ok
+SIM	ej349	cccca	rechaza	ok
+SIM	ej349	ccccb	rechaza	ok
+SIM	ej349	ccccc	rechaza	ok
+RESUMEN	ej349	369 de 369 cadenas como se esperaba
+GEN	ej349	λ	0	(q0,λ,Z)
+GEN	ej349	λ	1	(qf,λ,Z)
+GEN	ej349	ac	0	(q0,ac,Z)
+GEN	ej349	ac	1	(q0,c,ZX) (qf,ac,Z)
+GEN	ej349	ac	2	(q2,λ,Z)
+GEN	ej349	ac	3	(qf,λ,Z)
+GEN	ej349	bc	0	(q0,bc,Z)
+GEN	ej349	bc	1	(q1,c,ZX) (qf,bc,Z)
+GEN	ej349	bc	2	(q2,λ,Z)
+GEN	ej349	bc	3	(qf,λ,Z)
+GEN	ej349	aacc	0	(q0,aacc,Z)
+GEN	ej349	aacc	1	(q0,acc,ZX) (qf,aacc,Z)
+GEN	ej349	aacc	2	(q0,cc,ZXX)
+GEN	ej349	aacc	3	(q2,c,ZX)
+GEN	ej349	aacc	4	(q2,λ,Z)
+GEN	ej349	aacc	5	(qf,λ,Z)
+GEN	ej349	abcc	0	(q0,abcc,Z)
+GEN	ej349	abcc	1	(q0,bcc,ZX) (qf,abcc,Z)
+GEN	ej349	abcc	2	(q1,cc,ZXX)
+GEN	ej349	abcc	3	(q2,c,ZX)
+GEN	ej349	abcc	4	(q2,λ,Z)
+GEN	ej349	abcc	5	(qf,λ,Z)
+GEN	ej349	aabccc	0	(q0,aabccc,Z)
+GEN	ej349	aabccc	1	(q0,abccc,ZX) (qf,aabccc,Z)
+GEN	ej349	aabccc	2	(q0,bccc,ZXX)
+GEN	ej349	aabccc	3	(q1,ccc,ZXXX)
+GEN	ej349	aabccc	4	(q2,cc,ZXX)
+GEN	ej349	aabccc	5	(q2,c,ZX)
+GEN	ej349	aabccc	6	(q2,λ,Z)
+GEN	ej349	aabccc	7	(qf,λ,Z)
+GEN	ej349	abbccc	0	(q0,abbccc,Z)
+GEN	ej349	abbccc	1	(q0,bbccc,ZX) (qf,abbccc,Z)
+GEN	ej349	abbccc	2	(q1,bccc,ZXX)
+GEN	ej349	abbccc	3	(q1,ccc,ZXXX)
+GEN	ej349	abbccc	4	(q2,cc,ZXX)
+GEN	ej349	abbccc	5	(q2,c,ZX)
+GEN	ej349	abbccc	6	(q2,λ,Z)
+GEN	ej349	abbccc	7	(qf,λ,Z)
+GEN	ej349	aaaccc	0	(q0,aaaccc,Z)
+GEN	ej349	aaaccc	1	(q0,aaccc,ZX) (qf,aaaccc,Z)
+GEN	ej349	aaaccc	2	(q0,accc,ZXX)
+GEN	ej349	aaaccc	3	(q0,ccc,ZXXX)
+GEN	ej349	aaaccc	4	(q2,cc,ZXX)
+GEN	ej349	aaaccc	5	(q2,c,ZX)
+GEN	ej349	aaaccc	6	(q2,λ,Z)
+GEN	ej349	aaaccc	7	(qf,λ,Z)
+GEN	ej349	bbbccc	0	(q0,bbbccc,Z)
+GEN	ej349	bbbccc	1	(q1,bbccc,ZX) (qf,bbbccc,Z)
+GEN	ej349	bbbccc	2	(q1,bccc,ZXX)
+GEN	ej349	bbbccc	3	(q1,ccc,ZXXX)
+GEN	ej349	bbbccc	4	(q2,cc,ZXX)
+GEN	ej349	bbbccc	5	(q2,c,ZX)
+GEN	ej349	bbbccc	6	(q2,λ,Z)
+GEN	ej349	bbbccc	7	(qf,λ,Z)
+GEN	ej349	a	0	(q0,a,Z)
+GEN	ej349	a	1	(q0,λ,ZX) (qf,a,Z)
+GEN	ej349	b	0	(q0,b,Z)
+GEN	ej349	b	1	(q1,λ,ZX) (qf,b,Z)
+GEN	ej349	c	0	(q0,c,Z)
+GEN	ej349	c	1	(qf,c,Z)
+GEN	ej349	abc	0	(q0,abc,Z)
+GEN	ej349	abc	1	(q0,bc,ZX) (qf,abc,Z)
+GEN	ej349	abc	2	(q1,c,ZXX)
+GEN	ej349	abc	3	(q2,λ,ZX)
+GEN	ej349	abccc	0	(q0,abccc,Z)
+GEN	ej349	abccc	1	(q0,bccc,ZX) (qf,abccc,Z)
+GEN	ej349	abccc	2	(q1,ccc,ZXX)
+GEN	ej349	abccc	3	(q2,cc,ZX)
+GEN	ej349	abccc	4	(q2,c,Z)
+GEN	ej349	abccc	5	(qf,c,Z)
+GEN	ej349	ccab	0	(q0,ccab,Z)
+GEN	ej349	ccab	1	(qf,ccab,Z)
+GEN	ej349	aaccc	0	(q0,aaccc,Z)
+GEN	ej349	aaccc	1	(q0,accc,ZX) (qf,aaccc,Z)
+GEN	ej349	aaccc	2	(q0,ccc,ZXX)
+GEN	ej349	aaccc	3	(q2,cc,ZX)
+GEN	ej349	aaccc	4	(q2,c,Z)
+GEN	ej349	aaccc	5	(qf,c,Z)
+GEN	ej349	aabbc	0	(q0,aabbc,Z)
+GEN	ej349	aabbc	1	(q0,abbc,ZX) (qf,aabbc,Z)
+GEN	ej349	aabbc	2	(q0,bbc,ZXX)
+GEN	ej349	aabbc	3	(q1,bc,ZXXX)
+GEN	ej349	aabbc	4	(q1,c,ZXXXX)
+GEN	ej349	aabbc	5	(q2,λ,ZXXX)
+GEN	ej349	ba	0	(q0,ba,Z)
+GEN	ej349	ba	1	(q1,a,ZX) (qf,ba,Z)
+GEN	ej349	aaacccc	0	(q0,aaacccc,Z)
+GEN	ej349	aaacccc	1	(q0,aacccc,ZX) (qf,aaacccc,Z)
+GEN	ej349	aaacccc	2	(q0,acccc,ZXX)
+GEN	ej349	aaacccc	3	(q0,cccc,ZXXX)
+GEN	ej349	aaacccc	4	(q2,ccc,ZXX)
+GEN	ej349	aaacccc	5	(q2,cc,ZX)
+GEN	ej349	aaacccc	6	(q2,c,Z)
+GEN	ej349	aaacccc	7	(qf,c,Z)
+AUTOMATA	ej350	Ej_350_w1_distinto_de_w2_inverso.jff	estado_final	estados=4	transiciones=16
+SIM	ej350	01	acepta	ok
+SIM	ej350	10	acepta	ok
+SIM	ej350	0001	acepta	ok
+SIM	ej350	0010	acepta	ok
+SIM	ej350	0111	acepta	ok
+SIM	ej350	100101	acepta	ok
+SIM	ej350	001101	acepta	ok
+SIM	ej350	λ	rechaza	ok
+SIM	ej350	0	rechaza	ok
+SIM	ej350	00	rechaza	ok
+SIM	ej350	11	rechaza	ok
+SIM	ej350	0110	rechaza	ok
+SIM	ej350	1001	rechaza	ok
+SIM	ej350	0000	rechaza	ok
+SIM	ej350	011110	rechaza	ok
+SIM	ej350	101101	rechaza	ok
+SIM	ej350	001100	rechaza	ok
+SIM	ej350	1	rechaza	ok
+SIM	ej350	000	rechaza	ok
+SIM	ej350	001	rechaza	ok
+SIM	ej350	010	rechaza	ok
+SIM	ej350	011	rechaza	ok
+SIM	ej350	100	rechaza	ok
+SIM	ej350	101	rechaza	ok
+SIM	ej350	110	rechaza	ok
+SIM	ej350	111	rechaza	ok
+SIM	ej350	0011	acepta	ok
+SIM	ej350	0100	acepta	ok
+SIM	ej350	0101	acepta	ok
+SIM	ej350	1000	acepta	ok
+SIM	ej350	1010	acepta	ok
+SIM	ej350	1011	acepta	ok
+SIM	ej350	1100	acepta	ok
+SIM	ej350	1101	acepta	ok
+SIM	ej350	1110	acepta	ok
+SIM	ej350	1111	rechaza	ok
+SIM	ej350	00000	rechaza	ok
+SIM	ej350	00001	rechaza	ok
+SIM	ej350	00010	rechaza	ok
+SIM	ej350	00011	rechaza	ok
+SIM	ej350	00100	rechaza	ok
+SIM	ej350	00101	rechaza	ok
+SIM	ej350	00110	rechaza	ok
+SIM	ej350	00111	rechaza	ok
+SIM	ej350	01000	rechaza	ok
+SIM	ej350	01001	rechaza	ok
+SIM	ej350	01010	rechaza	ok
+SIM	ej350	01011	rechaza	ok
+SIM	ej350	01100	rechaza	ok
+SIM	ej350	01101	rechaza	ok
+SIM	ej350	01110	rechaza	ok
+SIM	ej350	01111	rechaza	ok
+SIM	ej350	10000	rechaza	ok
+SIM	ej350	10001	rechaza	ok
+SIM	ej350	10010	rechaza	ok
+SIM	ej350	10011	rechaza	ok
+SIM	ej350	10100	rechaza	ok
+SIM	ej350	10101	rechaza	ok
+SIM	ej350	10110	rechaza	ok
+SIM	ej350	10111	rechaza	ok
+SIM	ej350	11000	rechaza	ok
+SIM	ej350	11001	rechaza	ok
+SIM	ej350	11010	rechaza	ok
+SIM	ej350	11011	rechaza	ok
+SIM	ej350	11100	rechaza	ok
+SIM	ej350	11101	rechaza	ok
+SIM	ej350	11110	rechaza	ok
+SIM	ej350	11111	rechaza	ok
+RESUMEN	ej350	68 de 68 cadenas como se esperaba
+GEN	ej350	01	0	(q0,01,Z)
+GEN	ej350	01	1	(q0,1,Z0) (q1,01,Z)
+GEN	ej350	01	2	(q0,λ,Z01) (q1,1,Z0)
+GEN	ej350	01	3	(q1,λ,Z01) (q2,λ,Z)
+GEN	ej350	01	4	(qf,λ,Z)
+GEN	ej350	10	0	(q0,10,Z)
+GEN	ej350	10	1	(q0,0,Z1) (q1,10,Z)
+GEN	ej350	10	2	(q0,λ,Z10) (q1,0,Z1)
+GEN	ej350	10	3	(q1,λ,Z10) (q2,λ,Z)
+GEN	ej350	10	4	(qf,λ,Z)
+GEN	ej350	0001	0	(q0,0001,Z)
+GEN	ej350	0001	1	(q0,001,Z0) (q1,0001,Z)
+GEN	ej350	0001	2	(q0,01,Z00) (q1,001,Z0)
+GEN	ej350	0001	3	(q0,1,Z000) (q1,01,Z) (q1,01,Z00)
+GEN	ej350	0001	4	(q0,λ,Z0001) (q1,1,Z0) (q1,1,Z000)
+GEN	ej350	0001	5	(q1,λ,Z0001) (q2,λ,Z) (q2,λ,Z00)
+GEN	ej350	0001	6	(qf,λ,Z)
+GEN	ej350	0010	0	(q0,0010,Z)
+GEN	ej350	0010	1	(q0,010,Z0) (q1,0010,Z)
+GEN	ej350	0010	2	(q0,10,Z00) (q1,010,Z0)
+GEN	ej350	0010	3	(q0,0,Z001) (q1,10,Z) (q1,10,Z00)
+GEN	ej350	0010	4	(q0,λ,Z0010) (q1,0,Z001) (q2,0,Z0)
+GEN	ej350	0010	5	(q1,λ,Z0010) (q2,λ,Z) (q2,λ,Z00)
+GEN	ej350	0010	6	(qf,λ,Z)
+GEN	ej350	0111	0	(q0,0111,Z)
+GEN	ej350	0111	1	(q0,111,Z0) (q1,0111,Z)
+GEN	ej350	0111	2	(q0,11,Z01) (q1,111,Z0)
+GEN	ej350	0111	3	(q0,1,Z011) (q1,11,Z01) (q2,11,Z)
+GEN	ej350	0111	4	(q0,λ,Z0111) (q1,1,Z0) (q1,1,Z011) (qf,11,Z)
+GEN	ej350	0111	5	(q1,λ,Z01) (q1,λ,Z0111) (q2,λ,Z)
+GEN	ej350	0111	6	(qf,λ,Z)
+GEN	ej350	100101	0	(q0,100101,Z)
+GEN	ej350	100101	1	(q0,00101,Z1) (q1,100101,Z)
+GEN	ej350	100101	2	(q0,0101,Z10) (q1,00101,Z1)
+GEN	ej350	100101	3	(q0,101,Z100) (q1,0101,Z10) (q2,0101,Z)
+GEN	ej350	100101	4	(q0,01,Z1001) (q1,101,Z1) (q1,101,Z100) (qf,0101,Z)
+GEN	ej350	100101	5	(q0,1,Z10010) (q1,01,Z) (q1,01,Z1001) (q2,01,Z10)
+GEN	ej350	100101	6	(q0,λ,Z100101) (q1,1,Z10010) (q2,1,Z1) (q2,1,Z100)
+GEN	ej350	100101	7	(q1,λ,Z100101) (q2,λ,Z) (q2,λ,Z10) (q2,λ,Z1001)
+GEN	ej350	100101	8	(qf,λ,Z)
+GEN	ej350	001101	0	(q0,001101,Z)
+GEN	ej350	001101	1	(q0,01101,Z0) (q1,001101,Z)
+GEN	ej350	001101	2	(q0,1101,Z00) (q1,01101,Z0)
+GEN	ej350	001101	3	(q0,101,Z001) (q1,1101,Z) (q1,1101,Z00)
+GEN	ej350	001101	4	(q0,01,Z0011) (q1,101,Z001) (q2,101,Z0)
+GEN	ej350	001101	5	(q0,1,Z00110) (q1,01,Z00) (q1,01,Z0011) (q2,01,Z)
+GEN	ej350	001101	6	(q0,λ,Z001101) (q1,1,Z0) (q1,1,Z00110) (q2,1,Z001) (qf,01,Z)
+GEN	ej350	001101	7	(q1,λ,Z001101) (q2,λ,Z) (q2,λ,Z00) (q2,λ,Z0011)
+GEN	ej350	001101	8	(qf,λ,Z)
+GEN	ej350	λ	0	(q0,λ,Z)
+GEN	ej350	λ	1	(q1,λ,Z)
+GEN	ej350	0	0	(q0,0,Z)
+GEN	ej350	0	1	(q0,λ,Z0) (q1,0,Z)
+GEN	ej350	0	2	(q1,λ,Z0)
+GEN	ej350	00	0	(q0,00,Z)
+GEN	ej350	00	1	(q0,0,Z0) (q1,00,Z)
+GEN	ej350	00	2	(q0,λ,Z00) (q1,0,Z0)
+GEN	ej350	00	3	(q1,λ,Z) (q1,λ,Z00)
+GEN	ej350	11	0	(q0,11,Z)
+GEN	ej350	11	1	(q0,1,Z1) (q1,11,Z)
+GEN	ej350	11	2	(q0,λ,Z11) (q1,1,Z1)
+GEN	ej350	11	3	(q1,λ,Z) (q1,λ,Z11)
+GEN	ej350	0110	0	(q0,0110,Z)
+GEN	ej350	0110	1	(q0,110,Z0) (q1,0110,Z)
+GEN	ej350	0110	2	(q0,10,Z01) (q1,110,Z0)
+GEN	ej350	0110	3	(q0,0,Z011) (q1,10,Z01) (q2,10,Z)
+GEN	ej350	0110	4	(q0,λ,Z0110) (q1,0,Z0) (q1,0,Z011) (qf,10,Z)
+GEN	ej350	0110	5	(q1,λ,Z) (q1,λ,Z0110) (q2,λ,Z01)
+GEN	ej350	1001	0	(q0,1001,Z)
+GEN	ej350	1001	1	(q0,001,Z1) (q1,1001,Z)
+GEN	ej350	1001	2	(q0,01,Z10) (q1,001,Z1)
+GEN	ej350	1001	3	(q0,1,Z100) (q1,01,Z10) (q2,01,Z)
+GEN	ej350	1001	4	(q0,λ,Z1001) (q1,1,Z1) (q1,1,Z100) (qf,01,Z)
+GEN	ej350	1001	5	(q1,λ,Z) (q1,λ,Z1001) (q2,λ,Z10)
+GEN	ej350	0000	0	(q0,0000,Z)
+GEN	ej350	0000	1	(q0,000,Z0) (q1,0000,Z)
+GEN	ej350	0000	2	(q0,00,Z00) (q1,000,Z0)
+GEN	ej350	0000	3	(q0,0,Z000) (q1,00,Z) (q1,00,Z00)
+GEN	ej350	0000	4	(q0,λ,Z0000) (q1,0,Z0) (q1,0,Z000)
+GEN	ej350	0000	5	(q1,λ,Z) (q1,λ,Z00) (q1,λ,Z0000)
+GEN	ej350	011110	0	(q0,011110,Z)
+GEN	ej350	011110	1	(q0,11110,Z0) (q1,011110,Z)
+GEN	ej350	011110	2	(q0,1110,Z01) (q1,11110,Z0)
+GEN	ej350	011110	3	(q0,110,Z011) (q1,1110,Z01) (q2,1110,Z)
+GEN	ej350	011110	4	(q0,10,Z0111) (q1,110,Z0) (q1,110,Z011) (qf,1110,Z)
+GEN	ej350	011110	5	(q0,0,Z01111) (q1,10,Z01) (q1,10,Z0111) (q2,10,Z)
+GEN	ej350	011110	6	(q0,λ,Z011110) (q1,0,Z0) (q1,0,Z011) (q1,0,Z01111) (qf,10,Z)
+GEN	ej350	011110	7	(q1,λ,Z) (q1,λ,Z011110) (q2,λ,Z01) (q2,λ,Z0111)
+GEN	ej350	101101	0	(q0,101101,Z)
+GEN	ej350	101101	1	(q0,01101,Z1) (q1,101101,Z)
+GEN	ej350	101101	2	(q0,1101,Z10) (q1,01101,Z1)
+GEN	ej350	101101	3	(q0,101,Z101) (q1,1101,Z10) (q2,1101,Z)
+GEN	ej350	101101	4	(q0,01,Z1011) (q1,101,Z101) (q2,101,Z1) (qf,1101,Z)
+GEN	ej350	101101	5	(q0,1,Z10110) (q1,01,Z10) (q1,01,Z1011) (q2,01,Z)
+GEN	ej350	101101	6	(q0,λ,Z101101) (q1,1,Z1) (q1,1,Z10110) (q2,1,Z101) (qf,01,Z)
+GEN	ej350	101101	7	(q1,λ,Z) (q1,λ,Z101101) (q2,λ,Z10) (q2,λ,Z1011)
+GEN	ej350	001100	0	(q0,001100,Z)
+GEN	ej350	001100	1	(q0,01100,Z0) (q1,001100,Z)
+GEN	ej350	001100	2	(q0,1100,Z00) (q1,01100,Z0)
+GEN	ej350	001100	3	(q0,100,Z001) (q1,1100,Z) (q1,1100,Z00)
+GEN	ej350	001100	4	(q0,00,Z0011) (q1,100,Z001) (q2,100,Z0)
+GEN	ej350	001100	5	(q0,0,Z00110) (q1,00,Z00) (q1,00,Z0011) (q2,00,Z)
+GEN	ej350	001100	6	(q0,λ,Z001100) (q1,0,Z0) (q1,0,Z00110) (q2,0,Z001) (qf,00,Z)
+GEN	ej350	001100	7	(q1,λ,Z) (q1,λ,Z0011) (q1,λ,Z001100) (q2,λ,Z00)
+AUTOMATA	ej351	Ej_351_ab_abn_b_ban.jff	estado_final	estados=7	transiciones=8
+SIM	ej351	abb	acepta	ok
+SIM	ej351	ababbba	acepta	ok
+SIM	ej351	abababbbaba	acepta	ok
+SIM	ej351	ababababbbababa	acepta	ok
+SIM	ej351	λ	rechaza	ok
+SIM	ej351	ab	rechaza	ok
+SIM	ej351	abbba	rechaza	ok
+SIM	ej351	abab	rechaza	ok
+SIM	ej351	ababb	rechaza	ok
+SIM	ej351	abbb	rechaza	ok
+SIM	ej351	abbbaa	rechaza	ok
+SIM	ej351	ababbbab	rechaza	ok
+SIM	ej351	abbab	rechaza	ok
+SIM	ej351	a	rechaza	ok
+SIM	ej351	b	rechaza	ok
+SIM	ej351	aa	rechaza	ok
+SIM	ej351	ba	rechaza	ok
+SIM	ej351	bb	rechaza	ok
+SIM	ej351	aaa	rechaza	ok
+SIM	ej351	aab	rechaza	ok
+SIM	ej351	aba	rechaza	ok
+SIM	ej351	baa	rechaza	ok
+SIM	ej351	bab	rechaza	ok
+SIM	ej351	bba	rechaza	ok
+SIM	ej351	bbb	rechaza	ok
+SIM	ej351	aaaa	rechaza	ok
+SIM	ej351	aaab	rechaza	ok
+SIM	ej351	aaba	rechaza	ok
+SIM	ej351	aabb	rechaza	ok
+SIM	ej351	abaa	rechaza	ok
+SIM	ej351	abba	rechaza	ok
+SIM	ej351	baaa	rechaza	ok
+SIM	ej351	baab	rechaza	ok
+SIM	ej351	baba	rechaza	ok
+SIM	ej351	babb	rechaza	ok
+SIM	ej351	bbaa	rechaza	ok
+SIM	ej351	bbab	rechaza	ok
+SIM	ej351	bbba	rechaza	ok
+SIM	ej351	bbbb	rechaza	ok
+SIM	ej351	aaaaa	rechaza	ok
+SIM	ej351	aaaab	rechaza	ok
+SIM	ej351	aaaba	rechaza	ok
+SIM	ej351	aaabb	rechaza	ok
+SIM	ej351	aabaa	rechaza	ok
+SIM	ej351	aabab	rechaza	ok
+SIM	ej351	aabba	rechaza	ok
+SIM	ej351	aabbb	rechaza	ok
+SIM	ej351	abaaa	rechaza	ok
+SIM	ej351	abaab	rechaza	ok
+SIM	ej351	ababa	rechaza	ok
+SIM	ej351	abbaa	rechaza	ok
+SIM	ej351	abbbb	rechaza	ok
+SIM	ej351	baaaa	rechaza	ok
+SIM	ej351	baaab	rechaza	ok
+SIM	ej351	baaba	rechaza	ok
+SIM	ej351	baabb	rechaza	ok
+SIM	ej351	babaa	rechaza	ok
+SIM	ej351	babab	rechaza	ok
+SIM	ej351	babba	rechaza	ok
+SIM	ej351	babbb	rechaza	ok
+SIM	ej351	bbaaa	rechaza	ok
+SIM	ej351	bbaab	rechaza	ok
+SIM	ej351	bbaba	rechaza	ok
+SIM	ej351	bbabb	rechaza	ok
+SIM	ej351	bbbaa	rechaza	ok
+SIM	ej351	bbbab	rechaza	ok
+SIM	ej351	bbbba	rechaza	ok
+SIM	ej351	bbbbb	rechaza	ok
+RESUMEN	ej351	68 de 68 cadenas como se esperaba
+GEN	ej351	abb	0	(q0,abb,Z)
+GEN	ej351	abb	1	(q1,bb,Z)
+GEN	ej351	abb	2	(q2,b,Z)
+GEN	ej351	abb	3	(q4,λ,Z)
+GEN	ej351	abb	4	(qf,λ,Z)
+GEN	ej351	ababbba	0	(q0,ababbba,Z)
+GEN	ej351	ababbba	1	(q1,babbba,Z)
+GEN	ej351	ababbba	2	(q2,abbba,Z)
+GEN	ej351	ababbba	3	(q3,bbba,ZX)
+GEN	ej351	ababbba	4	(q2,bba,ZX)
+GEN	ej351	ababbba	5	(q4,ba,ZX)
+GEN	ej351	ababbba	6	(q5,a,Z)
+GEN	ej351	ababbba	7	(q4,λ,Z)
+GEN	ej351	ababbba	8	(qf,λ,Z)
+GEN	ej351	abababbbaba	0	(q0,abababbbaba,Z)
+GEN	ej351	abababbbaba	1	(q1,bababbbaba,Z)
+GEN	ej351	abababbbaba	2	(q2,ababbbaba,Z)
+GEN	ej351	abababbbaba	3	(q3,babbbaba,ZX)
+GEN	ej351	abababbbaba	4	(q2,abbbaba,ZX)
+GEN	ej351	abababbbaba	5	(q3,bbbaba,ZXX)
+GEN	ej351	abababbbaba	6	(q2,bbaba,ZXX)
+GEN	ej351	abababbbaba	7	(q4,baba,ZXX)
+GEN	ej351	abababbbaba	8	(q5,aba,ZX)
+GEN	ej351	abababbbaba	9	(q4,ba,ZX)
+GEN	ej351	abababbbaba	10	(q5,a,Z)
+GEN	ej351	abababbbaba	11	(q4,λ,Z)
+GEN	ej351	abababbbaba	12	(qf,λ,Z)
+GEN	ej351	ababababbbababa	0	(q0,ababababbbababa,Z)
+GEN	ej351	ababababbbababa	1	(q1,babababbbababa,Z)
+GEN	ej351	ababababbbababa	2	(q2,abababbbababa,Z)
+GEN	ej351	ababababbbababa	3	(q3,bababbbababa,ZX)
+GEN	ej351	ababababbbababa	4	(q2,ababbbababa,ZX)
+GEN	ej351	ababababbbababa	5	(q3,babbbababa,ZXX)
+GEN	ej351	ababababbbababa	6	(q2,abbbababa,ZXX)
+GEN	ej351	ababababbbababa	7	(q3,bbbababa,ZXXX)
+GEN	ej351	ababababbbababa	8	(q2,bbababa,ZXXX)
+GEN	ej351	ababababbbababa	9	(q4,bababa,ZXXX)
+GEN	ej351	ababababbbababa	10	(q5,ababa,ZXX)
+GEN	ej351	ababababbbababa	11	(q4,baba,ZXX)
+GEN	ej351	ababababbbababa	12	(q5,aba,ZX)
+GEN	ej351	ababababbbababa	13	(q4,ba,ZX)
+GEN	ej351	ababababbbababa	14	(q5,a,Z)
+GEN	ej351	ababababbbababa	15	(q4,λ,Z)
+GEN	ej351	ababababbbababa	16	(qf,λ,Z)
+GEN	ej351	λ	0	(q0,λ,Z)
+GEN	ej351	ab	0	(q0,ab,Z)
+GEN	ej351	ab	1	(q1,b,Z)
+GEN	ej351	ab	2	(q2,λ,Z)
+GEN	ej351	abbba	0	(q0,abbba,Z)
+GEN	ej351	abbba	1	(q1,bbba,Z)
+GEN	ej351	abbba	2	(q2,bba,Z)
+GEN	ej351	abbba	3	(q4,ba,Z)
+GEN	ej351	abbba	4	(qf,ba,Z)
+GEN	ej351	abab	0	(q0,abab,Z)
+GEN	ej351	abab	1	(q1,bab,Z)
+GEN	ej351	abab	2	(q2,ab,Z)
+GEN	ej351	abab	3	(q3,b,ZX)
+GEN	ej351	abab	4	(q2,λ,ZX)
+GEN	ej351	ababb	0	(q0,ababb,Z)
+GEN	ej351	ababb	1	(q1,babb,Z)
+GEN	ej351	ababb	2	(q2,abb,Z)
+GEN	ej351	ababb	3	(q3,bb,ZX)
+GEN	ej351	ababb	4	(q2,b,ZX)
+GEN	ej351	ababb	5	(q4,λ,ZX)
+GEN	ej351	abbb	0	(q0,abbb,Z)
+GEN	ej351	abbb	1	(q1,bbb,Z)
+GEN	ej351	abbb	2	(q2,bb,Z)
+GEN	ej351	abbb	3	(q4,b,Z)
+GEN	ej351	abbb	4	(qf,b,Z)
+GEN	ej351	abbbaa	0	(q0,abbbaa,Z)
+GEN	ej351	abbbaa	1	(q1,bbbaa,Z)
+GEN	ej351	abbbaa	2	(q2,bbaa,Z)
+GEN	ej351	abbbaa	3	(q4,baa,Z)
+GEN	ej351	abbbaa	4	(qf,baa,Z)
+GEN	ej351	ababbbab	0	(q0,ababbbab,Z)
+GEN	ej351	ababbbab	1	(q1,babbbab,Z)
+GEN	ej351	ababbbab	2	(q2,abbbab,Z)
+GEN	ej351	ababbbab	3	(q3,bbbab,ZX)
+GEN	ej351	ababbbab	4	(q2,bbab,ZX)
+GEN	ej351	ababbbab	5	(q4,bab,ZX)
+GEN	ej351	ababbbab	6	(q5,ab,Z)
+GEN	ej351	ababbbab	7	(q4,b,Z)
+GEN	ej351	ababbbab	8	(qf,b,Z)
+GEN	ej351	abbab	0	(q0,abbab,Z)
+GEN	ej351	abbab	1	(q1,bbab,Z)
+GEN	ej351	abbab	2	(q2,bab,Z)
+GEN	ej351	abbab	3	(q4,ab,Z)
+GEN	ej351	abbab	4	(qf,ab,Z)
+AUTOMATA	ej355	Ej_355_figura_1.jff	pila_vacia	estados=1	transiciones=6
+SIM	ej355	λ	rechaza	ok
+SIM	ej355	0	rechaza	ok
+SIM	ej355	1	rechaza	ok
+SIM	ej355	00	rechaza	ok
+SIM	ej355	01	rechaza	ok
+SIM	ej355	10	rechaza	ok
+SIM	ej355	11	rechaza	ok
+SIM	ej355	000	acepta	ok
+SIM	ej355	001	rechaza	ok
+SIM	ej355	010	rechaza	ok
+SIM	ej355	011	rechaza	ok
+SIM	ej355	100	rechaza	ok
+SIM	ej355	101	rechaza	ok
+SIM	ej355	110	rechaza	ok
+SIM	ej355	111	acepta	ok
+SIM	ej355	0000	rechaza	ok
+SIM	ej355	0001	rechaza	ok
+SIM	ej355	0010	rechaza	ok
+SIM	ej355	0011	acepta	ok
+SIM	ej355	0100	rechaza	ok
+SIM	ej355	0101	rechaza	ok
+SIM	ej355	0110	acepta	ok
+SIM	ej355	0111	rechaza	ok
+SIM	ej355	1000	rechaza	ok
+SIM	ej355	1001	acepta	ok
+SIM	ej355	1010	rechaza	ok
+SIM	ej355	1011	rechaza	ok
+SIM	ej355	1100	acepta	ok
+SIM	ej355	1101	rechaza	ok
+SIM	ej355	1110	rechaza	ok
+SIM	ej355	1111	rechaza	ok
+SIM	ej355	00000	rechaza	ok
+SIM	ej355	00001	rechaza	ok
+SIM	ej355	00010	rechaza	ok
+SIM	ej355	00011	rechaza	ok
+SIM	ej355	00100	acepta	ok
+SIM	ej355	00101	rechaza	ok
+SIM	ej355	00110	rechaza	ok
+SIM	ej355	00111	rechaza	ok
+SIM	ej355	01000	acepta	ok
+SIM	ej355	01001	rechaza	ok
+SIM	ej355	01010	rechaza	ok
+SIM	ej355	01011	rechaza	ok
+SIM	ej355	01100	rechaza	ok
+SIM	ej355	01101	rechaza	ok
+SIM	ej355	01110	rechaza	ok
+SIM	ej355	01111	acepta	ok
+SIM	ej355	10000	acepta	ok
+SIM	ej355	10001	rechaza	ok
+SIM	ej355	10010	rechaza	ok
+SIM	ej355	10011	rechaza	ok
+SIM	ej355	10100	rechaza	ok
+SIM	ej355	10101	rechaza	ok
+SIM	ej355	10110	rechaza	ok
+SIM	ej355	10111	acepta	ok
+SIM	ej355	11000	rechaza	ok
+SIM	ej355	11001	rechaza	ok
+SIM	ej355	11010	rechaza	ok
+SIM	ej355	11011	acepta	ok
+SIM	ej355	11100	rechaza	ok
+SIM	ej355	11101	rechaza	ok
+SIM	ej355	11110	rechaza	ok
+SIM	ej355	11111	rechaza	ok
+RESUMEN	ej355	63 de 63 cadenas como se esperaba
+GEN	ej355	1011	0	(A,1011,Z)
+GEN	ej355	1011	1	(A,011,11)
+GEN	ej355	1011	2	(A,11,10)
+GEN	ej355	1011	3	(A,1,11)
+GEN	ej355	1011	4	(A,λ,1)
+GEN	ej355	λ	0	(A,λ,Z)
+GEN	ej355	0	0	(A,0,Z)
+GEN	ej355	0	1	(A,λ,00)
+GEN	ej355	1	0	(A,1,Z)
+GEN	ej355	1	1	(A,λ,11)
+GEN	ej355	00	0	(A,00,Z)
+GEN	ej355	00	1	(A,0,00)
+GEN	ej355	00	2	(A,λ,0)
+GEN	ej355	01	0	(A,01,Z)
+GEN	ej355	01	1	(A,1,00)
+GEN	ej355	01	2	(A,λ,01)
+GEN	ej355	10	0	(A,10,Z)
+GEN	ej355	10	1	(A,0,11)
+GEN	ej355	10	2	(A,λ,10)
+GEN	ej355	11	0	(A,11,Z)
+GEN	ej355	11	1	(A,1,11)
+GEN	ej355	11	2	(A,λ,1)
+GEN	ej355	0110	0	(A,0110,Z)
+GEN	ej355	0110	1	(A,110,00)
+GEN	ej355	0110	2	(A,10,01)
+GEN	ej355	0110	3	(A,0,0)
+GEN	ej355	0110	4	(A,λ,λ)
+AUTOMATA	ej356	Ej_356_figura_2.jff	pila_vacia	estados=2	transiciones=11
+SIM	ej356	λ	rechaza	ok
+SIM	ej356	0	rechaza	ok
+SIM	ej356	1	rechaza	ok
+SIM	ej356	00	acepta	ok
+SIM	ej356	01	rechaza	ok
+SIM	ej356	10	acepta	ok
+SIM	ej356	11	acepta	ok
+SIM	ej356	000	rechaza	ok
+SIM	ej356	001	rechaza	ok
+SIM	ej356	010	rechaza	ok
+SIM	ej356	011	rechaza	ok
+SIM	ej356	100	rechaza	ok
+SIM	ej356	101	rechaza	ok
+SIM	ej356	110	rechaza	ok
+SIM	ej356	111	rechaza	ok
+SIM	ej356	0000	acepta	ok
+SIM	ej356	0001	rechaza	ok
+SIM	ej356	0010	acepta	ok
+SIM	ej356	0011	acepta	ok
+SIM	ej356	0100	rechaza	ok
+SIM	ej356	0101	rechaza	ok
+SIM	ej356	0110	rechaza	ok
+SIM	ej356	0111	rechaza	ok
+SIM	ej356	1000	rechaza	ok
+SIM	ej356	1001	rechaza	ok
+SIM	ej356	1010	rechaza	ok
+SIM	ej356	1011	rechaza	ok
+SIM	ej356	1100	rechaza	ok
+SIM	ej356	1101	rechaza	ok
+SIM	ej356	1110	rechaza	ok
+SIM	ej356	1111	rechaza	ok
+SIM	ej356	00000	rechaza	ok
+SIM	ej356	00001	rechaza	ok
+SIM	ej356	00010	rechaza	ok
+SIM	ej356	00011	rechaza	ok
+SIM	ej356	00100	rechaza	ok
+SIM	ej356	00101	rechaza	ok
+SIM	ej356	00110	rechaza	ok
+SIM	ej356	00111	rechaza	ok
+SIM	ej356	01000	rechaza	ok
+SIM	ej356	01001	rechaza	ok
+SIM	ej356	01010	rechaza	ok
+SIM	ej356	01011	rechaza	ok
+SIM	ej356	01100	rechaza	ok
+SIM	ej356	01101	rechaza	ok
+SIM	ej356	01110	rechaza	ok
+SIM	ej356	01111	rechaza	ok
+SIM	ej356	10000	rechaza	ok
+SIM	ej356	10001	rechaza	ok
+SIM	ej356	10010	rechaza	ok
+SIM	ej356	10011	rechaza	ok
+SIM	ej356	10100	rechaza	ok
+SIM	ej356	10101	rechaza	ok
+SIM	ej356	10110	rechaza	ok
+SIM	ej356	10111	rechaza	ok
+SIM	ej356	11000	acepta	ok
+SIM	ej356	11001	rechaza	ok
+SIM	ej356	11010	rechaza	ok
+SIM	ej356	11011	rechaza	ok
+SIM	ej356	11100	rechaza	ok
+SIM	ej356	11101	rechaza	ok
+SIM	ej356	11110	rechaza	ok
+SIM	ej356	11111	rechaza	ok
+RESUMEN	ej356	63 de 63 cadenas como se esperaba
+GEN	ej356	0010001	0	(A,0010001,Z)
+GEN	ej356	0010001	1	(A,010001,0)
+GEN	ej356	0010001	2	(A,10001,11) (A,10001,λ)
+GEN	ej356	0010001	3	(A,0001,1) (B,0001,100)
+GEN	ej356	0010001	4	(A,001,1000) (B,001,101) (B,001,λ)
+GEN	ej356	0010001	5	(A,01,10) (A,01,100) (A,01,10011)
+GEN	ej356	0010001	6	(A,1,1) (A,1,10) (A,1,1011) (A,1,111) (B,1,1001)
+GEN	ej356	0010001	7	(A,λ,101) (A,λ,11) (A,λ,λ) (B,λ,00) (B,λ,10011) (B,λ,10100) (B,λ,1100)
+GEN	ej356	λ	0	(A,λ,Z)
+GEN	ej356	0	0	(A,0,Z)
+GEN	ej356	0	1	(A,λ,0)
+GEN	ej356	1	0	(A,1,Z)
+GEN	ej356	1	1	(A,λ,1)
+GEN	ej356	00	0	(A,00,Z)
+GEN	ej356	00	1	(A,0,0)
+GEN	ej356	00	2	(A,λ,11) (A,λ,λ)
+GEN	ej356	01	0	(A,01,Z)
+GEN	ej356	01	1	(A,1,0)
+GEN	ej356	10	0	(A,10,Z)
+GEN	ej356	10	1	(A,0,1)
+GEN	ej356	10	2	(B,λ,λ)
+GEN	ej356	11	0	(A,11,Z)
+GEN	ej356	11	1	(A,1,1)
+GEN	ej356	11	2	(A,λ,λ) (B,λ,00)
+GEN	ej356	0110	0	(A,0110,Z)
+GEN	ej356	0110	1	(A,110,0)
+AUTOMATA	ej357	Ej_357_an_bm_an_pila_vacia.jff	pila_vacia	estados=4	transiciones=7
+SIM	ej357	aba	acepta	ok
+SIM	ej357	abba	acepta	ok
+SIM	ej357	aabaa	acepta	ok
+SIM	ej357	aabbaa	acepta	ok
+SIM	ej357	aaabbbaaa	acepta	ok
+SIM	ej357	λ	rechaza	ok
+SIM	ej357	a	rechaza	ok
+SIM	ej357	ab	rechaza	ok
+SIM	ej357	aa	rechaza	ok
+SIM	ej357	abab	rechaza	ok
+SIM	ej357	abaa	rechaza	ok
+SIM	ej357	aab	rechaza	ok
+SIM	ej357	baa	rechaza	ok
+SIM	ej357	aabba	rechaza	ok
+SIM	ej357	abbbaa	rechaza	ok
+SIM	ej357	b	rechaza	ok
+SIM	ej357	ba	rechaza	ok
+SIM	ej357	bb	rechaza	ok
+SIM	ej357	aaa	rechaza	ok
+SIM	ej357	abb	rechaza	ok
+SIM	ej357	bab	rechaza	ok
+SIM	ej357	bba	rechaza	ok
+SIM	ej357	bbb	rechaza	ok
+SIM	ej357	aaaa	rechaza	ok
+SIM	ej357	aaab	rechaza	ok
+SIM	ej357	aaba	rechaza	ok
+SIM	ej357	aabb	rechaza	ok
+SIM	ej357	abbb	rechaza	ok
+SIM	ej357	baaa	rechaza	ok
+SIM	ej357	baab	rechaza	ok
+SIM	ej357	baba	rechaza	ok
+SIM	ej357	babb	rechaza	ok
+SIM	ej357	bbaa	rechaza	ok
+SIM	ej357	bbab	rechaza	ok
+SIM	ej357	bbba	rechaza	ok
+SIM	ej357	bbbb	rechaza	ok
+SIM	ej357	aaaaa	rechaza	ok
+SIM	ej357	aaaab	rechaza	ok
+SIM	ej357	aaaba	rechaza	ok
+SIM	ej357	aaabb	rechaza	ok
+SIM	ej357	aabab	rechaza	ok
+SIM	ej357	aabbb	rechaza	ok
+SIM	ej357	abaaa	rechaza	ok
+SIM	ej357	abaab	rechaza	ok
+SIM	ej357	ababa	rechaza	ok
+SIM	ej357	ababb	rechaza	ok
+SIM	ej357	abbaa	rechaza	ok
+SIM	ej357	abbab	rechaza	ok
+SIM	ej357	abbba	acepta	ok
+SIM	ej357	abbbb	rechaza	ok
+SIM	ej357	baaaa	rechaza	ok
+SIM	ej357	baaab	rechaza	ok
+SIM	ej357	baaba	rechaza	ok
+SIM	ej357	baabb	rechaza	ok
+SIM	ej357	babaa	rechaza	ok
+SIM	ej357	babab	rechaza	ok
+SIM	ej357	babba	rechaza	ok
+SIM	ej357	babbb	rechaza	ok
+SIM	ej357	bbaaa	rechaza	ok
+SIM	ej357	bbaab	rechaza	ok
+SIM	ej357	bbaba	rechaza	ok
+SIM	ej357	bbabb	rechaza	ok
+SIM	ej357	bbbaa	rechaza	ok
+SIM	ej357	bbbab	rechaza	ok
+SIM	ej357	bbbba	rechaza	ok
+SIM	ej357	bbbbb	rechaza	ok
+RESUMEN	ej357	66 de 66 cadenas como se esperaba
+GEN	ej357	aba	0	(q0,aba,Z)
+GEN	ej357	aba	1	(q0,ba,ZX)
+GEN	ej357	aba	2	(q1,a,ZX)
+GEN	ej357	aba	3	(q2,λ,Z)
+GEN	ej357	aba	4	(q3,λ,λ)
+GEN	ej357	abba	0	(q0,abba,Z)
+GEN	ej357	abba	1	(q0,bba,ZX)
+GEN	ej357	abba	2	(q1,ba,ZX)
+GEN	ej357	abba	3	(q1,a,ZX)
+GEN	ej357	abba	4	(q2,λ,Z)
+GEN	ej357	abba	5	(q3,λ,λ)
+GEN	ej357	aabaa	0	(q0,aabaa,Z)
+GEN	ej357	aabaa	1	(q0,abaa,ZX)
+GEN	ej357	aabaa	2	(q0,baa,ZXX)
+GEN	ej357	aabaa	3	(q1,aa,ZXX)
+GEN	ej357	aabaa	4	(q2,a,ZX)
+GEN	ej357	aabaa	5	(q2,λ,Z)
+GEN	ej357	aabaa	6	(q3,λ,λ)
+GEN	ej357	aabbaa	0	(q0,aabbaa,Z)
+GEN	ej357	aabbaa	1	(q0,abbaa,ZX)
+GEN	ej357	aabbaa	2	(q0,bbaa,ZXX)
+GEN	ej357	aabbaa	3	(q1,baa,ZXX)
+GEN	ej357	aabbaa	4	(q1,aa,ZXX)
+GEN	ej357	aabbaa	5	(q2,a,ZX)
+GEN	ej357	aabbaa	6	(q2,λ,Z)
+GEN	ej357	aabbaa	7	(q3,λ,λ)
+GEN	ej357	aaabbbaaa	0	(q0,aaabbbaaa,Z)
+GEN	ej357	aaabbbaaa	1	(q0,aabbbaaa,ZX)
+GEN	ej357	aaabbbaaa	2	(q0,abbbaaa,ZXX)
+GEN	ej357	aaabbbaaa	3	(q0,bbbaaa,ZXXX)
+GEN	ej357	aaabbbaaa	4	(q1,bbaaa,ZXXX)
+GEN	ej357	aaabbbaaa	5	(q1,baaa,ZXXX)
+GEN	ej357	aaabbbaaa	6	(q1,aaa,ZXXX)
+GEN	ej357	aaabbbaaa	7	(q2,aa,ZXX)
+GEN	ej357	aaabbbaaa	8	(q2,a,ZX)
+GEN	ej357	aaabbbaaa	9	(q2,λ,Z)
+GEN	ej357	aaabbbaaa	10	(q3,λ,λ)
+GEN	ej357	λ	0	(q0,λ,Z)
+GEN	ej357	a	0	(q0,a,Z)
+GEN	ej357	a	1	(q0,λ,ZX)
+GEN	ej357	ab	0	(q0,ab,Z)
+GEN	ej357	ab	1	(q0,b,ZX)
+GEN	ej357	ab	2	(q1,λ,ZX)
+GEN	ej357	aa	0	(q0,aa,Z)
+GEN	ej357	aa	1	(q0,a,ZX)
+GEN	ej357	aa	2	(q0,λ,ZXX)
+GEN	ej357	abab	0	(q0,abab,Z)
+GEN	ej357	abab	1	(q0,bab,ZX)
+GEN	ej357	abab	2	(q1,ab,ZX)
+GEN	ej357	abab	3	(q2,b,Z)
+GEN	ej357	abab	4	(q3,b,λ)
+GEN	ej357	abaa	0	(q0,abaa,Z)
+GEN	ej357	abaa	1	(q0,baa,ZX)
+GEN	ej357	abaa	2	(q1,aa,ZX)
+GEN	ej357	abaa	3	(q2,a,Z)
+GEN	ej357	abaa	4	(q3,a,λ)
+GEN	ej357	aab	0	(q0,aab,Z)
+GEN	ej357	aab	1	(q0,ab,ZX)
+GEN	ej357	aab	2	(q0,b,ZXX)
+GEN	ej357	aab	3	(q1,λ,ZXX)
+GEN	ej357	baa	0	(q0,baa,Z)
+GEN	ej357	aabba	0	(q0,aabba,Z)
+GEN	ej357	aabba	1	(q0,abba,ZX)
+GEN	ej357	aabba	2	(q0,bba,ZXX)
+GEN	ej357	aabba	3	(q1,ba,ZXX)
+GEN	ej357	aabba	4	(q1,a,ZXX)
+GEN	ej357	aabba	5	(q2,λ,ZX)
+GEN	ej357	abbbaa	0	(q0,abbbaa,Z)
+GEN	ej357	abbbaa	1	(q0,bbbaa,ZX)
+GEN	ej357	abbbaa	2	(q1,bbaa,ZX)
+GEN	ej357	abbbaa	3	(q1,baa,ZX)
+GEN	ej357	abbbaa	4	(q1,aa,ZX)
+GEN	ej357	abbbaa	5	(q2,a,Z)
+GEN	ej357	abbbaa	6	(q3,a,λ)
+AUTOMATA	ej358	Ej_358_an_b2n_pila_vacia.jff	pila_vacia	estados=3	transiciones=5
+SIM	ej358	abb	acepta	ok
+SIM	ej358	aabbbb	acepta	ok
+SIM	ej358	aaabbbbbb	acepta	ok
+SIM	ej358	λ	rechaza	ok
+SIM	ej358	a	rechaza	ok
+SIM	ej358	ab	rechaza	ok
+SIM	ej358	abbb	rechaza	ok
+SIM	ej358	aabbb	rechaza	ok
+SIM	ej358	aabbbbb	rechaza	ok
+SIM	ej358	bba	rechaza	ok
+SIM	ej358	abab	rechaza	ok
+SIM	ej358	bb	rechaza	ok
+SIM	ej358	b	rechaza	ok
+SIM	ej358	aa	rechaza	ok
+SIM	ej358	ba	rechaza	ok
+SIM	ej358	aaa	rechaza	ok
+SIM	ej358	aab	rechaza	ok
+SIM	ej358	aba	rechaza	ok
+SIM	ej358	baa	rechaza	ok
+SIM	ej358	bab	rechaza	ok
+SIM	ej358	bbb	rechaza	ok
+SIM	ej358	aaaa	rechaza	ok
+SIM	ej358	aaab	rechaza	ok
+SIM	ej358	aaba	rechaza	ok
+SIM	ej358	aabb	rechaza	ok
+SIM	ej358	abaa	rechaza	ok
+SIM	ej358	abba	rechaza	ok
+SIM	ej358	baaa	rechaza	ok
+SIM	ej358	baab	rechaza	ok
+SIM	ej358	baba	rechaza	ok
+SIM	ej358	babb	rechaza	ok
+SIM	ej358	bbaa	rechaza	ok
+SIM	ej358	bbab	rechaza	ok
+SIM	ej358	bbba	rechaza	ok
+SIM	ej358	bbbb	rechaza	ok
+SIM	ej358	aaaaa	rechaza	ok
+SIM	ej358	aaaab	rechaza	ok
+SIM	ej358	aaaba	rechaza	ok
+SIM	ej358	aaabb	rechaza	ok
+SIM	ej358	aabaa	rechaza	ok
+SIM	ej358	aabab	rechaza	ok
+SIM	ej358	aabba	rechaza	ok
+SIM	ej358	abaaa	rechaza	ok
+SIM	ej358	abaab	rechaza	ok
+SIM	ej358	ababa	rechaza	ok
+SIM	ej358	ababb	rechaza	ok
+SIM	ej358	abbaa	rechaza	ok
+SIM	ej358	abbab	rechaza	ok
+SIM	ej358	abbba	rechaza	ok
+SIM	ej358	abbbb	rechaza	ok
+SIM	ej358	baaaa	rechaza	ok
+SIM	ej358	baaab	rechaza	ok
+SIM	ej358	baaba	rechaza	ok
+SIM	ej358	baabb	rechaza	ok
+SIM	ej358	babaa	rechaza	ok
+SIM	ej358	babab	rechaza	ok
+SIM	ej358	babba	rechaza	ok
+SIM	ej358	babbb	rechaza	ok
+SIM	ej358	bbaaa	rechaza	ok
+SIM	ej358	bbaab	rechaza	ok
+SIM	ej358	bbaba	rechaza	ok
+SIM	ej358	bbabb	rechaza	ok
+SIM	ej358	bbbaa	rechaza	ok
+SIM	ej358	bbbab	rechaza	ok
+SIM	ej358	bbbba	rechaza	ok
+SIM	ej358	bbbbb	rechaza	ok
+RESUMEN	ej358	66 de 66 cadenas como se esperaba
+GEN	ej358	abb	0	(q0,abb,Z)
+GEN	ej358	abb	1	(q0,bb,ZXX)
+GEN	ej358	abb	2	(q1,b,ZX)
+GEN	ej358	abb	3	(q1,λ,Z)
+GEN	ej358	abb	4	(q2,λ,λ)
+GEN	ej358	aabbbb	0	(q0,aabbbb,Z)
+GEN	ej358	aabbbb	1	(q0,abbbb,ZXX)
+GEN	ej358	aabbbb	2	(q0,bbbb,ZXXXX)
+GEN	ej358	aabbbb	3	(q1,bbb,ZXXX)
+GEN	ej358	aabbbb	4	(q1,bb,ZXX)
+GEN	ej358	aabbbb	5	(q1,b,ZX)
+GEN	ej358	aabbbb	6	(q1,λ,Z)
+GEN	ej358	aabbbb	7	(q2,λ,λ)
+GEN	ej358	aaabbbbbb	0	(q0,aaabbbbbb,Z)
+GEN	ej358	aaabbbbbb	1	(q0,aabbbbbb,ZXX)
+GEN	ej358	aaabbbbbb	2	(q0,abbbbbb,ZXXXX)
+GEN	ej358	aaabbbbbb	3	(q0,bbbbbb,ZXXXXXX)
+GEN	ej358	aaabbbbbb	4	(q1,bbbbb,ZXXXXX)
+GEN	ej358	aaabbbbbb	5	(q1,bbbb,ZXXXX)
+GEN	ej358	aaabbbbbb	6	(q1,bbb,ZXXX)
+GEN	ej358	aaabbbbbb	7	(q1,bb,ZXX)
+GEN	ej358	aaabbbbbb	8	(q1,b,ZX)
+GEN	ej358	aaabbbbbb	9	(q1,λ,Z)
+GEN	ej358	aaabbbbbb	10	(q2,λ,λ)
+GEN	ej358	λ	0	(q0,λ,Z)
+GEN	ej358	a	0	(q0,a,Z)
+GEN	ej358	a	1	(q0,λ,ZXX)
+GEN	ej358	ab	0	(q0,ab,Z)
+GEN	ej358	ab	1	(q0,b,ZXX)
+GEN	ej358	ab	2	(q1,λ,ZX)
+GEN	ej358	abbb	0	(q0,abbb,Z)
+GEN	ej358	abbb	1	(q0,bbb,ZXX)
+GEN	ej358	abbb	2	(q1,bb,ZX)
+GEN	ej358	abbb	3	(q1,b,Z)
+GEN	ej358	abbb	4	(q2,b,λ)
+GEN	ej358	aabbb	0	(q0,aabbb,Z)
+GEN	ej358	aabbb	1	(q0,abbb,ZXX)
+GEN	ej358	aabbb	2	(q0,bbb,ZXXXX)
+GEN	ej358	aabbb	3	(q1,bb,ZXXX)
+GEN	ej358	aabbb	4	(q1,b,ZXX)
+GEN	ej358	aabbb	5	(q1,λ,ZX)
+GEN	ej358	aabbbbb	0	(q0,aabbbbb,Z)
+GEN	ej358	aabbbbb	1	(q0,abbbbb,ZXX)
+GEN	ej358	aabbbbb	2	(q0,bbbbb,ZXXXX)
+GEN	ej358	aabbbbb	3	(q1,bbbb,ZXXX)
+GEN	ej358	aabbbbb	4	(q1,bbb,ZXX)
+GEN	ej358	aabbbbb	5	(q1,bb,ZX)
+GEN	ej358	aabbbbb	6	(q1,b,Z)
+GEN	ej358	aabbbbb	7	(q2,b,λ)
+GEN	ej358	bba	0	(q0,bba,Z)
+GEN	ej358	abab	0	(q0,abab,Z)
+GEN	ej358	abab	1	(q0,bab,ZXX)
+GEN	ej358	abab	2	(q1,ab,ZX)
+GEN	ej358	bb	0	(q0,bb,Z)
+AUTOMATA	ej359	Ej_359_am_bm_cn_pila_vacia.jff	pila_vacia	estados=4	transiciones=7
+SIM	ej359	abc	acepta	ok
+SIM	ej359	abcc	acepta	ok
+SIM	ej359	aabbc	acepta	ok
+SIM	ej359	aabbcc	acepta	ok
+SIM	ej359	aaabbbccc	acepta	ok
+SIM	ej359	λ	rechaza	ok
+SIM	ej359	ab	rechaza	ok
+SIM	ej359	c	rechaza	ok
+SIM	ej359	aabc	rechaza	ok
+SIM	ej359	abbc	rechaza	ok
+SIM	ej359	abcab	rechaza	ok
+SIM	ej359	aabbb	rechaza	ok
+SIM	ej359	cab	rechaza	ok
+SIM	ej359	acb	rechaza	ok
+SIM	ej359	a	rechaza	ok
+SIM	ej359	b	rechaza	ok
+SIM	ej359	aa	rechaza	ok
+SIM	ej359	ac	rechaza	ok
+SIM	ej359	ba	rechaza	ok
+SIM	ej359	bb	rechaza	ok
+SIM	ej359	bc	rechaza	ok
+SIM	ej359	ca	rechaza	ok
+SIM	ej359	cb	rechaza	ok
+SIM	ej359	cc	rechaza	ok
+SIM	ej359	aaa	rechaza	ok
+SIM	ej359	aab	rechaza	ok
+SIM	ej359	aac	rechaza	ok
+SIM	ej359	aba	rechaza	ok
+SIM	ej359	abb	rechaza	ok
+SIM	ej359	aca	rechaza	ok
+SIM	ej359	acc	rechaza	ok
+SIM	ej359	baa	rechaza	ok
+SIM	ej359	bab	rechaza	ok
+SIM	ej359	bac	rechaza	ok
+SIM	ej359	bba	rechaza	ok
+SIM	ej359	bbb	rechaza	ok
+SIM	ej359	bbc	rechaza	ok
+SIM	ej359	bca	rechaza	ok
+SIM	ej359	bcb	rechaza	ok
+SIM	ej359	bcc	rechaza	ok
+SIM	ej359	caa	rechaza	ok
+SIM	ej359	cac	rechaza	ok
+SIM	ej359	cba	rechaza	ok
+SIM	ej359	cbb	rechaza	ok
+SIM	ej359	cbc	rechaza	ok
+SIM	ej359	cca	rechaza	ok
+SIM	ej359	ccb	rechaza	ok
+SIM	ej359	ccc	rechaza	ok
+SIM	ej359	aaaa	rechaza	ok
+SIM	ej359	aaab	rechaza	ok
+SIM	ej359	aaac	rechaza	ok
+SIM	ej359	aaba	rechaza	ok
+SIM	ej359	aabb	rechaza	ok
+SIM	ej359	aaca	rechaza	ok
+SIM	ej359	aacb	rechaza	ok
+SIM	ej359	aacc	rechaza	ok
+SIM	ej359	abaa	rechaza	ok
+SIM	ej359	abab	rechaza	ok
+SIM	ej359	abac	rechaza	ok
+SIM	ej359	abba	rechaza	ok
+SIM	ej359	abbb	rechaza	ok
+SIM	ej359	abca	rechaza	ok
+SIM	ej359	abcb	rechaza	ok
+SIM	ej359	acaa	rechaza	ok
+SIM	ej359	acab	rechaza	ok
+SIM	ej359	acac	rechaza	ok
+SIM	ej359	acba	rechaza	ok
+SIM	ej359	acbb	rechaza	ok
+SIM	ej359	acbc	rechaza	ok
+SIM	ej359	acca	rechaza	ok
+SIM	ej359	accb	rechaza	ok
+SIM	ej359	accc	rechaza	ok
+SIM	ej359	baaa	rechaza	ok
+SIM	ej359	baab	rechaza	ok
+SIM	ej359	baac	rechaza	ok
+SIM	ej359	baba	rechaza	ok
+SIM	ej359	babb	rechaza	ok
+SIM	ej359	babc	rechaza	ok
+SIM	ej359	baca	rechaza	ok
+SIM	ej359	bacb	rechaza	ok
+SIM	ej359	bacc	rechaza	ok
+SIM	ej359	bbaa	rechaza	ok
+SIM	ej359	bbab	rechaza	ok
+SIM	ej359	bbac	rechaza	ok
+SIM	ej359	bbba	rechaza	ok
+SIM	ej359	bbbb	rechaza	ok
+SIM	ej359	bbbc	rechaza	ok
+SIM	ej359	bbca	rechaza	ok
+SIM	ej359	bbcb	rechaza	ok
+SIM	ej359	bbcc	rechaza	ok
+SIM	ej359	bcaa	rechaza	ok
+SIM	ej359	bcab	rechaza	ok
+SIM	ej359	bcac	rechaza	ok
+SIM	ej359	bcba	rechaza	ok
+SIM	ej359	bcbb	rechaza	ok
+SIM	ej359	bcbc	rechaza	ok
+SIM	ej359	bcca	rechaza	ok
+SIM	ej359	bccb	rechaza	ok
+SIM	ej359	bccc	rechaza	ok
+SIM	ej359	caaa	rechaza	ok
+SIM	ej359	caab	rechaza	ok
+SIM	ej359	caac	rechaza	ok
+SIM	ej359	caba	rechaza	ok
+SIM	ej359	cabb	rechaza	ok
+SIM	ej359	cabc	rechaza	ok
+SIM	ej359	caca	rechaza	ok
+SIM	ej359	cacb	rechaza	ok
+SIM	ej359	cacc	rechaza	ok
+SIM	ej359	cbaa	rechaza	ok
+SIM	ej359	cbab	rechaza	ok
+SIM	ej359	cbac	rechaza	ok
+SIM	ej359	cbba	rechaza	ok
+SIM	ej359	cbbb	rechaza	ok
+SIM	ej359	cbbc	rechaza	ok
+SIM	ej359	cbca	rechaza	ok
+SIM	ej359	cbcb	rechaza	ok
+SIM	ej359	cbcc	rechaza	ok
+SIM	ej359	ccaa	rechaza	ok
+SIM	ej359	ccab	rechaza	ok
+SIM	ej359	ccac	rechaza	ok
+SIM	ej359	ccba	rechaza	ok
+SIM	ej359	ccbb	rechaza	ok
+SIM	ej359	ccbc	rechaza	ok
+SIM	ej359	ccca	rechaza	ok
+SIM	ej359	cccb	rechaza	ok
+SIM	ej359	cccc	rechaza	ok
+SIM	ej359	aaaaa	rechaza	ok
+SIM	ej359	aaaab	rechaza	ok
+SIM	ej359	aaaac	rechaza	ok
+SIM	ej359	aaaba	rechaza	ok
+SIM	ej359	aaabb	rechaza	ok
+SIM	ej359	aaabc	rechaza	ok
+SIM	ej359	aaaca	rechaza	ok
+SIM	ej359	aaacb	rechaza	ok
+SIM	ej359	aaacc	rechaza	ok
+SIM	ej359	aabaa	rechaza	ok
+SIM	ej359	aabab	rechaza	ok
+SIM	ej359	aabac	rechaza	ok
+SIM	ej359	aabba	rechaza	ok
+SIM	ej359	aabca	rechaza	ok
+SIM	ej359	aabcb	rechaza	ok
+SIM	ej359	aabcc	rechaza	ok
+SIM	ej359	aacaa	rechaza	ok
+SIM	ej359	aacab	rechaza	ok
+SIM	ej359	aacac	rechaza	ok
+SIM	ej359	aacba	rechaza	ok
+SIM	ej359	aacbb	rechaza	ok
+SIM	ej359	aacbc	rechaza	ok
+SIM	ej359	aacca	rechaza	ok
+SIM	ej359	aaccb	rechaza	ok
+SIM	ej359	aaccc	rechaza	ok
+SIM	ej359	abaaa	rechaza	ok
+SIM	ej359	abaab	rechaza	ok
+SIM	ej359	abaac	rechaza	ok
+SIM	ej359	ababa	rechaza	ok
+SIM	ej359	ababb	rechaza	ok
+SIM	ej359	ababc	rechaza	ok
+SIM	ej359	abaca	rechaza	ok
+SIM	ej359	abacb	rechaza	ok
+SIM	ej359	abacc	rechaza	ok
+SIM	ej359	abbaa	rechaza	ok
+SIM	ej359	abbab	rechaza	ok
+SIM	ej359	abbac	rechaza	ok
+SIM	ej359	abbba	rechaza	ok
+SIM	ej359	abbbb	rechaza	ok
+SIM	ej359	abbbc	rechaza	ok
+SIM	ej359	abbca	rechaza	ok
+SIM	ej359	abbcb	rechaza	ok
+SIM	ej359	abbcc	rechaza	ok
+SIM	ej359	abcaa	rechaza	ok
+SIM	ej359	abcac	rechaza	ok
+SIM	ej359	abcba	rechaza	ok
+SIM	ej359	abcbb	rechaza	ok
+SIM	ej359	abcbc	rechaza	ok
+SIM	ej359	abcca	rechaza	ok
+SIM	ej359	abccb	rechaza	ok
+SIM	ej359	abccc	acepta	ok
+SIM	ej359	acaaa	rechaza	ok
+SIM	ej359	acaab	rechaza	ok
+SIM	ej359	acaac	rechaza	ok
+SIM	ej359	acaba	rechaza	ok
+SIM	ej359	acabb	rechaza	ok
+SIM	ej359	acabc	rechaza	ok
+SIM	ej359	acaca	rechaza	ok
+SIM	ej359	acacb	rechaza	ok
+SIM	ej359	acacc	rechaza	ok
+SIM	ej359	acbaa	rechaza	ok
+SIM	ej359	acbab	rechaza	ok
+SIM	ej359	acbac	rechaza	ok
+SIM	ej359	acbba	rechaza	ok
+SIM	ej359	acbbb	rechaza	ok
+SIM	ej359	acbbc	rechaza	ok
+SIM	ej359	acbca	rechaza	ok
+SIM	ej359	acbcb	rechaza	ok
+SIM	ej359	acbcc	rechaza	ok
+SIM	ej359	accaa	rechaza	ok
+SIM	ej359	accab	rechaza	ok
+SIM	ej359	accac	rechaza	ok
+SIM	ej359	accba	rechaza	ok
+SIM	ej359	accbb	rechaza	ok
+SIM	ej359	accbc	rechaza	ok
+SIM	ej359	accca	rechaza	ok
+SIM	ej359	acccb	rechaza	ok
+SIM	ej359	acccc	rechaza	ok
+SIM	ej359	baaaa	rechaza	ok
+SIM	ej359	baaab	rechaza	ok
+SIM	ej359	baaac	rechaza	ok
+SIM	ej359	baaba	rechaza	ok
+SIM	ej359	baabb	rechaza	ok
+SIM	ej359	baabc	rechaza	ok
+SIM	ej359	baaca	rechaza	ok
+SIM	ej359	baacb	rechaza	ok
+SIM	ej359	baacc	rechaza	ok
+SIM	ej359	babaa	rechaza	ok
+SIM	ej359	babab	rechaza	ok
+SIM	ej359	babac	rechaza	ok
+SIM	ej359	babba	rechaza	ok
+SIM	ej359	babbb	rechaza	ok
+SIM	ej359	babbc	rechaza	ok
+SIM	ej359	babca	rechaza	ok
+SIM	ej359	babcb	rechaza	ok
+SIM	ej359	babcc	rechaza	ok
+SIM	ej359	bacaa	rechaza	ok
+SIM	ej359	bacab	rechaza	ok
+SIM	ej359	bacac	rechaza	ok
+SIM	ej359	bacba	rechaza	ok
+SIM	ej359	bacbb	rechaza	ok
+SIM	ej359	bacbc	rechaza	ok
+SIM	ej359	bacca	rechaza	ok
+SIM	ej359	baccb	rechaza	ok
+SIM	ej359	baccc	rechaza	ok
+SIM	ej359	bbaaa	rechaza	ok
+SIM	ej359	bbaab	rechaza	ok
+SIM	ej359	bbaac	rechaza	ok
+SIM	ej359	bbaba	rechaza	ok
+SIM	ej359	bbabb	rechaza	ok
+SIM	ej359	bbabc	rechaza	ok
+SIM	ej359	bbaca	rechaza	ok
+SIM	ej359	bbacb	rechaza	ok
+SIM	ej359	bbacc	rechaza	ok
+SIM	ej359	bbbaa	rechaza	ok
+SIM	ej359	bbbab	rechaza	ok
+SIM	ej359	bbbac	rechaza	ok
+SIM	ej359	bbbba	rechaza	ok
+SIM	ej359	bbbbb	rechaza	ok
+SIM	ej359	bbbbc	rechaza	ok
+SIM	ej359	bbbca	rechaza	ok
+SIM	ej359	bbbcb	rechaza	ok
+SIM	ej359	bbbcc	rechaza	ok
+SIM	ej359	bbcaa	rechaza	ok
+SIM	ej359	bbcab	rechaza	ok
+SIM	ej359	bbcac	rechaza	ok
+SIM	ej359	bbcba	rechaza	ok
+SIM	ej359	bbcbb	rechaza	ok
+SIM	ej359	bbcbc	rechaza	ok
+SIM	ej359	bbcca	rechaza	ok
+SIM	ej359	bbccb	rechaza	ok
+SIM	ej359	bbccc	rechaza	ok
+SIM	ej359	bcaaa	rechaza	ok
+SIM	ej359	bcaab	rechaza	ok
+SIM	ej359	bcaac	rechaza	ok
+SIM	ej359	bcaba	rechaza	ok
+SIM	ej359	bcabb	rechaza	ok
+SIM	ej359	bcabc	rechaza	ok
+SIM	ej359	bcaca	rechaza	ok
+SIM	ej359	bcacb	rechaza	ok
+SIM	ej359	bcacc	rechaza	ok
+SIM	ej359	bcbaa	rechaza	ok
+SIM	ej359	bcbab	rechaza	ok
+SIM	ej359	bcbac	rechaza	ok
+SIM	ej359	bcbba	rechaza	ok
+SIM	ej359	bcbbb	rechaza	ok
+SIM	ej359	bcbbc	rechaza	ok
+SIM	ej359	bcbca	rechaza	ok
+SIM	ej359	bcbcb	rechaza	ok
+SIM	ej359	bcbcc	rechaza	ok
+SIM	ej359	bccaa	rechaza	ok
+SIM	ej359	bccab	rechaza	ok
+SIM	ej359	bccac	rechaza	ok
+SIM	ej359	bccba	rechaza	ok
+SIM	ej359	bccbb	rechaza	ok
+SIM	ej359	bccbc	rechaza	ok
+SIM	ej359	bccca	rechaza	ok
+SIM	ej359	bcccb	rechaza	ok
+SIM	ej359	bcccc	rechaza	ok
+SIM	ej359	caaaa	rechaza	ok
+SIM	ej359	caaab	rechaza	ok
+SIM	ej359	caaac	rechaza	ok
+SIM	ej359	caaba	rechaza	ok
+SIM	ej359	caabb	rechaza	ok
+SIM	ej359	caabc	rechaza	ok
+SIM	ej359	caaca	rechaza	ok
+SIM	ej359	caacb	rechaza	ok
+SIM	ej359	caacc	rechaza	ok
+SIM	ej359	cabaa	rechaza	ok
+SIM	ej359	cabab	rechaza	ok
+SIM	ej359	cabac	rechaza	ok
+SIM	ej359	cabba	rechaza	ok
+SIM	ej359	cabbb	rechaza	ok
+SIM	ej359	cabbc	rechaza	ok
+SIM	ej359	cabca	rechaza	ok
+SIM	ej359	cabcb	rechaza	ok
+SIM	ej359	cabcc	rechaza	ok
+SIM	ej359	cacaa	rechaza	ok
+SIM	ej359	cacab	rechaza	ok
+SIM	ej359	cacac	rechaza	ok
+SIM	ej359	cacba	rechaza	ok
+SIM	ej359	cacbb	rechaza	ok
+SIM	ej359	cacbc	rechaza	ok
+SIM	ej359	cacca	rechaza	ok
+SIM	ej359	caccb	rechaza	ok
+SIM	ej359	caccc	rechaza	ok
+SIM	ej359	cbaaa	rechaza	ok
+SIM	ej359	cbaab	rechaza	ok
+SIM	ej359	cbaac	rechaza	ok
+SIM	ej359	cbaba	rechaza	ok
+SIM	ej359	cbabb	rechaza	ok
+SIM	ej359	cbabc	rechaza	ok
+SIM	ej359	cbaca	rechaza	ok
+SIM	ej359	cbacb	rechaza	ok
+SIM	ej359	cbacc	rechaza	ok
+SIM	ej359	cbbaa	rechaza	ok
+SIM	ej359	cbbab	rechaza	ok
+SIM	ej359	cbbac	rechaza	ok
+SIM	ej359	cbbba	rechaza	ok
+SIM	ej359	cbbbb	rechaza	ok
+SIM	ej359	cbbbc	rechaza	ok
+SIM	ej359	cbbca	rechaza	ok
+SIM	ej359	cbbcb	rechaza	ok
+SIM	ej359	cbbcc	rechaza	ok
+SIM	ej359	cbcaa	rechaza	ok
+SIM	ej359	cbcab	rechaza	ok
+SIM	ej359	cbcac	rechaza	ok
+SIM	ej359	cbcba	rechaza	ok
+SIM	ej359	cbcbb	rechaza	ok
+SIM	ej359	cbcbc	rechaza	ok
+SIM	ej359	cbcca	rechaza	ok
+SIM	ej359	cbccb	rechaza	ok
+SIM	ej359	cbccc	rechaza	ok
+SIM	ej359	ccaaa	rechaza	ok
+SIM	ej359	ccaab	rechaza	ok
+SIM	ej359	ccaac	rechaza	ok
+SIM	ej359	ccaba	rechaza	ok
+SIM	ej359	ccabb	rechaza	ok
+SIM	ej359	ccabc	rechaza	ok
+SIM	ej359	ccaca	rechaza	ok
+SIM	ej359	ccacb	rechaza	ok
+SIM	ej359	ccacc	rechaza	ok
+SIM	ej359	ccbaa	rechaza	ok
+SIM	ej359	ccbab	rechaza	ok
+SIM	ej359	ccbac	rechaza	ok
+SIM	ej359	ccbba	rechaza	ok
+SIM	ej359	ccbbb	rechaza	ok
+SIM	ej359	ccbbc	rechaza	ok
+SIM	ej359	ccbca	rechaza	ok
+SIM	ej359	ccbcb	rechaza	ok
+SIM	ej359	ccbcc	rechaza	ok
+SIM	ej359	cccaa	rechaza	ok
+SIM	ej359	cccab	rechaza	ok
+SIM	ej359	cccac	rechaza	ok
+SIM	ej359	cccba	rechaza	ok
+SIM	ej359	cccbb	rechaza	ok
+SIM	ej359	cccbc	rechaza	ok
+SIM	ej359	cccca	rechaza	ok
+SIM	ej359	ccccb	rechaza	ok
+SIM	ej359	ccccc	rechaza	ok
+RESUMEN	ej359	366 de 366 cadenas como se esperaba
+GEN	ej359	abc	0	(q0,abc,Z)
+GEN	ej359	abc	1	(q0,bc,ZX)
+GEN	ej359	abc	2	(q1,c,Z)
+GEN	ej359	abc	3	(q2,λ,Z)
+GEN	ej359	abc	4	(q3,λ,λ)
+GEN	ej359	abcc	0	(q0,abcc,Z)
+GEN	ej359	abcc	1	(q0,bcc,ZX)
+GEN	ej359	abcc	2	(q1,cc,Z)
+GEN	ej359	abcc	3	(q2,c,Z)
+GEN	ej359	abcc	4	(q2,λ,Z) (q3,c,λ)
+GEN	ej359	abcc	5	(q3,λ,λ)
+GEN	ej359	aabbc	0	(q0,aabbc,Z)
+GEN	ej359	aabbc	1	(q0,abbc,ZX)
+GEN	ej359	aabbc	2	(q0,bbc,ZXX)
+GEN	ej359	aabbc	3	(q1,bc,ZX)
+GEN	ej359	aabbc	4	(q1,c,Z)
+GEN	ej359	aabbc	5	(q2,λ,Z)
+GEN	ej359	aabbc	6	(q3,λ,λ)
+GEN	ej359	aabbcc	0	(q0,aabbcc,Z)
+GEN	ej359	aabbcc	1	(q0,abbcc,ZX)
+GEN	ej359	aabbcc	2	(q0,bbcc,ZXX)
+GEN	ej359	aabbcc	3	(q1,bcc,ZX)
+GEN	ej359	aabbcc	4	(q1,cc,Z)
+GEN	ej359	aabbcc	5	(q2,c,Z)
+GEN	ej359	aabbcc	6	(q2,λ,Z) (q3,c,λ)
+GEN	ej359	aabbcc	7	(q3,λ,λ)
+GEN	ej359	aaabbbccc	0	(q0,aaabbbccc,Z)
+GEN	ej359	aaabbbccc	1	(q0,aabbbccc,ZX)
+GEN	ej359	aaabbbccc	2	(q0,abbbccc,ZXX)
+GEN	ej359	aaabbbccc	3	(q0,bbbccc,ZXXX)
+GEN	ej359	aaabbbccc	4	(q1,bbccc,ZXX)
+GEN	ej359	aaabbbccc	5	(q1,bccc,ZX)
+GEN	ej359	aaabbbccc	6	(q1,ccc,Z)
+GEN	ej359	aaabbbccc	7	(q2,cc,Z)
+GEN	ej359	aaabbbccc	8	(q2,c,Z) (q3,cc,λ)
+GEN	ej359	aaabbbccc	9	(q2,λ,Z) (q3,c,λ)
+GEN	ej359	aaabbbccc	10	(q3,λ,λ)
+GEN	ej359	λ	0	(q0,λ,Z)
+GEN	ej359	ab	0	(q0,ab,Z)
+GEN	ej359	ab	1	(q0,b,ZX)
+GEN	ej359	ab	2	(q1,λ,Z)
+GEN	ej359	c	0	(q0,c,Z)
+GEN	ej359	aabc	0	(q0,aabc,Z)
+GEN	ej359	aabc	1	(q0,abc,ZX)
+GEN	ej359	aabc	2	(q0,bc,ZXX)
+GEN	ej359	aabc	3	(q1,c,ZX)
+GEN	ej359	abbc	0	(q0,abbc,Z)
+GEN	ej359	abbc	1	(q0,bbc,ZX)
+GEN	ej359	abbc	2	(q1,bc,Z)
+GEN	ej359	abcab	0	(q0,abcab,Z)
+GEN	ej359	abcab	1	(q0,bcab,ZX)
+GEN	ej359	abcab	2	(q1,cab,Z)
+GEN	ej359	abcab	3	(q2,ab,Z)
+GEN	ej359	abcab	4	(q3,ab,λ)
+GEN	ej359	aabbb	0	(q0,aabbb,Z)
+GEN	ej359	aabbb	1	(q0,abbb,ZX)
+GEN	ej359	aabbb	2	(q0,bbb,ZXX)
+GEN	ej359	aabbb	3	(q1,bb,ZX)
+GEN	ej359	aabbb	4	(q1,b,Z)
+GEN	ej359	cab	0	(q0,cab,Z)
+GEN	ej359	acb	0	(q0,acb,Z)
+GEN	ej359	acb	1	(q0,cb,ZX)
+AUTOMATA	ej360	Ej_360_an_bm_an_estado_final.jff	estado_final	estados=4	transiciones=7
+SIM	ej360	aba	acepta	ok
+SIM	ej360	abba	acepta	ok
+SIM	ej360	aabaa	acepta	ok
+SIM	ej360	aabbaa	acepta	ok
+SIM	ej360	aaabbbaaa	acepta	ok
+SIM	ej360	λ	rechaza	ok
+SIM	ej360	a	rechaza	ok
+SIM	ej360	ab	rechaza	ok
+SIM	ej360	aa	rechaza	ok
+SIM	ej360	abab	rechaza	ok
+SIM	ej360	abaa	rechaza	ok
+SIM	ej360	aab	rechaza	ok
+SIM	ej360	baa	rechaza	ok
+SIM	ej360	aabba	rechaza	ok
+SIM	ej360	abbbaa	rechaza	ok
+SIM	ej360	b	rechaza	ok
+SIM	ej360	ba	rechaza	ok
+SIM	ej360	bb	rechaza	ok
+SIM	ej360	aaa	rechaza	ok
+SIM	ej360	abb	rechaza	ok
+SIM	ej360	bab	rechaza	ok
+SIM	ej360	bba	rechaza	ok
+SIM	ej360	bbb	rechaza	ok
+SIM	ej360	aaaa	rechaza	ok
+SIM	ej360	aaab	rechaza	ok
+SIM	ej360	aaba	rechaza	ok
+SIM	ej360	aabb	rechaza	ok
+SIM	ej360	abbb	rechaza	ok
+SIM	ej360	baaa	rechaza	ok
+SIM	ej360	baab	rechaza	ok
+SIM	ej360	baba	rechaza	ok
+SIM	ej360	babb	rechaza	ok
+SIM	ej360	bbaa	rechaza	ok
+SIM	ej360	bbab	rechaza	ok
+SIM	ej360	bbba	rechaza	ok
+SIM	ej360	bbbb	rechaza	ok
+SIM	ej360	aaaaa	rechaza	ok
+SIM	ej360	aaaab	rechaza	ok
+SIM	ej360	aaaba	rechaza	ok
+SIM	ej360	aaabb	rechaza	ok
+SIM	ej360	aabab	rechaza	ok
+SIM	ej360	aabbb	rechaza	ok
+SIM	ej360	abaaa	rechaza	ok
+SIM	ej360	abaab	rechaza	ok
+SIM	ej360	ababa	rechaza	ok
+SIM	ej360	ababb	rechaza	ok
+SIM	ej360	abbaa	rechaza	ok
+SIM	ej360	abbab	rechaza	ok
+SIM	ej360	abbba	acepta	ok
+SIM	ej360	abbbb	rechaza	ok
+SIM	ej360	baaaa	rechaza	ok
+SIM	ej360	baaab	rechaza	ok
+SIM	ej360	baaba	rechaza	ok
+SIM	ej360	baabb	rechaza	ok
+SIM	ej360	babaa	rechaza	ok
+SIM	ej360	babab	rechaza	ok
+SIM	ej360	babba	rechaza	ok
+SIM	ej360	babbb	rechaza	ok
+SIM	ej360	bbaaa	rechaza	ok
+SIM	ej360	bbaab	rechaza	ok
+SIM	ej360	bbaba	rechaza	ok
+SIM	ej360	bbabb	rechaza	ok
+SIM	ej360	bbbaa	rechaza	ok
+SIM	ej360	bbbab	rechaza	ok
+SIM	ej360	bbbba	rechaza	ok
+SIM	ej360	bbbbb	rechaza	ok
+RESUMEN	ej360	66 de 66 cadenas como se esperaba
+GEN	ej360	aba	0	(q0,aba,Z)
+GEN	ej360	aba	1	(q0,ba,ZX)
+GEN	ej360	aba	2	(q1,a,ZX)
+GEN	ej360	aba	3	(q2,λ,Z)
+GEN	ej360	aba	4	(qf,λ,Z)
+GEN	ej360	abba	0	(q0,abba,Z)
+GEN	ej360	abba	1	(q0,bba,ZX)
+GEN	ej360	abba	2	(q1,ba,ZX)
+GEN	ej360	abba	3	(q1,a,ZX)
+GEN	ej360	abba	4	(q2,λ,Z)
+GEN	ej360	abba	5	(qf,λ,Z)
+GEN	ej360	aabaa	0	(q0,aabaa,Z)
+GEN	ej360	aabaa	1	(q0,abaa,ZX)
+GEN	ej360	aabaa	2	(q0,baa,ZXX)
+GEN	ej360	aabaa	3	(q1,aa,ZXX)
+GEN	ej360	aabaa	4	(q2,a,ZX)
+GEN	ej360	aabaa	5	(q2,λ,Z)
+GEN	ej360	aabaa	6	(qf,λ,Z)
+GEN	ej360	aabbaa	0	(q0,aabbaa,Z)
+GEN	ej360	aabbaa	1	(q0,abbaa,ZX)
+GEN	ej360	aabbaa	2	(q0,bbaa,ZXX)
+GEN	ej360	aabbaa	3	(q1,baa,ZXX)
+GEN	ej360	aabbaa	4	(q1,aa,ZXX)
+GEN	ej360	aabbaa	5	(q2,a,ZX)
+GEN	ej360	aabbaa	6	(q2,λ,Z)
+GEN	ej360	aabbaa	7	(qf,λ,Z)
+GEN	ej360	aaabbbaaa	0	(q0,aaabbbaaa,Z)
+GEN	ej360	aaabbbaaa	1	(q0,aabbbaaa,ZX)
+GEN	ej360	aaabbbaaa	2	(q0,abbbaaa,ZXX)
+GEN	ej360	aaabbbaaa	3	(q0,bbbaaa,ZXXX)
+GEN	ej360	aaabbbaaa	4	(q1,bbaaa,ZXXX)
+GEN	ej360	aaabbbaaa	5	(q1,baaa,ZXXX)
+GEN	ej360	aaabbbaaa	6	(q1,aaa,ZXXX)
+GEN	ej360	aaabbbaaa	7	(q2,aa,ZXX)
+GEN	ej360	aaabbbaaa	8	(q2,a,ZX)
+GEN	ej360	aaabbbaaa	9	(q2,λ,Z)
+GEN	ej360	aaabbbaaa	10	(qf,λ,Z)
+GEN	ej360	λ	0	(q0,λ,Z)
+GEN	ej360	a	0	(q0,a,Z)
+GEN	ej360	a	1	(q0,λ,ZX)
+GEN	ej360	ab	0	(q0,ab,Z)
+GEN	ej360	ab	1	(q0,b,ZX)
+GEN	ej360	ab	2	(q1,λ,ZX)
+GEN	ej360	aa	0	(q0,aa,Z)
+GEN	ej360	aa	1	(q0,a,ZX)
+GEN	ej360	aa	2	(q0,λ,ZXX)
+GEN	ej360	abab	0	(q0,abab,Z)
+GEN	ej360	abab	1	(q0,bab,ZX)
+GEN	ej360	abab	2	(q1,ab,ZX)
+GEN	ej360	abab	3	(q2,b,Z)
+GEN	ej360	abab	4	(qf,b,Z)
+GEN	ej360	abaa	0	(q0,abaa,Z)
+GEN	ej360	abaa	1	(q0,baa,ZX)
+GEN	ej360	abaa	2	(q1,aa,ZX)
+GEN	ej360	abaa	3	(q2,a,Z)
+GEN	ej360	abaa	4	(qf,a,Z)
+GEN	ej360	aab	0	(q0,aab,Z)
+GEN	ej360	aab	1	(q0,ab,ZX)
+GEN	ej360	aab	2	(q0,b,ZXX)
+GEN	ej360	aab	3	(q1,λ,ZXX)
+GEN	ej360	baa	0	(q0,baa,Z)
+GEN	ej360	aabba	0	(q0,aabba,Z)
+GEN	ej360	aabba	1	(q0,abba,ZX)
+GEN	ej360	aabba	2	(q0,bba,ZXX)
+GEN	ej360	aabba	3	(q1,ba,ZXX)
+GEN	ej360	aabba	4	(q1,a,ZXX)
+GEN	ej360	aabba	5	(q2,λ,ZX)
+GEN	ej360	abbbaa	0	(q0,abbbaa,Z)
+GEN	ej360	abbbaa	1	(q0,bbbaa,ZX)
+GEN	ej360	abbbaa	2	(q1,bbaa,ZX)
+GEN	ej360	abbbaa	3	(q1,baa,ZX)
+GEN	ej360	abbbaa	4	(q1,aa,ZX)
+GEN	ej360	abbbaa	5	(q2,a,Z)
+GEN	ej360	abbbaa	6	(qf,a,Z)
+AUTOMATA	ej361b	Ej_361b_am_bn_n_menor_que_m_pila_vacia.jff	pila_vacia	estados=3	transiciones=8
+SIM	ej361b	a	acepta	ok
+SIM	ej361b	aa	acepta	ok
+SIM	ej361b	aab	acepta	ok
+SIM	ej361b	aaab	acepta	ok
+SIM	ej361b	aaabb	acepta	ok
+SIM	ej361b	aaaabb	acepta	ok
+SIM	ej361b	λ	rechaza	ok
+SIM	ej361b	b	rechaza	ok
+SIM	ej361b	ab	rechaza	ok
+SIM	ej361b	aabb	rechaza	ok
+SIM	ej361b	abb	rechaza	ok
+SIM	ej361b	ba	rechaza	ok
+SIM	ej361b	aba	rechaza	ok
+SIM	ej361b	bbaa	rechaza	ok
+SIM	ej361b	aaabbb	rechaza	ok
+SIM	ej361b	bb	rechaza	ok
+SIM	ej361b	aaa	acepta	ok
+SIM	ej361b	baa	rechaza	ok
+SIM	ej361b	bab	rechaza	ok
+SIM	ej361b	bba	rechaza	ok
+SIM	ej361b	bbb	rechaza	ok
+SIM	ej361b	aaaa	acepta	ok
+SIM	ej361b	aaba	rechaza	ok
+SIM	ej361b	abaa	rechaza	ok
+SIM	ej361b	abab	rechaza	ok
+SIM	ej361b	abba	rechaza	ok
+SIM	ej361b	abbb	rechaza	ok
+SIM	ej361b	baaa	rechaza	ok
+SIM	ej361b	baab	rechaza	ok
+SIM	ej361b	baba	rechaza	ok
+SIM	ej361b	babb	rechaza	ok
+SIM	ej361b	bbab	rechaza	ok
+SIM	ej361b	bbba	rechaza	ok
+SIM	ej361b	bbbb	rechaza	ok
+SIM	ej361b	aaaaa	acepta	ok
+SIM	ej361b	aaaab	acepta	ok
+SIM	ej361b	aaaba	rechaza	ok
+SIM	ej361b	aabaa	rechaza	ok
+SIM	ej361b	aabab	rechaza	ok
+SIM	ej361b	aabba	rechaza	ok
+SIM	ej361b	aabbb	rechaza	ok
+SIM	ej361b	abaaa	rechaza	ok
+SIM	ej361b	abaab	rechaza	ok
+SIM	ej361b	ababa	rechaza	ok
+SIM	ej361b	ababb	rechaza	ok
+SIM	ej361b	abbaa	rechaza	ok
+SIM	ej361b	abbab	rechaza	ok
+SIM	ej361b	abbba	rechaza	ok
+SIM	ej361b	abbbb	rechaza	ok
+SIM	ej361b	baaaa	rechaza	ok
+SIM	ej361b	baaab	rechaza	ok
+SIM	ej361b	baaba	rechaza	ok
+SIM	ej361b	baabb	rechaza	ok
+SIM	ej361b	babaa	rechaza	ok
+SIM	ej361b	babab	rechaza	ok
+SIM	ej361b	babba	rechaza	ok
+SIM	ej361b	babbb	rechaza	ok
+SIM	ej361b	bbaaa	rechaza	ok
+SIM	ej361b	bbaab	rechaza	ok
+SIM	ej361b	bbaba	rechaza	ok
+SIM	ej361b	bbabb	rechaza	ok
+SIM	ej361b	bbbaa	rechaza	ok
+SIM	ej361b	bbbab	rechaza	ok
+SIM	ej361b	bbbba	rechaza	ok
+SIM	ej361b	bbbbb	rechaza	ok
+RESUMEN	ej361b	65 de 65 cadenas como se esperaba
+GEN	ej361b	a	0	(q0,a,Z)
+GEN	ej361b	a	1	(q0,λ,ZX)
+GEN	ej361b	a	2	(q2,λ,Z)
+GEN	ej361b	a	3	(q2,λ,λ)
+GEN	ej361b	aa	0	(q0,aa,Z)
+GEN	ej361b	aa	1	(q0,a,ZX)
+GEN	ej361b	aa	2	(q0,λ,ZXX) (q2,a,Z)
+GEN	ej361b	aa	3	(q2,a,λ) (q2,λ,ZX)
+GEN	ej361b	aa	4	(q2,λ,Z)
+GEN	ej361b	aa	5	(q2,λ,λ)
+GEN	ej361b	aab	0	(q0,aab,Z)
+GEN	ej361b	aab	1	(q0,ab,ZX)
+GEN	ej361b	aab	2	(q0,b,ZXX) (q2,ab,Z)
+GEN	ej361b	aab	3	(q1,λ,ZX) (q2,ab,λ) (q2,b,ZX)
+GEN	ej361b	aab	4	(q2,b,Z) (q2,λ,Z)
+GEN	ej361b	aab	5	(q2,b,λ) (q2,λ,λ)
+GEN	ej361b	aaab	0	(q0,aaab,Z)
+GEN	ej361b	aaab	1	(q0,aab,ZX)
+GEN	ej361b	aaab	2	(q0,ab,ZXX) (q2,aab,Z)
+GEN	ej361b	aaab	3	(q0,b,ZXXX) (q2,aab,λ) (q2,ab,ZX)
+GEN	ej361b	aaab	4	(q1,λ,ZXX) (q2,ab,Z) (q2,b,ZXX)
+GEN	ej361b	aaab	5	(q2,ab,λ) (q2,b,ZX) (q2,λ,ZX)
+GEN	ej361b	aaab	6	(q2,b,Z) (q2,λ,Z)
+GEN	ej361b	aaab	7	(q2,b,λ) (q2,λ,λ)
+GEN	ej361b	aaabb	0	(q0,aaabb,Z)
+GEN	ej361b	aaabb	1	(q0,aabb,ZX)
+GEN	ej361b	aaabb	2	(q0,abb,ZXX) (q2,aabb,Z)
+GEN	ej361b	aaabb	3	(q0,bb,ZXXX) (q2,aabb,λ) (q2,abb,ZX)
+GEN	ej361b	aaabb	4	(q1,b,ZXX) (q2,abb,Z) (q2,bb,ZXX)
+GEN	ej361b	aaabb	5	(q1,λ,ZX) (q2,abb,λ) (q2,b,ZX) (q2,bb,ZX)
+GEN	ej361b	aaabb	6	(q2,b,Z) (q2,bb,Z) (q2,λ,Z)
+GEN	ej361b	aaabb	7	(q2,b,λ) (q2,bb,λ) (q2,λ,λ)
+GEN	ej361b	aaaabb	0	(q0,aaaabb,Z)
+GEN	ej361b	aaaabb	1	(q0,aaabb,ZX)
+GEN	ej361b	aaaabb	2	(q0,aabb,ZXX) (q2,aaabb,Z)
+GEN	ej361b	aaaabb	3	(q0,abb,ZXXX) (q2,aaabb,λ) (q2,aabb,ZX)
+GEN	ej361b	aaaabb	4	(q0,bb,ZXXXX) (q2,aabb,Z) (q2,abb,ZXX)
+GEN	ej361b	aaaabb	5	(q1,b,ZXXX) (q2,aabb,λ) (q2,abb,ZX) (q2,bb,ZXXX)
+GEN	ej361b	aaaabb	6	(q1,λ,ZXX) (q2,abb,Z) (q2,b,ZXX) (q2,bb,ZXX)
+GEN	ej361b	aaaabb	7	(q2,abb,λ) (q2,b,ZX) (q2,bb,ZX) (q2,λ,ZX)
+GEN	ej361b	aaaabb	8	(q2,b,Z) (q2,bb,Z) (q2,λ,Z)
+GEN	ej361b	aaaabb	9	(q2,b,λ) (q2,bb,λ) (q2,λ,λ)
+GEN	ej361b	λ	0	(q0,λ,Z)
+GEN	ej361b	b	0	(q0,b,Z)
+GEN	ej361b	ab	0	(q0,ab,Z)
+GEN	ej361b	ab	1	(q0,b,ZX)
+GEN	ej361b	ab	2	(q1,λ,Z) (q2,b,Z)
+GEN	ej361b	ab	3	(q2,b,λ)
+GEN	ej361b	aabb	0	(q0,aabb,Z)
+GEN	ej361b	aabb	1	(q0,abb,ZX)
+GEN	ej361b	aabb	2	(q0,bb,ZXX) (q2,abb,Z)
+GEN	ej361b	aabb	3	(q1,b,ZX) (q2,abb,λ) (q2,bb,ZX)
+GEN	ej361b	aabb	4	(q1,λ,Z) (q2,b,Z) (q2,bb,Z)
+GEN	ej361b	aabb	5	(q2,b,λ) (q2,bb,λ)
+GEN	ej361b	abb	0	(q0,abb,Z)
+GEN	ej361b	abb	1	(q0,bb,ZX)
+GEN	ej361b	abb	2	(q1,b,Z) (q2,bb,Z)
+GEN	ej361b	abb	3	(q2,bb,λ)
+GEN	ej361b	ba	0	(q0,ba,Z)
+GEN	ej361b	aba	0	(q0,aba,Z)
+GEN	ej361b	aba	1	(q0,ba,ZX)
+GEN	ej361b	aba	2	(q1,a,Z) (q2,ba,Z)
+GEN	ej361b	aba	3	(q2,ba,λ)
+GEN	ej361b	bbaa	0	(q0,bbaa,Z)
+GEN	ej361b	aaabbb	0	(q0,aaabbb,Z)
+GEN	ej361b	aaabbb	1	(q0,aabbb,ZX)
+GEN	ej361b	aaabbb	2	(q0,abbb,ZXX) (q2,aabbb,Z)
+GEN	ej361b	aaabbb	3	(q0,bbb,ZXXX) (q2,aabbb,λ) (q2,abbb,ZX)
+GEN	ej361b	aaabbb	4	(q1,bb,ZXX) (q2,abbb,Z) (q2,bbb,ZXX)
+GEN	ej361b	aaabbb	5	(q1,b,ZX) (q2,abbb,λ) (q2,bb,ZX) (q2,bbb,ZX)
+GEN	ej361b	aaabbb	6	(q1,λ,Z) (q2,b,Z) (q2,bb,Z) (q2,bbb,Z)
+GEN	ej361b	aaabbb	7	(q2,b,λ) (q2,bb,λ) (q2,bbb,λ)
+AUTOMATA	ej361c	Ej_361c_am_bn_n_menor_que_m_estado_final.jff	estado_final	estados=3	transiciones=6
+SIM	ej361c	a	acepta	ok
+SIM	ej361c	aa	acepta	ok
+SIM	ej361c	aab	acepta	ok
+SIM	ej361c	aaab	acepta	ok
+SIM	ej361c	aaabb	acepta	ok
+SIM	ej361c	aaaabb	acepta	ok
+SIM	ej361c	λ	rechaza	ok
+SIM	ej361c	b	rechaza	ok
+SIM	ej361c	ab	rechaza	ok
+SIM	ej361c	aabb	rechaza	ok
+SIM	ej361c	abb	rechaza	ok
+SIM	ej361c	ba	rechaza	ok
+SIM	ej361c	aba	rechaza	ok
+SIM	ej361c	bbaa	rechaza	ok
+SIM	ej361c	aaabbb	rechaza	ok
+SIM	ej361c	bb	rechaza	ok
+SIM	ej361c	aaa	acepta	ok
+SIM	ej361c	baa	rechaza	ok
+SIM	ej361c	bab	rechaza	ok
+SIM	ej361c	bba	rechaza	ok
+SIM	ej361c	bbb	rechaza	ok
+SIM	ej361c	aaaa	acepta	ok
+SIM	ej361c	aaba	rechaza	ok
+SIM	ej361c	abaa	rechaza	ok
+SIM	ej361c	abab	rechaza	ok
+SIM	ej361c	abba	rechaza	ok
+SIM	ej361c	abbb	rechaza	ok
+SIM	ej361c	baaa	rechaza	ok
+SIM	ej361c	baab	rechaza	ok
+SIM	ej361c	baba	rechaza	ok
+SIM	ej361c	babb	rechaza	ok
+SIM	ej361c	bbab	rechaza	ok
+SIM	ej361c	bbba	rechaza	ok
+SIM	ej361c	bbbb	rechaza	ok
+SIM	ej361c	aaaaa	acepta	ok
+SIM	ej361c	aaaab	acepta	ok
+SIM	ej361c	aaaba	rechaza	ok
+SIM	ej361c	aabaa	rechaza	ok
+SIM	ej361c	aabab	rechaza	ok
+SIM	ej361c	aabba	rechaza	ok
+SIM	ej361c	aabbb	rechaza	ok
+SIM	ej361c	abaaa	rechaza	ok
+SIM	ej361c	abaab	rechaza	ok
+SIM	ej361c	ababa	rechaza	ok
+SIM	ej361c	ababb	rechaza	ok
+SIM	ej361c	abbaa	rechaza	ok
+SIM	ej361c	abbab	rechaza	ok
+SIM	ej361c	abbba	rechaza	ok
+SIM	ej361c	abbbb	rechaza	ok
+SIM	ej361c	baaaa	rechaza	ok
+SIM	ej361c	baaab	rechaza	ok
+SIM	ej361c	baaba	rechaza	ok
+SIM	ej361c	baabb	rechaza	ok
+SIM	ej361c	babaa	rechaza	ok
+SIM	ej361c	babab	rechaza	ok
+SIM	ej361c	babba	rechaza	ok
+SIM	ej361c	babbb	rechaza	ok
+SIM	ej361c	bbaaa	rechaza	ok
+SIM	ej361c	bbaab	rechaza	ok
+SIM	ej361c	bbaba	rechaza	ok
+SIM	ej361c	bbabb	rechaza	ok
+SIM	ej361c	bbbaa	rechaza	ok
+SIM	ej361c	bbbab	rechaza	ok
+SIM	ej361c	bbbba	rechaza	ok
+SIM	ej361c	bbbbb	rechaza	ok
+RESUMEN	ej361c	65 de 65 cadenas como se esperaba
+GEN	ej361c	a	0	(q0,a,Z)
+GEN	ej361c	a	1	(q0,λ,ZX)
+GEN	ej361c	a	2	(q2,λ,ZX)
+GEN	ej361c	aa	0	(q0,aa,Z)
+GEN	ej361c	aa	1	(q0,a,ZX)
+GEN	ej361c	aa	2	(q0,λ,ZXX) (q2,a,ZX)
+GEN	ej361c	aa	3	(q2,λ,ZXX)
+GEN	ej361c	aab	0	(q0,aab,Z)
+GEN	ej361c	aab	1	(q0,ab,ZX)
+GEN	ej361c	aab	2	(q0,b,ZXX) (q2,ab,ZX)
+GEN	ej361c	aab	3	(q1,λ,ZX) (q2,b,ZXX)
+GEN	ej361c	aab	4	(q2,λ,ZX)
+GEN	ej361c	aaab	0	(q0,aaab,Z)
+GEN	ej361c	aaab	1	(q0,aab,ZX)
+GEN	ej361c	aaab	2	(q0,ab,ZXX) (q2,aab,ZX)
+GEN	ej361c	aaab	3	(q0,b,ZXXX) (q2,ab,ZXX)
+GEN	ej361c	aaab	4	(q1,λ,ZXX) (q2,b,ZXXX)
+GEN	ej361c	aaab	5	(q2,λ,ZXX)
+GEN	ej361c	aaabb	0	(q0,aaabb,Z)
+GEN	ej361c	aaabb	1	(q0,aabb,ZX)
+GEN	ej361c	aaabb	2	(q0,abb,ZXX) (q2,aabb,ZX)
+GEN	ej361c	aaabb	3	(q0,bb,ZXXX) (q2,abb,ZXX)
+GEN	ej361c	aaabb	4	(q1,b,ZXX) (q2,bb,ZXXX)
+GEN	ej361c	aaabb	5	(q1,λ,ZX) (q2,b,ZXX)
+GEN	ej361c	aaabb	6	(q2,λ,ZX)
+GEN	ej361c	aaaabb	0	(q0,aaaabb,Z)
+GEN	ej361c	aaaabb	1	(q0,aaabb,ZX)
+GEN	ej361c	aaaabb	2	(q0,aabb,ZXX) (q2,aaabb,ZX)
+GEN	ej361c	aaaabb	3	(q0,abb,ZXXX) (q2,aabb,ZXX)
+GEN	ej361c	aaaabb	4	(q0,bb,ZXXXX) (q2,abb,ZXXX)
+GEN	ej361c	aaaabb	5	(q1,b,ZXXX) (q2,bb,ZXXXX)
+GEN	ej361c	aaaabb	6	(q1,λ,ZXX) (q2,b,ZXXX)
+GEN	ej361c	aaaabb	7	(q2,λ,ZXX)
+GEN	ej361c	λ	0	(q0,λ,Z)
+GEN	ej361c	b	0	(q0,b,Z)
+GEN	ej361c	ab	0	(q0,ab,Z)
+GEN	ej361c	ab	1	(q0,b,ZX)
+GEN	ej361c	ab	2	(q1,λ,Z) (q2,b,ZX)
+GEN	ej361c	aabb	0	(q0,aabb,Z)
+GEN	ej361c	aabb	1	(q0,abb,ZX)
+GEN	ej361c	aabb	2	(q0,bb,ZXX) (q2,abb,ZX)
+GEN	ej361c	aabb	3	(q1,b,ZX) (q2,bb,ZXX)
+GEN	ej361c	aabb	4	(q1,λ,Z) (q2,b,ZX)
+GEN	ej361c	abb	0	(q0,abb,Z)
+GEN	ej361c	abb	1	(q0,bb,ZX)
+GEN	ej361c	abb	2	(q1,b,Z) (q2,bb,ZX)
+GEN	ej361c	ba	0	(q0,ba,Z)
+GEN	ej361c	aba	0	(q0,aba,Z)
+GEN	ej361c	aba	1	(q0,ba,ZX)
+GEN	ej361c	aba	2	(q1,a,Z) (q2,ba,ZX)
+GEN	ej361c	bbaa	0	(q0,bbaa,Z)
+GEN	ej361c	aaabbb	0	(q0,aaabbb,Z)
+GEN	ej361c	aaabbb	1	(q0,aabbb,ZX)
+GEN	ej361c	aaabbb	2	(q0,abbb,ZXX) (q2,aabbb,ZX)
+GEN	ej361c	aaabbb	3	(q0,bbb,ZXXX) (q2,abbb,ZXX)
+GEN	ej361c	aaabbb	4	(q1,bb,ZXX) (q2,bbb,ZXXX)
+GEN	ej361c	aaabbb	5	(q1,b,ZX) (q2,bb,ZXX)
+GEN	ej361c	aaabbb	6	(q1,λ,Z) (q2,b,ZX)
+AUTOMATA	ej355_R	Ej_355_R_estado_final.jff	estado_final	estados=3	transiciones=8
+SIM	ej355_R	λ	rechaza	ok
+SIM	ej355_R	0	rechaza	ok
+SIM	ej355_R	1	rechaza	ok
+SIM	ej355_R	00	rechaza	ok
+SIM	ej355_R	01	rechaza	ok
+SIM	ej355_R	10	rechaza	ok
+SIM	ej355_R	11	rechaza	ok
+SIM	ej355_R	000	acepta	ok
+SIM	ej355_R	001	rechaza	ok
+SIM	ej355_R	010	rechaza	ok
+SIM	ej355_R	011	rechaza	ok
+SIM	ej355_R	100	rechaza	ok
+SIM	ej355_R	101	rechaza	ok
+SIM	ej355_R	110	rechaza	ok
+SIM	ej355_R	111	acepta	ok
+SIM	ej355_R	0000	rechaza	ok
+SIM	ej355_R	0001	rechaza	ok
+SIM	ej355_R	0010	rechaza	ok
+SIM	ej355_R	0011	acepta	ok
+SIM	ej355_R	0100	rechaza	ok
+SIM	ej355_R	0101	rechaza	ok
+SIM	ej355_R	0110	acepta	ok
+SIM	ej355_R	0111	rechaza	ok
+SIM	ej355_R	1000	rechaza	ok
+SIM	ej355_R	1001	acepta	ok
+SIM	ej355_R	1010	rechaza	ok
+SIM	ej355_R	1011	rechaza	ok
+SIM	ej355_R	1100	acepta	ok
+SIM	ej355_R	1101	rechaza	ok
+SIM	ej355_R	1110	rechaza	ok
+SIM	ej355_R	1111	rechaza	ok
+SIM	ej355_R	00000	rechaza	ok
+SIM	ej355_R	00001	rechaza	ok
+SIM	ej355_R	00010	rechaza	ok
+SIM	ej355_R	00011	rechaza	ok
+SIM	ej355_R	00100	acepta	ok
+SIM	ej355_R	00101	rechaza	ok
+SIM	ej355_R	00110	rechaza	ok
+SIM	ej355_R	00111	rechaza	ok
+SIM	ej355_R	01000	acepta	ok
+SIM	ej355_R	01001	rechaza	ok
+SIM	ej355_R	01010	rechaza	ok
+SIM	ej355_R	01011	rechaza	ok
+SIM	ej355_R	01100	rechaza	ok
+SIM	ej355_R	01101	rechaza	ok
+SIM	ej355_R	01110	rechaza	ok
+SIM	ej355_R	01111	acepta	ok
+SIM	ej355_R	10000	acepta	ok
+SIM	ej355_R	10001	rechaza	ok
+SIM	ej355_R	10010	rechaza	ok
+SIM	ej355_R	10011	rechaza	ok
+SIM	ej355_R	10100	rechaza	ok
+SIM	ej355_R	10101	rechaza	ok
+SIM	ej355_R	10110	rechaza	ok
+SIM	ej355_R	10111	acepta	ok
+SIM	ej355_R	11000	rechaza	ok
+SIM	ej355_R	11001	rechaza	ok
+SIM	ej355_R	11010	rechaza	ok
+SIM	ej355_R	11011	acepta	ok
+SIM	ej355_R	11100	rechaza	ok
+SIM	ej355_R	11101	rechaza	ok
+SIM	ej355_R	11110	rechaza	ok
+SIM	ej355_R	11111	rechaza	ok
+RESUMEN	ej355_R	63 de 63 cadenas como se esperaba
+GEN	ej355_R	1011	0	(s,1011,Z)
+GEN	ej355_R	1011	1	(A,1011,ZW)
+GEN	ej355_R	1011	2	(A,011,Z11)
+GEN	ej355_R	1011	3	(A,11,Z10)
+GEN	ej355_R	1011	4	(A,1,Z11)
+GEN	ej355_R	1011	5	(A,λ,Z1)
+GEN	ej355_R	λ	0	(s,λ,Z)
+GEN	ej355_R	λ	1	(A,λ,ZW)
+GEN	ej355_R	0	0	(s,0,Z)
+GEN	ej355_R	0	1	(A,0,ZW)
+GEN	ej355_R	0	2	(A,λ,Z00)
+GEN	ej355_R	1	0	(s,1,Z)
+GEN	ej355_R	1	1	(A,1,ZW)
+GEN	ej355_R	1	2	(A,λ,Z11)
+GEN	ej355_R	00	0	(s,00,Z)
+GEN	ej355_R	00	1	(A,00,ZW)
+GEN	ej355_R	00	2	(A,0,Z00)
+GEN	ej355_R	00	3	(A,λ,Z0)
+GEN	ej355_R	01	0	(s,01,Z)
+GEN	ej355_R	01	1	(A,01,ZW)
+GEN	ej355_R	01	2	(A,1,Z00)
+GEN	ej355_R	01	3	(A,λ,Z01)
+GEN	ej355_R	10	0	(s,10,Z)
+GEN	ej355_R	10	1	(A,10,ZW)
+GEN	ej355_R	10	2	(A,0,Z11)
+GEN	ej355_R	10	3	(A,λ,Z10)
+GEN	ej355_R	11	0	(s,11,Z)
+GEN	ej355_R	11	1	(A,11,ZW)
+GEN	ej355_R	11	2	(A,1,Z11)
+GEN	ej355_R	11	3	(A,λ,Z1)
+GEN	ej355_R	0110	0	(s,0110,Z)
+GEN	ej355_R	0110	1	(A,0110,ZW)
+GEN	ej355_R	0110	2	(A,110,Z00)
+GEN	ej355_R	0110	3	(A,10,Z01)
+GEN	ej355_R	0110	4	(A,0,Z0)
+GEN	ej355_R	0110	5	(A,λ,Z)
+GEN	ej355_R	0110	6	(f,λ,Z)
+AUTOMATA	ej356_R	Ej_356_R_estado_final.jff	estado_final	estados=4	transiciones=14
+SIM	ej356_R	λ	rechaza	ok
+SIM	ej356_R	0	rechaza	ok
+SIM	ej356_R	1	rechaza	ok
+SIM	ej356_R	00	acepta	ok
+SIM	ej356_R	01	rechaza	ok
+SIM	ej356_R	10	acepta	ok
+SIM	ej356_R	11	acepta	ok
+SIM	ej356_R	000	rechaza	ok
+SIM	ej356_R	001	rechaza	ok
+SIM	ej356_R	010	rechaza	ok
+SIM	ej356_R	011	rechaza	ok
+SIM	ej356_R	100	rechaza	ok
+SIM	ej356_R	101	rechaza	ok
+SIM	ej356_R	110	rechaza	ok
+SIM	ej356_R	111	rechaza	ok
+SIM	ej356_R	0000	acepta	ok
+SIM	ej356_R	0001	rechaza	ok
+SIM	ej356_R	0010	acepta	ok
+SIM	ej356_R	0011	acepta	ok
+SIM	ej356_R	0100	rechaza	ok
+SIM	ej356_R	0101	rechaza	ok
+SIM	ej356_R	0110	rechaza	ok
+SIM	ej356_R	0111	rechaza	ok
+SIM	ej356_R	1000	rechaza	ok
+SIM	ej356_R	1001	rechaza	ok
+SIM	ej356_R	1010	rechaza	ok
+SIM	ej356_R	1011	rechaza	ok
+SIM	ej356_R	1100	rechaza	ok
+SIM	ej356_R	1101	rechaza	ok
+SIM	ej356_R	1110	rechaza	ok
+SIM	ej356_R	1111	rechaza	ok
+SIM	ej356_R	00000	rechaza	ok
+SIM	ej356_R	00001	rechaza	ok
+SIM	ej356_R	00010	rechaza	ok
+SIM	ej356_R	00011	rechaza	ok
+SIM	ej356_R	00100	rechaza	ok
+SIM	ej356_R	00101	rechaza	ok
+SIM	ej356_R	00110	rechaza	ok
+SIM	ej356_R	00111	rechaza	ok
+SIM	ej356_R	01000	rechaza	ok
+SIM	ej356_R	01001	rechaza	ok
+SIM	ej356_R	01010	rechaza	ok
+SIM	ej356_R	01011	rechaza	ok
+SIM	ej356_R	01100	rechaza	ok
+SIM	ej356_R	01101	rechaza	ok
+SIM	ej356_R	01110	rechaza	ok
+SIM	ej356_R	01111	rechaza	ok
+SIM	ej356_R	10000	rechaza	ok
+SIM	ej356_R	10001	rechaza	ok
+SIM	ej356_R	10010	rechaza	ok
+SIM	ej356_R	10011	rechaza	ok
+SIM	ej356_R	10100	rechaza	ok
+SIM	ej356_R	10101	rechaza	ok
+SIM	ej356_R	10110	rechaza	ok
+SIM	ej356_R	10111	rechaza	ok
+SIM	ej356_R	11000	acepta	ok
+SIM	ej356_R	11001	rechaza	ok
+SIM	ej356_R	11010	rechaza	ok
+SIM	ej356_R	11011	rechaza	ok
+SIM	ej356_R	11100	rechaza	ok
+SIM	ej356_R	11101	rechaza	ok
+SIM	ej356_R	11110	rechaza	ok
+SIM	ej356_R	11111	rechaza	ok
+RESUMEN	ej356_R	63 de 63 cadenas como se esperaba
+GEN	ej356_R	0010001	0	(s,0010001,Z)
+GEN	ej356_R	0010001	1	(A,0010001,ZW)
+GEN	ej356_R	0010001	2	(A,010001,Z0)
+GEN	ej356_R	0010001	3	(A,10001,Z) (A,10001,Z11)
+GEN	ej356_R	0010001	4	(A,0001,Z1) (B,0001,Z100) (f,10001,Z)
+GEN	ej356_R	0010001	5	(A,001,Z1000) (B,001,Z) (B,001,Z101)
+GEN	ej356_R	0010001	6	(A,01,Z10) (A,01,Z100) (A,01,Z10011) (f,001,Z)
+GEN	ej356_R	0010001	7	(A,1,Z1) (A,1,Z10) (A,1,Z1011) (A,1,Z111) (B,1,Z1001)
+GEN	ej356_R	0010001	8	(A,λ,Z) (A,λ,Z101) (A,λ,Z11) (B,λ,Z00) (B,λ,Z10011) (B,λ,Z10100) (B,λ,Z1100)
+GEN	ej356_R	0010001	9	(f,λ,Z)
+GEN	ej356_R	λ	0	(s,λ,Z)
+GEN	ej356_R	λ	1	(A,λ,ZW)
+GEN	ej356_R	0	0	(s,0,Z)
+GEN	ej356_R	0	1	(A,0,ZW)
+GEN	ej356_R	0	2	(A,λ,Z0)
+GEN	ej356_R	1	0	(s,1,Z)
+GEN	ej356_R	1	1	(A,1,ZW)
+GEN	ej356_R	1	2	(A,λ,Z1)
+GEN	ej356_R	00	0	(s,00,Z)
+GEN	ej356_R	00	1	(A,00,ZW)
+GEN	ej356_R	00	2	(A,0,Z0)
+GEN	ej356_R	00	3	(A,λ,Z) (A,λ,Z11)
+GEN	ej356_R	00	4	(f,λ,Z)
+GEN	ej356_R	01	0	(s,01,Z)
+GEN	ej356_R	01	1	(A,01,ZW)
+GEN	ej356_R	01	2	(A,1,Z0)
+GEN	ej356_R	10	0	(s,10,Z)
+GEN	ej356_R	10	1	(A,10,ZW)
+GEN	ej356_R	10	2	(A,0,Z1)
+GEN	ej356_R	10	3	(B,λ,Z)
+GEN	ej356_R	10	4	(f,λ,Z)
+GEN	ej356_R	11	0	(s,11,Z)
+GEN	ej356_R	11	1	(A,11,ZW)
+GEN	ej356_R	11	2	(A,1,Z1)
+GEN	ej356_R	11	3	(A,λ,Z) (B,λ,Z00)
+GEN	ej356_R	11	4	(f,λ,Z)
+GEN	ej356_R	0110	0	(s,0110,Z)
+GEN	ej356_R	0110	1	(A,0110,ZW)
+GEN	ej356_R	0110	2	(A,110,Z0)
+TOTAL	2018 de 2018 cadenas como se esperaba

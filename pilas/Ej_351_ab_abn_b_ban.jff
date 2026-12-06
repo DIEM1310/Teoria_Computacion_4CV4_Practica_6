@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--tc-pila criterio=estado_final fondo=Z-->
+<structure>
+  <type>pda</type>
+  <automaton>
+    <state id="0" name="q0">
+      <x>90.0</x><y>175.0</y>
+      <initial/>
+    </state>
+    <state id="1" name="q1">
+      <x>320.0</x><y>175.0</y>
+    </state>
+    <state id="2" name="q2">
+      <x>550.0</x><y>175.0</y>
+    </state>
+    <state id="3" name="q3">
+      <x>780.0</x><y>100.0</y>
+    </state>
+    <state id="4" name="q4">
+      <x>780.0</x><y>250.0</y>
+    </state>
+    <state id="5" name="q5">
+      <x>1010.0</x><y>100.0</y>
+    </state>
+    <state id="6" name="qf">
+      <x>1010.0</x><y>250.0</y>
+      <final/>
+    </state>
+    <transition><from>0</from><to>1</to><read>a</read><pop/><push/></transition>
+    <transition><from>1</from><to>2</to><read>b</read><pop/><push/></transition>
+    <transition><from>2</from><to>3</to><read>a</read><pop/><push>X</push></transition>
+    <transition><from>3</from><to>2</to><read>b</read><pop/><push/></transition>
+    <transition><from>2</from><to>4</to><read>b</read><pop/><push/></transition>
+    <transition><from>4</from><to>5</to><read>b</read><pop>X</pop><push/></transition>
+    <transition><from>5</from><to>4</to><read>a</read><pop/><push/></transition>
+    <transition><from>4</from><to>6</to><read/><pop>Z</pop><push>Z</push></transition>
+  </automaton>
+</structure>

@@ -1,0 +1,17 @@
+ej345	Ej_345_0n1n.jff	estado_final
+ej346	Ej_346_i_igual_j_o_j_igual_k.jff	estado_final
+ej347	Ej_347_doble_de_ceros_que_de_unos.jff	estado_final
+ej348	Ej_348_prefijos_con_mas_ceros.jff	estado_final
+ej349	Ej_349_an_bm_cnm.jff	estado_final
+ej350	Ej_350_w1_distinto_de_w2_inverso.jff	estado_final
+ej351	Ej_351_ab_abn_b_ban.jff	estado_final
+ej355	Ej_355_figura_1.jff	pila_vacia
+ej356	Ej_356_figura_2.jff	pila_vacia
+ej357	Ej_357_an_bm_an_pila_vacia.jff	pila_vacia
+ej358	Ej_358_an_b2n_pila_vacia.jff	pila_vacia
+ej359	Ej_359_am_bm_cn_pila_vacia.jff	pila_vacia
+ej360	Ej_360_an_bm_an_estado_final.jff	estado_final
+ej361b	Ej_361b_am_bn_n_menor_que_m_pila_vacia.jff	pila_vacia
+ej361c	Ej_361c_am_bn_n_menor_que_m_estado_final.jff	estado_final
+ej355_R	Ej_355_R_estado_final.jff	estado_final
+ej356_R	Ej_356_R_estado_final.jff	estado_final

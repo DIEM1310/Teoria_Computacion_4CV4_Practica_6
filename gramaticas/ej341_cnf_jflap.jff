@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 7.1.--><structure>
+	<type>grammar</type>
+	<!--The list of productions.-->
+	<production>
+		<left>S</left>
+		<right>B(a)D(1)</right>
+	</production>
+	<production>
+		<left>A</left>
+		<right>a</right>
+	</production>
+	<production>
+		<left>B</left>
+		<right>b</right>
+	</production>
+	<production>
+		<left>B(a)</left>
+		<right>a</right>
+	</production>
+	<production>
+		<left>B(b)</left>
+		<right>b</right>
+	</production>
+	<production>
+		<left>A</left>
+		<right>B(a)A</right>
+	</production>
+	<production>
+		<left>B</left>
+		<right>B(b)B</right>
+	</production>
+	<production>
+		<left>D(1)</left>
+		<right>AD(2)</right>
+	</production>
+	<production>
+		<left>D(2)</left>
+		<right>B(b)B</right>
+	</production>
+</structure>
